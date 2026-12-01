@@ -1,6 +1,6 @@
 {
   "_about": "App家族(聞いて話せるシリーズ)の横断状態ファイル。セッション分離の調整レイヤ。各セッションは開始時に読み、節目で更新する。安定仕様(不変)は『ポスター成果物契約.md』、本ファイルは動的状態。",
-  "updated": "2026-11-11T13:31:48+09:00",
+  "updated": "2026-12-01",
   "coordinationModel": {
     "mode": "session-separation + app-state.json",
     "rule": "App固有作業はApp別セッションで並行可。共有コードは sharedLock を取得した1セッションだけが編集する。司令塔(全集約)モデルは廃止(=1セッションにコンテキストが肥大して上限に達する原因だった)。真に横断的な一括処理が要る時だけ workflow で一時的に起動する。",
@@ -11,6 +11,42 @@
     ]
   },
   "sharedLock": null,
+  "nepaliMainIntegration_2026-12-01": "2.2.14（09ec7b2）までの4リリース、日英韓ア各6枚のストア完成PNG（2622×1206）、4言語ストア文面、プライバシーポリシーと運用資料をmainへ統合。発音教材はexpo-app/data/similar-sounds.json、教材配信はscripts/publish_content_ota.ps1。",
+  "nepaliBuild_2_2_14": {"platform":"iOS","branch":"codex/nepali-2.2.14","commit":"09ec7b241f3cb619c8ef167f1bc69cf74e613573","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45847588531","submit":true,"status":"2026-11-27 GitHub Actions受付済み。TestFlight自動提出を指定。","content":"ホームの再開・復習ボタンを削除。似た発音の30組と独立したhの音声例を同梱し、以後は教材OTAで差し替え可能。"},
+  "nepaliSoundsOTAAndHome_2026-11-26": "ローカル実装。「似た発音」の正本はネパール語版 expo-app/data/similar-sounds.json。対応版を1回ビルドした後、単語・音節ペア、並び順、4言語解説は既存 scripts/publish_content_ota.ps1 でR2配信。24組の単語、下点の音節6組（t/ṭ、d/ḍ、th/ṭh、dh/ḍh、n/ṇ、s/ṣ）、独立したhの見本हात。ホームの復習ボタンを削除。4言語UI・型検査・59音源・模擬OTA差替え／不正更新の拒否を確認。ビルド・本番配信前。",
+  "nepaliSimilarSounds_2026-11-26": "似た発音を聞き分ける対象別の24組に再編。無気音・有気音13組を先頭にし、पानी／बानीは削除。पनि／पानीは母音の比較に配置。4言語・両デザインのUI検査、同梱47語の音源照合・デコード、型検査済み。ローカル実装。",
+  "nepaliHomeResumeRemoved_2026-11-26": "ホームから「前回の続きへ」を削除。ローカルで4言語・両デザインの表示、既存の練習記録の読み込み、型検査を確認。",
+  "nepaliBuild_2_2_13": {"platform":"iOS","commit":"50b6d1f407affd84ee997401d982a312cd132836","branch":"codex/nepali-2.2.13","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45573092321","submit":true,"buildNumber":1370,"status":"2026-11-25 17:27:08 JSTにTestFlightアップロード成功。iOSジョブ23分01秒。","content":"付録A・Bに5動詞の選択式活用表、テーマ20〜22に可能・必要・許可・願望の比較を追加。前回の教材改訂も同梱。配信中の教材1225と同じ版では同梱文法と配信音声を併用し、次版OTAで教材を更新する。4言語36テーマの表示・個別開閉、OTAと型検査済み。既存利用者向けR2目録は1225のまま。"},
+  "nepaliGrammarBeginnerReview_2026-11-25": "全36テーマの導入・例文・参照表を確認し、17テーマを改訂。疑問詞31項目を3群に整理し、付録Aに時制・進行、付録Bに人称別の3系統の早見表を追加。日英韓ア4言語の全テーマで幅390・320の基本ルールと活用・語彙の展開表示を検証。教材パックの読み込み検査済み。ローカル改訂、OTA公開前。",
+  "iosBuildPolicy": "全アプリ共通。ビルド依頼では対象アプリのiOSビルドからTestFlightへのアップロードまで一括で起動する。受付リンクを返し、監視・完了待ちは別途依頼された場合のみ行う。",
+  "nepaliBuild_2_2_12": {"platform":"iOS","buildNumber":1369,"commit":"2d7f0265124ad4dc4c34bf1695f256b397df6ba7","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45540680509","testFlightUpload":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45543409411","status":"iOSビルドと同じIPAのTestFlightアップロードに成功。","content":"似た発音24組、ホームの2列×3段と右下のお知らせベル、3つの学習タブの初期選択を会話・初級に変更。"},
+  "nepaliHomeGridAndDefaults_2026-11-25": "ホームの6枚を同じ幅の2列×3段に整え、行と列の間隔を統一。文章パズル・聞き流し・瞬間作文の初期選択は会話・初級。両デザインと4言語の画面テスト、型検査済み。ローカル実装。",
+  "nepaliSimilarSoundsAndBell_2026-11-25": "似た発音の先頭にपानी（水）／पनि（〜も）を追加し、さらに20組を追加して合計24組。同梱音声47語のハッシュを確認。お知らせをホームヒーロー右下のベルに移し、未読時だけ赤印。日英韓ア・両デザインの画面テストと型検査済み。ローカル実装。",
+  "nepaliBuild_2_2_11": {"platform":"iOS","buildNumber":1368,"commit":"35fb526a37286f1b1937ed7f3d40bf0201868f44","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45533472179","testFlightUpload":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45537111020","status":"2026-11-25 11:54 JSTにビルド成功。同じIPAを使用して12:04 JSTにTestFlightアップロード成功。","content":"似た発音と新機能マーク、ホームと教材一覧の整理、パズルカードの縮小、瞬間作文の自動再生と前後移動。"},
+  "nepaliLearningEntryUpdates_2026-11-25": "ホームのヒーローから学習再開導線を外し一覧下に移動。音ライブラリの矢印を削除、単語一覧を画像なしの教材風デザインに統一、聞き流しの見出しを短縮。似た発音カードと新機能マークを追加し、同梱辞書音声で3組6語を比較。4言語と両テーマのホーム・音声選択、各画面遷移、型検査済み。ローカル実装。",
+  "nepaliListeningPuzzleLayout_2026-11-25": "聞き流しのカード内の言語名を削除。文章パズルの単語カードの余白を縮小し、44以上のタップ領域を確保。4言語の画面テスト、パズルのタップ・ドラッグおよび型検査済み。ローカル実装。",
+  "nepaliCompositionNavigation_2026-11-25": "瞬間作文にめくれた角の表示と前へ・次へを実装。前問へ戻ると問題面を表示し、先頭では前へを無効化。4言語の画面テストと型検査済み。ローカル実装。",
+  "nepaliCompositionAutoplay_2026-11-25": "瞬間作文のカードをタップすると、表示先の言語の音声を自動再生。日英韓アの画面テストで両方向の再生と次問での停止を検証済み。ローカル実装。",
+  "nepaliThemeSourceOrder_2026-11-25": "文章パズル・聞き流し・瞬間作文の切り替えを左に会話、右に文法で統一。日英韓アのミニマル／フォレストで表示位置を確認済み。ローカル実装。",
+  "nepaliBuild_2_2_10": {"platform":"iOS","buildNumber":1367,"commit":"be66bed03ac02c7537ec4ee211ad42376eafd09e","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45418355252/attempts/2","status":"初回はGitHubのmacOSホスト不足で実行前に終了。元のコミットでiOSのみ再実行し、2026-11-25 01:19 JSTにTestFlightアップロード成功。実行20分48秒。Appleの警告90725は2027年4月以降のSDK要件。","content":"ホーム配色・文章パズルの別解と音声・聞き流しの訳表示・瞬間作文の次へ操作。","通常ビルドの案内":"CAEと同様にGitHub Actionsの受付時点でリンクを返す。"},
+  "nepaliCompositionNext_2026-11-24": "瞬間作文の自己評価とスワイプ案内を削除。カードタップで答えと単語を確認し、次へで進む。解答を見た文は学習として記録し、スキップは自己評価に含めない。4言語で通常出題・復習・最後の問題の画面テストと型検査済み。ローカル実装、未配信。",
+  "nepaliStudyModes_2026-11-24": "文章パズルで文法63文・会話8文の別解を採点し、完成文をその語順のHemkala音声で再生。聞き流しは再生順とカード順を統一し、訳を音声に同期する設定を保存。瞬間作文は解答後に単語を表示し、出題方向別に復習を記録。日英韓アの画面操作、71音声のデコード、復習履歴、OTA読み込み、共有・App A型検査済み。ローカル実装、実機・ビルド・配信は未実施。",
+  "nepaliHomeCards_2026-11-21": "ホームのヒーローと全6カードをミニマル／フォレストの配色で統一。カードの背景・角丸・アイコンの台座・文字・押下時の表示を共通化し、お知らせの未読印をアイコンの角に表示する。両デザインを日英韓ア、320×568と390×844の画面テストで検証済み。次回アプリビルドで反映。",
+  "nepaliBuild_2_2_9": {"platform":"iOS","buildNumber":1365,"commit":"d0edfafacd2a9facef2c801ede4d0fdf6c2caecb","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/44737237155","status":"全5タブのミニマル／フォレスト選択とホームのヒーロー拡大を収録。TypeScript検査と4言語の画面テストに合格。iOSビルドとTestFlightへのアップロードは22:04 JSTに成功。App B/Cのビルド実行は今回のコミットでは記録されていない。"},
+  "nepaliHomeSpacing_2026-11-20": "縦長のホームではカードの余白と間隔を広げ、残る空きをヒーロー画像に割り当てる。カード下はタブバーまで8のみ。320×568、390×844で6枚と未読表示を4言語で検証。2.2.9収録。",
+  "nepaliBuild_2_2_8": {"platform":"iOS","buildNumber":1364,"commit":"929723b030a761036e1ea909f73a5ab171a6523c","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/44729218828","status":"全タブのデザイン切替とホームのお知らせを収録。Expoの通知権限自動付与を修正。CIのiOSビルドとTestFlightアップロード成功を確認。"},
+  "nepaliTabDesign_2026-11-20": "設定からミニマル（標準）とフォレストを選択できる。ホーム・文章パズル・聞き流し・瞬間作文・設定の全5タブに反映し、選択を保存する。従来・ブループリントからはミニマルに移行。日英韓アで検証済み。文章パズルのテーマ一覧の問数表示は削除済み。2.2.9収録。",
+  "nepaliBuild_2_2_7": {"platform":"iOS","buildNumber":1363,"commit":"6a534a2f2bb6fb84b4ef01626943dc890469a8d7","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/44718588339","status":"iOSアーカイブ失敗。Expoがaps-environmentを自動付与し、現行署名プロファイルにPush Notifications権限がなかった。2.2.8で対処。"},
+  "nepaliAnnouncements_2026-11-20": {
+    "app": "ホーム6枚を2列×3段に縮小。日英韓アのお知らせ一覧、本文、端末ごとの未読の赤い印、通知許可とタップ時の本文表示を実装。",
+    "worker": "https://safa-nepali-notices.safa-co-official.workers.dev",
+    "workerDeployment": "194f8ab0-5d0c-4ba9-b3f8-52c28626c7b4",
+    "status": "空のお知らせAPIと運営認証を配置、投稿・一斉送信は未実施。Expo送信キー未設定。iOS/APNs署名構成とAndroid Firebase構成の確認・設定後にネイティブビルドと実機受信確認が必要。",
+    "validation": "型検査、D1/Expo配信模擬テスト、320×568・文字サイズ大の4言語6カード表示、未読・既読保持・本文直行を確認。"
+  },
+  "nepaliBuild_2_2_6": {"platform":"iOS","buildNumber":1362,"commit":"61053dc5387e3870b05361e51e3f208d7c6273c3","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/44687828250","status":"TestFlightアップロード有効で既存ワークフローを起動。新アイコンと学習機能の変更を収録。ビルド完了とTestFlight反映は未確認。"},
+  "nepaliHomeLearning_2026-11-20": "単語クイズの正解時に発音を自動再生し、答えから再聴可。辞書音声を再利用し、未収録10語はHemkala音声を同梱。文字と音の1〜100を一覧化し、タップ再生と繰り返し再生に対応。文化コラム10本を文法からホームのひと休みに移し、口語解説は文法の活用・語彙に掲載。型検査、OTA検証、自動操作テスト済み。実機未確認・未配信。",
+  "nepaliLauncherIcon_2026-11-20": "指定の画像/アイコン.pngをiOS・Androidのホーム画面用に反映。Androidはマスク用の余白を調整。次回ネイティブビルドで反映。",
   "heroLayoutFix_2026-10-27": {
     "status": "v1.7.25 iOSビルド成功・TestFlightアップロード成功。実機再確認待ち。文法教材・辞書修正はこの版には含まれない。",
     "buildVersion": "1.7.25",
@@ -2707,5 +2743,158 @@
       "observedStatus": "queued",
       "completionMonitoring": "Not monitored, per existing user instruction. Completion and TestFlight arrival not confirmed."
     }
+  },
+  "appa_korean_store_screens_2026_11_11": {
+    "updated": "2026-11-11T13:42:00+09:00",
+    "status": "Completed: six Korean posters saved locally using named Korean JPEGs; not uploaded to stores.",
+    "size": "2622x1206 RGB PNG without alpha",
+    "sourceScreens": [
+      [
+        "ホーム"
+      ],
+      [
+        "文字と発音1",
+        "文字と発音2"
+      ],
+      [
+        "文法テーマ",
+        "教材"
+      ],
+      [
+        "パズル",
+        "単語"
+      ],
+      [
+        "聞き流し"
+      ],
+      [
+        "瞬間作文",
+        "辞書"
+      ]
+    ],
+    "compositionPair": {
+      "left": "瞬間作文.jpg",
+      "right": "辞書.jpg"
+    },
+    "preserved": "Existing background, Korean marketing copy and phone-frame layout; all source JPEGs and JA/EN/AR posters unchanged.",
+    "renderer": "聞いて話せるネパール語\\画像\\スクショ\\制作データ_20261028\\render-current.cjs",
+    "validation": [
+      "All six PNGs verified dimensions/RGB/no alpha and visually reviewed.",
+      "No missing images, browser layout overflow or undersized marketing text.",
+      "Exactly six Korean output PNGs changed; all 10 Korean source JPEGs and 18 other-language posters byte-identical."
+    ],
+    "sourceNote": "User explicitly approved retaining the current ko/単語.jpg dictionary screenshot in poster 04. No replacement needed.",
+    "files": [
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\01_概要_2622x1206.png",
+        "bytes": 3411177,
+        "sha256": "422237dc117d517d56d5ecfa63f747b6b63e322275032adb6ee55166c175f16b"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\02_文字と発音_2622x1206.png",
+        "bytes": 2973363,
+        "sha256": "4987822ab18f2582be352b845c1021724d624817c9d0f56f874c4795012fc31b"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\03_教材とテーマ_2622x1206.png",
+        "bytes": 2874871,
+        "sha256": "e2203882873c068f588ccc04f8b266b76aa1c6e1503243aa24b93a95521e6157"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\04_パズルと単語_2622x1206.png",
+        "bytes": 2782734,
+        "sha256": "7b47cf0eb8d33cee381f268f7e40c499843efb296fc14f69c50231f9eeef59d1"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\05_聞き流し_2622x1206.png",
+        "bytes": 3172770,
+        "sha256": "a6dcbfc28e9e8f423fba9979731a85a3ec2dea69cf941d36ffecc294d5385698"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ko\\06_瞬間作文と辞書_2622x1206.png",
+        "bytes": 2722156,
+        "sha256": "28ffdd4a3f50055a5b88e08bc57634c1a9a0008c5c225cfa91a63c7abcd2f7fd"
+      }
+    ]
+  },
+  "appa_arabic_store_screens_2026_11_11": {
+    "updated": "2026-11-11T13:58:46+09:00",
+    "status": "Completed: six posters saved locally with Arabic screenshots; not uploaded to stores.",
+    "size": "2622x1206 RGB PNG without alpha",
+    "sourceScreens": [
+      [
+        "ホーム"
+      ],
+      [
+        "文字と発音1",
+        "文字と発音2"
+      ],
+      [
+        "文法テーマ",
+        "教材"
+      ],
+      [
+        "パズル",
+        "単語"
+      ],
+      [
+        "聞き流し"
+      ],
+      [
+        "瞬間作文",
+        "辞書"
+      ]
+    ],
+    "compositionPair": {
+      "left": "瞬間作文.jpg",
+      "right": "辞書.jpg"
+    },
+    "preserved": "Existing background, Arabic marketing copy/RTL and phone-frame layout; all source JPEGs and JA/EN/KO output PNGs unchanged.",
+    "renderer": "聞いて話せるネパール語\\画像\\スクショ\\制作データ_20261028\\render-current.cjs",
+    "cleanupEdit": {
+      "tool": "Built-in image_gen",
+      "target": "ar/単語.jpg",
+      "derivedAsset": "聞いて話せるネパール語\\画像\\スクショ\\制作データ_20261028\\ar-vocabulary-clean.png",
+      "change": "Transient Japanese ringer/notification banner removed from top status-bar strip; reconstructed with matching iPhone status bar.",
+      "pixelInvariant": "Only top 120 pixels use edited result; original decoded RGB pixels at y>=120 are byte-identical.",
+      "sourceJPEGPreserved": true
+    },
+    "validation": [
+      "All six PNGs verified 2622x1206 RGB/no alpha and visually reviewed.",
+      "No missing images, browser layout overflow or undersized marketing copy.",
+      "Exactly six Arabic output PNGs changed; all 10 source JPEGs and 18 JA/EN/KO output posters remain byte-identical."
+    ],
+    "files": [
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\01_概要_2622x1206.png",
+        "bytes": 3338986,
+        "sha256": "5e61cb88c226ea9cfa6e4176d8d23b9a31feee817060999ffb3adb8e9e54cf69"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\02_文字と発音_2622x1206.png",
+        "bytes": 2978948,
+        "sha256": "b154b4a1c7b492db8c4e6b90de8d1957b7e28b49c994c7e80758d48cb104703d"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\03_教材とテーマ_2622x1206.png",
+        "bytes": 2817659,
+        "sha256": "29b4f8d64fc5ea52ffed89f4c6354c83cc7d54ba5a8d6d4167b3ef6a5bf6f963"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\04_パズルと単語_2622x1206.png",
+        "bytes": 2805873,
+        "sha256": "0f3b176de1f60001adb3c8f39a7604e442799383a04eaf8844f09fd69891c738"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\05_聞き流し_2622x1206.png",
+        "bytes": 3145199,
+        "sha256": "b2abd9adea80d50c8a2ad465cdc48a5faf34767c7734b6929855595b3c365f28"
+      },
+      {
+        "file": "C:\\Users\\jwpsa\\Documents\\desktop\\claude\\聞いて話せるシリーズ\\聞いて話せるネパール語\\画像\\スクショ\\ar\\06_瞬間作文と辞書_2622x1206.png",
+        "bytes": 2708693,
+        "sha256": "9c53a68694592ac44a9dfe00524d9779da72ca0857b0449edcf96a665982ecff"
+      }
+    ]
   }
 }

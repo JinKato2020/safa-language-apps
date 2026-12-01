@@ -64,3 +64,12 @@ Practice Nepali with conversation, grammar, listening, and vocabulary modes. Exp
 - `コンテンツ\例文一覧.xlsx`：「v2文法例文」シート
 
 内部の音声モデル名や配信パック版番号は、LPで利用者向けの説明に無理に掲載する必要はない。
+
+## ビルド開始記録
+
+ソースコミット：`a97ad0a9`。
+
+iOSビルド／TestFlightアップロードを開始：
+https://github.com/JinKato2020/safa-language-apps/actions/runs/40481030643
+
+起動のみ確認済み。完了状況はユーザー希望により追跡していません。
