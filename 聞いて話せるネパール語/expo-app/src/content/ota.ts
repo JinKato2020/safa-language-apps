@@ -10,6 +10,7 @@ import { textFiles, validateManifest, validateContent, type ContentFile, type Co
 import { extractAudio, hashText, workBudget } from './otaWork';
 import coreBaseline from '../../data/ota-baseline/core.json';
 import bundledSounds from '../../data/similar-sounds.json';
+import guideSentences from '../../data/grammar-guide-audio.json';
 import jaBaseline from '../../data/overlays/ja.json';
 import enBaseline from '../../data/overlays/en.json';
 import koBaseline from '../../data/overlays/ko.json';
@@ -50,7 +51,8 @@ function compose(core:any,overlay:any,ne:Record<string,string>={},l1:Record<stri
       if (missing.length) dictionary={...dictionary,entries:[...dictionary.entries,...missing]};
     }
   }
-  const resolvedCore=makeNeCore({...core,similarSounds:core.similarSounds ?? bundledSounds},a);
+  const resolvedCore=makeNeCore({...core,similarSounds:core.similarSounds ?? bundledSounds,
+    grammarGuideAudio:core.grammarGuideAudio ?? guideSentences},a);
   const lettersSounds=overlay.lettersSounds ?? (core.similarSounds===undefined ? bundledOverlay(overlay.l1).lettersSounds : undefined);
   return composePack(resolvedCore,{...overlay,lettersSounds,nepaliDictionary:dictionary,nativeLang:overlay.l1,l1Audio:b.conv,l1GrammarAudio:b.gram},options);
 }

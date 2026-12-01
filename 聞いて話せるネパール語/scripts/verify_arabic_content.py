@@ -9,7 +9,7 @@ from localize_korean import validate_overrides, destination_translation
 
 APP = Path(__file__).resolve().parents[1]
 WORK = APP / '文法教材'
-PLAN_SHA = 'b5e4bc972f04be1cf1607199cf19f602e7f794657a81a426b3cac423e24380cc'
+PLAN_SHA = 'c408d32e2bb4a4eabbc091217a3bbc5b32951c420b97516f60d8cf578f681165'
 
 
 def read(path):

@@ -8,6 +8,7 @@ Introduction to the Nepali Language, BCcampus chapters 8, 9 and 15.
 """
 from copy import deepcopy
 import re
+from nepali_lesson_placement import place_sections, place_spoken_card
 
 # (theme, numbered rule): bilingual heading, explanation, and compact comparison.
 # Rows contain a written form/reading followed by Japanese and English meanings.
@@ -32,14 +33,6 @@ add(3, 3, 'मलाई＋感覚＋लाग्नु：誰がどう感じる？
      ('मलाई निद्रा लागेको छ।\nmalāī nidrā lāgeko cha', '私は眠くなっています。निद्रा＝眠気・睡眠。', 'I am feeling sleepy. निद्रा = sleep/sleepiness.')],
     '**लाग्छ → लाग्यो → लागेको छ**は、普段の感じ方・その感覚が生じたこと・今続く感覚を比べる基本形です。लाग्योは過去形でも「今おなかがすいた」のように現在の感覚を伝えられます。\n否定は**लाग्दैन（lāgdaina）／लागेन（lāgena）／लागेको छैन（lāgeko chaina）**。',
     '**लाग्छ → लाग्यो → लागेको छ** help distinguish a general feeling, a feeling that arose, and a resulting feeling now. Although लाग्यो is past in form, it can announce a present sensation such as becoming hungry.\nNegatives: **लाग्दैन (lāgdaina), लागेन (lāgena), लागेको छैन (lāgeko chaina)**.')
-
-add(3, 6, '同じलाग्नुでも、時間・費用は別の型', 'लाग्नु also expresses time and cost',
-    '**लाग्नु（lāgnu）を一つの日本語訳に固定しない**ことが大切です。時間や費用なら「かかる」。この型ではमलाईを必ず置くわけではありません。',
-    '**लाग्नु (lāgnu) has several constructions**, not one fixed translation. With time or cost it means “take/cost”; मलाई is not automatically required.',
-    [('एक घण्टा लाग्छ।\nek ghaṇṭā lāgcha', '1時間かかります。एक घण्टा＝1時間。', 'It takes one hour. एक घण्टा = one hour.'),
-     ('एक घण्टा लाग्यो।\nek ghaṇṭā lāgyo', '1時間かかりました。このलाग्योは実際にかかった時間を振り返っています。', 'It took one hour. Here लाग्यो reports the time actually taken.')],
-    '「〜と思う」はテーマ31、「〜したい気がする」はテーマ22で、この動詞の前に何を置くかを学びます。',
-    'Theme 31 explains “think/seem”; theme 22 explains “feel like doing”. The words before लाग्नु select the meaning.')
 
 add(8, 1, '辞書形から、私の現在形を作る', 'Build the present form from the dictionary form',
     '**語幹＝語尾を付け替える土台**です。まず辞書形の最後のनुを外して、下の完成形と比べます。\n子音で終わる語幹は、文字では्を含む形になります。母音や鼻音の変化もあるため、全てを同じ綴りにしません。',
@@ -296,9 +289,147 @@ def rule_blocks(theme, number, lang):
     return blocks
 
 
+def identity_tables(blocks, lang):
+    """Keep the tables inside numbered rules, where the reader shows Core rules."""
+    def label(ja, en, ko, ar):
+        return {'ja': ja, 'en': en, 'ko': ko, 'ar': ar}[lang]
+
+    def example(ne, roman, *translations):
+        return '\n'.join((ne, roman, label(*translations)))
+
+    people = [
+        ('म', 'ma', label('私', 'I', '나·저', 'أنا'), 'हुँ', 'hũ'),
+        ('हामी', 'hāmī', label('私たち', 'we', '우리·저희', 'نحن'), 'हौं', 'haũ'),
+        ('तपाईं', 'tapāĩ', label('あなた', 'you', '상대방 한 분', 'أنتَ / أنتِ'), 'हुनुहुन्छ', 'hunuhuncha'),
+        ('तपाईंहरू', 'tapāĩharū', label('あなたたち', 'you all', '상대방 여러 분', 'أنتم / أنتنّ'), 'हुनुहुन्छ', 'hunuhuncha'),
+        ('उहाँ', 'uhā̃', label('あの方（彼・彼女）', 'he / she (respectful)', '그분', 'هو / هي (باحترام)'), 'हुनुहुन्छ', 'hunuhuncha'),
+        ('उहाँहरू', 'uhā̃harū', label('あの方たち', 'they (respectful)', '그분들', 'هم / هنّ (باحترام)'), 'हुनुहुन्छ', 'hunuhuncha'),
+        ('यो', 'yo', label('これ', 'this', '이것', 'هذا / هذه'), 'हो', 'ho'),
+    ]
+    negatives = {
+        'हुँ': ('होइनँ', 'hoinã'), 'हौं': ('होइनौं', 'hoinaũ'),
+        'हुनुहुन्छ': ('हुनुहुन्न', 'hunuhunna'), 'हो': ('होइन', 'hoina'),
+    }
+    subject_header = label('主語', 'Subject', '주어', 'الفاعل')
+    affirmative_rows, negative_rows = [], []
+    for subject, roman, meaning, form, reading in people:
+        subject_cell = f'{subject} / {roman}\n{meaning}'
+        negative, negative_reading = negatives[form]
+        affirmative_rows.append([subject_cell, f'**{form}** / {reading}'])
+        negative_rows.append([subject_cell, f'**{negative}** / {negative_reading}'])
+    contrasts = [
+        [example('यो राम्रो किताब **हो**।', 'yo rāmro kitāb ho', 'これは良い本です。', 'This is a good book.', '이것은 좋은 책이에요.', 'هذا كتاب جيّد.'),
+         example('यो किताब राम्रो **छ**।', 'yo kitāb rāmro cha', 'この本は良いです。', 'This book is good.', '이 책은 좋아요.', 'هذا الكتاب جيّد.')],
+        [example('यो मेरो घर **हो**।', 'yo mero ghar ho', 'これは私の家です。', 'This is my house.', '이곳은 제 집이에요.', 'هذا بيتي.'),
+         example('मेरो घर यहाँ **छ**।', 'mero ghar yahā̃ cha', '私の家はここにあります。', 'My house is here.', '제 집은 여기에 있어요.', 'بيتي هنا.')],
+        [example('यो चिया **हो**।', 'yo ciyā ho', 'これはお茶です。', 'This is tea.', '이것은 차예요.', 'هذا شاي.'),
+         example('चिया तातो **छ**।', 'ciyā tāto cha', 'お茶は熱いです。', 'The tea is hot.', '차가 뜨거워요.', 'الشاي ساخن.')],
+        [example('यो पानी **हो**।', 'yo pānī ho', 'これは水です。', 'This is water.', '이것은 물이에요.', 'هذا ماء.'),
+         example('यहाँ पानी **छ**।', 'yahā̃ pānī cha', 'ここに水があります。', 'There is water here.', '여기에 물이 있어요.', 'يوجد ماء هنا.')],
+    ]
+    tables = {
+        2: ([subject_header, label('「〜です」の形', 'Identity form', '‘~이다’의 형태', 'صيغة الإثبات')], affirmative_rows),
+        3: ([subject_header, label('「〜ではありません」の形', 'Negative identity form', '‘~이/가 아니다’의 형태', 'صيغة النفي')], negative_rows),
+        5: ([label('हो｜何・誰か', 'हो · What or who?', 'हो · 무엇·누구인가요?', 'हो · ما هو؟ من هو؟'), label('छ｜様子・場所・存在', 'छ · Description, location, existence', 'छ · 상태·위치·존재', 'छ · الصفة والمكان والوجود')], contrasts),
+    }
+    leads = {
+        2: label('「学生です」でも、私なら **हुँ**、私たちなら **हौं**。敬意を込める相手には、男性・女性にも、複数の人にも **हुनुहुन्छ** を使います。',
+                 'With “student”, use **हुँ** for I and **हौं** for we. The respectful **हुनुहुन्छ** stays the same for one person or several, regardless of gender.',
+                 '같은 ‘학생이다’라도 ‘나’는 **हुँ**, ‘우리’는 **हौं**을 써요. 높임말 **हुनुहुन्छ**는 성별이나 사람 수에 따라 달라지지 않아요.',
+                 'مع كلمة «طالب» نستخدم **हुँ** للمتكلّم المفرد و**हौं** للجمع. وتبقى صيغة الاحترام **हुनुहुन्छ** واحدة للمفرد والجمع، للمذكّر والمؤنّث.'),
+        3: label('主語が म（私）なら、文末は **होइनँ**。म विद्यार्थी होइनँ।（ma vidyārthī hoinã）は「私は学生ではありません」です。',
+                 'With म (I), use **होइनँ** at the end. म विद्यार्थी होइनँ। (ma vidyārthī hoinã) means “I am not a student.”',
+                 '주어가 म(나)라면 문장 끝에 **होइनँ**을 써요. म विद्यार्थी होइनँ। (ma vidyārthī hoinã)는 “저는 학생이 아니에요”라는 뜻이에요.',
+                 'مع الضمير म (أنا) نضع **होइनँ** في آخر الجملة. وتعني म विद्यार्थी होइनँ। (ma vidyārthī hoinã) «لستُ من الطلبة».'),
+        5: label('「これは何？」に「良い本」と答えるなら **हो**。「この本はどう？」に「良い」と答えるなら **छ**。性質が長く続くかどうかで選ぶわけではありません。',
+                 '“What is this?” takes **हो** when the answer is “a good book”. “What is this book like?” takes **छ** when the answer is “good”, even for a lasting quality.',
+                 '“이게 뭐예요?”에 “좋은 책이에요”라고 답할 때는 **हो**, “이 책은 어때요?”에 “좋아요”라고 답할 때는 **छ**를 써요. 오래가는 성질에도 **छ**를 쓸 수 있어요.',
+                 'إذا كان السؤال «ما هذا؟» والجواب «كتاب جيّد» نستخدم **हो**. وإذا كان السؤال «كيف هو هذا الكتاب؟» والجواب «جيّد» نستخدم **छ**، حتى لو كانت الصفة دائمة.'),
+    }
+    for number, (headers, rows) in tables.items():
+        start = next(i for i, b in enumerate(blocks) if b['type'] == 'h' and b['text'].startswith(f'{number}. '))
+        end = next(i for i in range(start + 1, len(blocks)) if blocks[i]['type'] == 'h')
+        tone = 'rose' if number == 5 else 'violet'
+        blocks[start + 1:end] = [
+            {'type': 'p', 'text': leads[number], 'presentation': {'tone': tone, 'role': 'body'}, 'l1ExampleSupport': 1},
+            {'type': 'table', 'headers': headers, 'rows': rows, 'presentation': {'tone': tone}},
+        ]
+    return blocks
+
+
+def location_tables(blocks, lang):
+    """Put the three comparisons in Core rules in both new and existing packs."""
+    def tr(ja, en, ko, ar):
+        return {'ja': ja, 'en': en, 'ko': ko, 'ar': ar}[lang]
+
+    def heading(text):
+        return {'type': 'h', 'text': text, 'presentation': {'tone': 'violet', 'role': 'plain'}}
+
+    def note(text):
+        return {'type': 'p', 'text': text, 'presentation': {'tone': 'teal', 'role': 'body'}}
+
+    def table(headers, rows):
+        return {'type': 'table', 'headers': headers, 'rows': rows, 'presentation': {'tone': 'blue'}}
+
+    def example(ne, ja, en, ko, ar):
+        stem, verb = ne.removesuffix('।').rsplit(' ', 1)
+        return f'{stem} **{verb}**।\n' + tr(ja, en, ko, ar)
+
+    here = tr('ここ', 'Here', '여기', 'هنا')
+    there = tr('そこ', 'There', '거기', 'هناك')
+    far = tr('あそこ', 'Over there', '저기', 'هناك بعيدًا')
+    identity = tr('断定・同定', 'Identity', '정체', 'التعريف')
+    existence = tr('存在', 'Existence', '존재', 'الوجود')
+    possession = tr('所持', 'Possession', '소지', 'الحيازة')
+    location = tr('所在', 'Location', '위치', 'المكان')
+    pen_here = example('यहाँ कलम छ।', 'ここにペンがあります。', 'There is a pen here.', '여기에 펜이 있어요.', 'يوجد قلم هنا.')
+    pen_held = example('मसँग कलम छ।', '私はペンを持っています。', 'I have a pen.', '저는 펜을 가지고 있어요.', 'معي قلم.')
+    pen_on_table = example('टेबलमा कलम छ।', '机の上にペンがあります。', 'There is a pen on the table.', '책상 위에 펜이 있어요.', 'على الطاولة قلم.')
+    sections = [
+        heading(tr('2. ここ・そこ・あそこ', '2. Here, there and over there', '2. 여기·거기·저기', '2. هنا وهناك وهناك بعيدًا')),
+        table(tr(['意味', 'ネパール語', '使う場面'], ['Meaning', 'Nepali', 'When to use it'],
+                 ['뜻', '네팔어', '쓰는 상황'], ['المعنى', 'بالنيبالية', 'متى تُستخدم']), [
+            [here, 'यहाँ', tr('自分のいる場所や、すぐ近くを指す。', 'Point to where you are or somewhere nearby.', '내가 있는 곳이나 바로 가까운 곳을 가리켜요.', 'تشير إلى مكانك أو إلى مكان قريب منك.')],
+            [there, 'त्यहाँ', tr('相手の近くや、すでに話に出た場所を指す。遠くにも使える。', 'Refer to a place near the listener or one already mentioned. It can also be far away.', '상대방 곁이나 이미 이야기한 곳을 가리켜요. 먼 곳에도 쓸 수 있어요.', 'تشير إلى مكان قرب مخاطبك أو سبق ذكره، وقد يكون بعيدًا.')],
+            [far, 'उहाँ', tr('離れた場所を指す。指さして「あそこ」と伝えるなら उ त्यहाँ とも言う。', 'Point to a distant place. You can also say उ त्यहाँ while pointing.', '멀리 있는 곳을 가리켜요. 손으로 가리키며 उ त्यहाँ라고도 해요.', 'تشير إلى مكان بعيد. ويمكنك قول उ त्यहाँ وأنت تشير إليه.')],
+        ]),
+        note(tr('「どこ？」は **कहाँ**。これらの場所の語はそのまま使います。家や机のような名詞には **मा** を付けます（घरमा＝家に、टेबलमा＝机の上に）。人を指す **उहाँ** は「あの方」です（テーマ7）。',
+                'Ask “where?” with **कहाँ**. Use these place words on their own. Add **मा** to a place noun: घरमा means “at home”; टेबलमा means “on the table”. When **उहाँ** refers to a person, it means respectful “he” or “she” (theme 7).',
+                '‘어디?’는 **कहाँ**예요. 이 장소 표현들은 그대로 써요. 집이나 책상 같은 명사에는 **मा**를 붙여요(घरमा는 ‘집에’, टेबलमा는 ‘책상 위에’). 사람을 가리키는 **उहाँ**는 ‘그분’이에요(테마 7).',
+                'للسؤال «أين؟» قل **कहाँ**. تُستعمل كلمات المكان هذه وحدها. أضف **मा** إلى اسم المكان: घरमा تعني «في البيت»، وटेबलमा تعني «على الطاولة». وعند الإشارة إلى شخص تُستعمل **उहाँ** للاحترام (الدرس 7).')),
+        heading(tr('3. 同じペンで比べる4つの言い方', '3. Four ways to talk about the same pen', '3. 같은 펜으로 비교하는 네 가지 표현', '3. أربع طرق للحديث عن القلم نفسه')),
+        table(tr(['伝えたいこと', '例文と意味'], ['What you want to say', 'Example and meaning'], ['전하려는 내용', '예문과 뜻'], ['ما تريد قوله', 'المثال ومعناه']), [
+            [identity, example('यो कलम हो।', 'これはペンです。', 'This is a pen.', '이것은 펜이에요.', 'هذا قلم.')],
+            [existence, pen_here], [possession, pen_held], [location, pen_on_table],
+        ]),
+        note(tr('**मसँग** は「私の手元に」。あるのはペンなので、文末は **छ** です（सँगはテーマ5）。「ペンはどこ？」に答えるときは、ペンを先に置いて **कलम टेबलमा छ।**（ペンは机の上にあります）と言えます。',
+                '**मसँग** means “with me”. The pen is what is present, so the verb is **छ** (see theme 5 for सँग). To answer “Where is the pen?”, put the pen first: **कलम टेबलमा छ।** means “The pen is on the table.”',
+                '**मसँग**는 ‘내 수중에’라는 뜻이에요. 있는 것은 펜이므로 문장 끝에는 **छ**를 써요(सँग는 테마 5). ‘펜은 어디 있어요?’에는 펜을 먼저 말해요. **कलम टेबलमा छ।**는 ‘펜은 책상 위에 있어요’예요.',
+                'تعني **मसँग** «معي». الموجود هو القلم، لذا نستخدم **छ** في آخر الجملة (انظر الدرس 5 حول सँग). وللإجابة عن «أين القلم؟» يمكنك البدء بالقلم: **कलम टेबलमा छ।** أي «القلم على الطاولة».')),
+        heading(tr('4. छ と छैन｜ある・ないを比べる', '4. छ and छैन: saying what is present or absent', '4. छ와 छैन｜있어요·없어요', '4. छ وछैन للتعبير عن الوجود والغياب')),
+        table(tr(['場面', '肯定', '否定'], ['Use', 'Affirmative', 'Negative'], ['상황', '긍정', '부정'], ['الاستعمال', 'الإثبات', 'النفي']), [
+            [existence, pen_here, example('यहाँ कलम छैन।', 'ここにペンはありません。', 'There is no pen here.', '여기에 펜이 없어요.', 'لا يوجد قلم هنا.')],
+            [possession, pen_held, example('मसँग कलम छैन।', '私はペンを持っていません。', 'I don’t have a pen.', '저는 펜을 가지고 있지 않아요.', 'ليس معي قلم.')],
+            [location, pen_on_table, example('टेबलमा कलम छैन।', '机の上にペンはありません。', 'There is no pen on the table.', '책상 위에 펜이 없어요.', 'لا يوجد قلم على الطاولة.')],
+        ]),
+        note(tr('ペン1本なら **छ → छैन**。複数の物なら **छन् → छैनन्** です。「これはペンではありません」は物の正体を否定するので、**यो कलम होइन।** と言います。',
+                'For one pen, use **छ → छैन**. For plural things, use **छन् → छैनन्**. To deny what something is, change हो to होइन: **यो कलम होइन।** means “This is not a pen.”',
+                '펜 한 자루면 **छ → छैन**, 여러 물건이면 **छन् → छैनन्**이에요. 무엇인지 부정할 때는 हो를 होइन으로 바꿔요. **यो कलम होइन।**은 ‘이것은 펜이 아니에요’예요.',
+                'مع قلم واحد نقول **छ** في الإثبات و**छैन** في النفي، ومع أشياء بصيغة الجمع نقول **छन्** في الإثبات و**छैनन्** في النفي. أمّا عند بيان هوية الشيء فنستخدم हो للإثبات وहोइन للنفي: **यो कलम होइन।** تعني «هذا ليس قلمًا».')),
+    ]
+    first = next(i for i, b in enumerate(blocks) if b['type'] == 'h' and b['text'].startswith('2. '))
+    old_reference = tr('ここ・そこ・あそこを比べよう', 'Compare here, there and over there', '여기·거기·저기 비교하기', 'قارن بين هنا وهناك وهنالك')
+    end = next(i for i in range(first + 1, len(blocks)) if blocks[i]['type'] == 'h' and
+               not re.match(r'^\d+\. ', blocks[i]['text']) and blocks[i]['text'] != old_reference)
+    blocks[first:end] = sections
+    return blocks
+
+
 def clarify(blocks, theme, lang):
     """Idempotently replace numbered rules, keeping every unrelated block."""
     result = deepcopy(blocks)
+    if theme == 1:
+        result = identity_tables(result, lang)
     for t, n in sorted(RULES):
         if t != theme:
             continue
@@ -312,7 +443,9 @@ def clarify(blocks, theme, lang):
             last = numbered[-1]
             end = next((i for i in range(last + 1, len(result)) if result[i]['type'] == 'h' or result[i].get('beginnerIntroEnd') or result[i].get('practiceRuleV3') or result[i].get('lessonSupplement')), len(result))
             result[end:end] = rule_blocks(t, n, lang)
-    return correct_reference_tables(result, theme, lang)
+    if theme == 2:
+        result = location_tables(result, lang)
+    return place_sections(correct_reference_tables(result, theme, lang), theme, lang)
 
 
 def correct_reference_tables(blocks, theme, lang):
@@ -381,11 +514,12 @@ def main():
         path = app / f'expo-app/data/overlays/{lang}.json'
         overlay = json.loads(path.read_text(encoding='utf-8-sig'))
         old = deepcopy(overlay)
+        place_spoken_card(overlay['grammarGuide'])
         changed = []
         for key, blocks in overlay['grammarGuide'].items():
             revised = clarify(blocks, int(key), lang)
             assert revised == clarify(revised, int(key), lang), (lang, key, 'not idempotent')
-            if revised != blocks:
+            if revised != old['grammarGuide'][key]:
                 changed.append(int(key))
             overlay['grammarGuide'][key] = revised
         assert {k: v for k, v in old.items() if k != 'grammarGuide'} == {k: v for k, v in overlay.items() if k != 'grammarGuide'}

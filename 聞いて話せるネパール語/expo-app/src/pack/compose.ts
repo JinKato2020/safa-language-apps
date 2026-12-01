@@ -10,6 +10,7 @@ import type {
 
 // ネパール語=共通コア (学ぶ対象側)。位置順の配列で持ち、母語側と index で対応。
 export interface NeCore {
+  grammarGuideAudio?: AppData['grammarGuideAudio'];
   similarSounds?: AppData['similarSounds'];
   themes: ThemeMeta[];
   levels: LevelMeta[];
@@ -114,6 +115,7 @@ export function composePack(core: NeCore, overlay: L1Overlay, opts: ComposeOptio
     version: opts.version,
     nativeLang: overlay.nativeLang,
     targetLang: 'ne',
+    grammarGuideAudio: core.grammarGuideAudio,
     THEMES: core.themes,
     LEVELS: core.levels,
     EXAMPLES,

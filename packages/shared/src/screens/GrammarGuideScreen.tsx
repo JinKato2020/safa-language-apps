@@ -4,7 +4,7 @@ import { useLearning } from '../LearningContext';
 import { createFreePracticeSession, type PracticeStage } from '../practicePool';
 // 文法モードの「教材」表示画面。構造化ブロック(goal/h/p/note/table)をネイティブ描画する。
 // RootStack に登録(ヘッダー非表示)のため、自前のトップバー(✕+タイトル)を描く。
-import { Fragment, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { createContext, Fragment, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ScrollView, View, StyleSheet, Pressable, Image, useWindowDimensions, type ImageSourcePropType } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Text } from '../Text';
@@ -17,14 +17,57 @@ import { useI18n } from '../i18n';
 import { partitionLesson, readingGroups, readingCopy, examplePreview, cultureBreaks, type ReadingPart, type ReadingGroup } from '../grammarReading';
 import { useGrammarGuide, useGrammarGuideImageResolver, type GuideBlock, type GuideImage } from '../grammarGuide';
 import { guidePalette, guideStep, type GuidePresentation } from '../grammarPresentation';
+import { guideWithoutReadings } from '../grammarGuideText';
+import { guideAudioRanges, indexGuideAudio, type GuideAudioIndex, type GuideClip } from '../grammarGuideAudio';
+import { LearningSound } from '../LearningSound';
 
 type Nav = NativeStackNavigationProp<RootStackParamList, 'GrammarGuide'>;
 type R = RouteProp<RootStackParamList, 'GrammarGuide'>;
 type GuidePart = Exclude<ReadingPart, 'breaks'> | 'practice';
 
-// **太字** を反映して描画する簡易リッチテキスト。
+const GuidePlayback = createContext<{ index: GuideAudioIndex; play: (clip: GuideClip) => void; label: string } | null>(null);
+function GuideAudioScope({ index, children }: { index: GuideAudioIndex; children: ReactNode }) {
+  const [active, setActive] = useState<{ clip: GuideClip; id: number } | null>(null);
+  const serial = useRef(0);
+  const stop = useCallback(() => setActive(null), []);
+  useFocusEffect(useCallback(() => stop, [stop]));
+  const play = useCallback((clip: GuideClip) => setActive({ clip, id: ++serial.current }), []);
+  const label = useI18n().t('practice.playAudio');
+  const value = useMemo(() => ({ index, play, label }), [index, play, label]);
+  return <GuidePlayback.Provider value={value}>{children}
+    {active && <LearningSound key={active.id} audio={active.clip} onFinished={stop} />}
+  </GuidePlayback.Provider>;
+}
+
 function Rich({ text, style, emphasisColor, heading = false }: { text: string; style?: any; emphasisColor?: string; heading?: boolean }) {
+  const playback = useContext(GuidePlayback);
   const parts = (textDirection(text) === 'rtl' ? isolateLtrInArabic(text) : text).split('**');
+  const plain = parts.join('');
+  const ranges = playback ? guideAudioRanges(plain, playback.index) : [];
+  if (playback && ranges.length) {
+    const renderSlice = (from: number, to: number) => {
+      let offset = 0;
+      return parts.map((part, i) => {
+        const start = offset;
+        offset += part.length;
+        if (start >= to || offset <= from) return null;
+        const value = plain.slice(Math.max(from, start), Math.min(to, offset));
+        return i % 2 ? <Text key={i} style={[styles.bold, emphasisColor && {color: emphasisColor}]}>{value}</Text> : value;
+      });
+    };
+    let end = 0;
+    return <Text style={style} accessibilityRole={heading ? 'header' : undefined} accessibilityLabel={heading ? plain : undefined}>
+      {ranges.map(range => {
+        const before = renderSlice(end, range.start);
+        end = range.end;
+        return <Fragment key={range.start}>{before}<Text accessibilityRole="button"
+          accessibilityLabel={`${playback.label} · ${plain.slice(range.start, range.end)}`}
+          style={styles.audioLink} onPress={event => { event.stopPropagation(); playback.play(range.clip); }}>
+          {renderSlice(range.start, range.end)}
+        </Text></Fragment>;
+      })}{renderSlice(end, plain.length)}
+    </Text>;
+  }
   return (
     <Text style={style} accessibilityRole={heading ? 'header' : undefined}>
       {parts.map((p, i) =>
@@ -170,16 +213,23 @@ function Block({ b, ss }: { b: GuideBlock; ss: ReturnType<typeof useScaleStyle> 
 
 function ReadingAccordion({ group, example, ss, copy }: { group: ReadingGroup; example: boolean; ss: ReturnType<typeof useScaleStyle>; copy: ReturnType<typeof readingCopy> }) {
   const [open, setOpen] = useState(false);
+  const playback = useContext(GuidePlayback);
   const preview = example ? examplePreview(group) : '';
+  const title = group.title.replace(/\*\*/g, '');
+  const hasTitleAudio = playback && guideAudioRanges(title, playback.index).length > 0;
+  const toggle = { accessibilityRole: 'button' as const, accessibilityLabel: title,
+    accessibilityState: { expanded: open }, onPress: () => setOpen(v => !v) };
+  const toggleText = <Text style={[styles.actionText, ss(13, 21)]}>{open ? copy.hide : copy.open} {open ? '−' : '+'}</Text>;
+  const heading = <View style={styles.accordionHeading}>
+    <Rich text={group.title} style={[styles.bold, ss(16, 26), styles.flexText]} />
+    {hasTitleAudio ? <Pressable {...toggle} style={styles.accordionToggle}>{toggleText}</Pressable> : toggleText}
+  </View>;
   return <View style={styles.accordion}>
-    <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} onPress={() => setOpen(!open)} style={styles.accordionButton}>
-      <View style={styles.accordionHeading}>
-        <Rich text={group.title} style={[styles.bold, ss(16, 26), styles.flexText]} />
-        <Text style={[styles.actionText, ss(13, 21)]}>{open ? copy.hide : copy.open} {open ? '−' : '+'}</Text>
-      </View>
-      {!open && !!preview && <Text style={[styles.previewText, ss(18, 29)]}>{preview}</Text>}
-      {!open && !!group.subtitle && <Text style={[styles.p, ss(15, 25)]}>{group.subtitle}</Text>}
-    </Pressable>
+    <View style={styles.accordionButton}>
+      {hasTitleAudio ? heading : <Pressable {...toggle} hitSlop={8}>{heading}</Pressable>}
+      {!open && !!preview && <Rich text={preview} style={[styles.previewText, ss(18, 29)]} />}
+      {!open && !!group.subtitle && <Rich text={group.subtitle} style={[styles.p, ss(15, 25)]} />}
+    </View>
     {open && <View style={styles.accordionBody}><LessonBlocks blocks={group.blocks} ss={ss} /></View>}
   </View>;
 }
@@ -239,11 +289,15 @@ export default function GrammarGuideScreen() {
   const scroll = useRef<ScrollView>(null);
   const guide = useGrammarGuide();
   const blocks: GuideBlock[] = (guide && guide[String(themeId)]) || [];
-  const sections = useMemo(() => partitionLesson(blocks), [blocks]);
+  const isNepali = data.targetLang === 'ne';
+  const index = useMemo(() => isNepali ? indexGuideAudio(data) : null, [isNepali, data]);
+  const sections = useMemo(() => partitionLesson(isNepali ? guideWithoutReadings(blocks) : blocks), [blocks, isNepali]);
   const readingParts = ['rules', 'reference', 'examples'] as const;
   const parts: GuidePart[] = practiceSession ? ['rules', 'reference', 'practice'] : readingParts.filter(key => sections[key].length > 0);
   const selected = parts.includes(part) ? part : 'rules';
   const selectedBlocks = selected === 'practice' ? [] : selected === 'reference' && practiceSession ? [...sections.reference, ...sections.examples] : sections[selected];
+  const wrapLesson = (children: ReactNode) => index
+    ? <GuideAudioScope index={index}>{children}</GuideAudioScope> : children;
   const groups = readingGroups(selectedBlocks, copy.extra);
   const choose = (next: GuidePart) => { setPart(next); scroll.current?.scrollTo({ y: 0, animated: false }); };
   useEffect(() => { setPart('rules'); scroll.current?.scrollTo({ y: 0, animated: false }); }, [themeId, lang]);
@@ -291,8 +345,11 @@ export default function GrammarGuideScreen() {
               {learning?.error && <Text style={[styles.p, { color: '#9f1239' }, ss(16, 26)]}>{trCopy('c_fdcfe86cc0c7', '出題セットを保存できませんでした。もう一度お試しください。', 'Could not save the practice set. Please retry.')}</Text>}
             </> : selected === 'reference' || selected === 'examples' ? <>
               <Text style={[styles.p, ss(15, 25)]}>{selected === 'examples' ? copy.examplesHint : copy.referenceHint}</Text>
-              {groups.map((group, i) => <ReadingAccordion key={i} group={group} example={selected === 'examples'} copy={copy} ss={ss} />)}
-            </> : <LessonBlocks blocks={selectedBlocks} ss={ss} />}
+              {wrapLesson(groups.map((group, i) => <ReadingAccordion key={i} group={group} example={selected === 'examples'} copy={copy} ss={ss} />))}
+            </> : wrapLesson(<>
+              {!!index?.size && <Text style={[styles.recordLabel, ss(13, 20)]}>{copy.audioHint}</Text>}
+              <LessonBlocks blocks={selectedBlocks} ss={ss} />
+            </>)}
             {!practiceSession && <Pressable accessibilityRole="button" onPress={() => nav.navigate('Practice', { themeId, mode: 'grammar', examplesOnly: true, challenge: false })} style={styles.practiceAction}><Text style={[styles.practiceText, ss(16, 25)]}>{copy.practice} →</Text></Pressable>}
           </View>
         )}
@@ -303,6 +360,7 @@ export default function GrammarGuideScreen() {
 }
 
 const styles = StyleSheet.create({
+  audioLink: { textDecorationLine: 'underline', color: '#075978' },
   tableStack: { width: '100%', marginBottom: 16 },
   tableRecord: { padding: 14, marginBottom: 10, borderWidth: 1, borderColor: colors.line, borderRadius: 12 },
   recordField: { marginBottom: 10 },
@@ -315,6 +373,7 @@ const styles = StyleSheet.create({
   accordion: { borderWidth: 1, borderColor: '#bfdbfe', borderRadius: 12, marginBottom: 12, overflow: 'hidden' },
   accordionButton: { padding: 14, minHeight: 52, backgroundColor: '#eff6ff' },
   accordionHeading: { flexDirection: 'row', alignItems: 'flex-start', gap: 10 },
+  accordionToggle: { minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' },
   flexText: { flex: 1, minWidth: 0 },
   accordionBody: { padding: 14 },
   previewText: { color: '#064e3b', marginTop: 8 },

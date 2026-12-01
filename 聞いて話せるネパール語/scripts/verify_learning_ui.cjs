@@ -12,6 +12,7 @@ modules.compose=compile(source('聞いて話せるネパール語/expo-app/src/p
 const quizAudio=Object.fromEntries([...source('聞いて話せるネパール語/expo-app/src/pack/quizAudio.ts').matchAll(/^\s*(".*"): require\(/gm)].map((match,i)=>[JSON.parse(match[1]),i+1]));
 const core=JSON.parse(source('聞いて話せるネパール語/expo-app/data/ota-baseline/core.json'));
 core.similarSounds=JSON.parse(source('聞いて話せるネパール語/expo-app/data/similar-sounds.json'));
+core.grammarGuideAudio=JSON.parse(source('聞いて話せるネパール語/expo-app/data/grammar-guide-audio.json'));
 const overlays={},strings={};for(const lang of ['ja','en']){overlays[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/data/overlays/${lang}.json`));strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));}
 if(process.argv.some(a=>a.startsWith('--korean-'))){
   overlays.ko=JSON.parse(source('聞いて話せるネパール語/expo-app/data/overlays/ko.json'));strings.ko=JSON.parse(source('聞いて話せるネパール語/expo-app/src/i18n/ko.json'));
@@ -30,6 +31,8 @@ const arabicDictionary=process.argv.includes('--arabic-dictionary');
 const arabicModes=process.argv.includes('--arabic-modes');
 const studyModes=process.argv.includes('--study-modes');
 const grammarClarity=process.argv.includes('--grammar-clarity');
+const guideAudio=process.argv.includes('--guide-audio');
+for(const name of ['grammarGuideAudio','grammarGuideText']) modules[name]=compile(source(`packages/shared/src/${name}.ts`));
 const homeNotices=process.argv.includes('--home-notices');
 const tabDesigns=process.argv.includes('--tab-designs');
 modules.Text=compile(source('packages/shared/src/Text.tsx'));
@@ -41,7 +44,7 @@ if(homeNotices){
     strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));
   }
 }
-if(tabDesigns||studyModes||grammarClarity)for(const lang of ['ko','ar']){
+if(tabDesigns||studyModes||grammarClarity||guideAudio)for(const lang of ['ko','ar']){
   overlays[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/data/overlays/${lang}.json`));
   strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));
 }
@@ -64,7 +67,7 @@ const React=require('react'),h=React.createElement;window.caseInfo={lang:'ja',sc
 const flat=s=>Object.assign({},...(Array.isArray(s)?s.flat(Infinity):[s]).filter(Boolean));
 function css(style,view=false){const s=flat(style),out=view?{position:'relative',display:'flex',flexDirection:'column',flexShrink:0,minWidth:0,minHeight:0,borderWidth:0,borderStyle:'solid'}:{};for(const[k,v]of Object.entries(s)){
 if(k==='writingDirection')out.direction=v;else if(k==='paddingHorizontal'){out.paddingLeft=v;out.paddingRight=v;}else if(k==='paddingVertical'){out.paddingTop=v;out.paddingBottom=v;}else if(k==='marginHorizontal'){out.marginLeft=v;out.marginRight=v;}else if(k==='marginVertical'){out.marginTop=v;out.marginBottom=v;}else if(k==='lineHeight')out[k]=v*window.caseInfo.scale+'px';else if(k==='fontSize')out[k]=v*window.caseInfo.scale;else out[k]=v;}return out;}
-const View=React.forwardRef((p,ref)=>{const el=React.useRef(null),gesture=React.useRef(null);React.useImperativeHandle(ref,()=>({measureInWindow:cb=>{const r=el.current.getBoundingClientRect();cb(r.x,r.y,r.width,r.height);}}));React.useEffect(()=>{if(!p.onLayout)return;const r=new ResizeObserver(()=>p.onLayout({nativeEvent:{layout:{width:el.current.clientWidth,height:el.current.clientHeight}}}));r.observe(el.current);return()=>r.disconnect();},[p.onLayout]);const event=e=>({nativeEvent:{pageX:e.clientX,pageY:e.clientY}});const state=e=>({x0:gesture.current.x,y0:gesture.current.y,moveX:e.clientX,moveY:e.clientY,dx:e.clientX-gesture.current.x,dy:e.clientY-gesture.current.y,numberActiveTouches:1});return h('div',{ref:el,'data-testid':p.testID,style:{...css(p.style,true),...(p.pointerEvents==='none'?{pointerEvents:'none'}:{})},onPointerDown:e=>{if(p._pan){gesture.current={x:e.clientX,y:e.clientY,active:false};(e.target.closest('button')??el.current).setPointerCapture(e.pointerId);}},onPointerMoveCapture:e=>{if(!p._pan||!gesture.current)return;const g=state(e);if(!gesture.current.active&&p._pan.onMoveShouldSetPanResponderCapture?.(event(e),g)){gesture.current.active=true;el.current.setPointerCapture(e.pointerId);p._pan.onPanResponderGrant?.(event(e),g);}if(gesture.current.active)p._pan.onPanResponderMove?.(event(e),g);},onPointerUpCapture:e=>{if(gesture.current?.active)p._pan.onPanResponderRelease?.(event(e),state(e));p.onTouchEnd?.(event(e));gesture.current=null;},onPointerCancel:e=>{if(gesture.current?.active)p._pan.onPanResponderTerminate?.();p.onTouchCancel?.();gesture.current=null;}},p.children);});
+const View=React.forwardRef((p,ref)=>{const el=React.useRef(null),gesture=React.useRef(null);React.useImperativeHandle(ref,()=>({measureInWindow:cb=>{const r=el.current.getBoundingClientRect();cb(r.x,r.y,r.width,r.height);}}));React.useEffect(()=>{const node=el.current;if(!p.onLayout||!node)return;const r=new ResizeObserver(()=>{if(el.current===node)p.onLayout({nativeEvent:{layout:{width:node.clientWidth,height:node.clientHeight}}});});r.observe(node);return()=>r.disconnect();},[p.onLayout]);const event=e=>({nativeEvent:{pageX:e.clientX,pageY:e.clientY}});const state=e=>({x0:gesture.current.x,y0:gesture.current.y,moveX:e.clientX,moveY:e.clientY,dx:e.clientX-gesture.current.x,dy:e.clientY-gesture.current.y,numberActiveTouches:1});return h('div',{ref:el,'data-testid':p.testID,style:{...css(p.style,true),...(p.pointerEvents==='none'?{pointerEvents:'none'}:{})},onPointerDown:e=>{if(p._pan){gesture.current={x:e.clientX,y:e.clientY,active:false};(e.target.closest('button')??el.current).setPointerCapture(e.pointerId);}},onPointerMoveCapture:e=>{if(!p._pan||!gesture.current)return;const g=state(e);if(!gesture.current.active&&p._pan.onMoveShouldSetPanResponderCapture?.(event(e),g)){gesture.current.active=true;el.current.setPointerCapture(e.pointerId);p._pan.onPanResponderGrant?.(event(e),g);}if(gesture.current.active)p._pan.onPanResponderMove?.(event(e),g);},onPointerUpCapture:e=>{if(gesture.current?.active)p._pan.onPanResponderRelease?.(event(e),state(e));p.onTouchEnd?.(event(e));gesture.current=null;},onPointerCancel:e=>{if(gesture.current?.active)p._pan.onPanResponderTerminate?.();p.onTouchCancel?.();gesture.current=null;}},p.children);});
 // Fabric iOS swaps physical alignment for RTL Yoga nodes. CSS alone misses this bug.
 const LayoutDirection=React.createContext('ltr');
 function withLayout(Component){return React.forwardRef((p,ref)=>{const inherited=React.useContext(LayoutDirection),style=flat(typeof p.style==='function'?p.style({pressed:false}):p.style);return h(LayoutDirection.Provider,{value:style.direction&&style.direction!=='inherit'?style.direction:inherited},h(Component,{...p,ref}));});}
@@ -73,7 +76,7 @@ function Text(p){
   let alignment=s.textAlign;
   if(${arabicAlignment}&&yoga==='rtl')alignment=alignment==='right'?'left':alignment==='left'?'right':alignment;
   const textStyle=css(p.style);textStyle.direction=s.writingDirection??'inherit';
-  return h(LayoutDirection.Provider,{value:yoga},h('span',{'data-testid':p.testID,'data-native-text':'true','data-requested-align':s.textAlign,'data-yoga-direction':yoga,role:p.accessibilityRole==='header'?'heading':undefined,style:{whiteSpace:'pre-wrap',overflowWrap:'anywhere',...textStyle,textAlign:alignment}},p.children));
+  return h(LayoutDirection.Provider,{value:yoga},h('span',{'data-testid':p.testID,'data-native-text':'true','data-requested-align':s.textAlign,'data-yoga-direction':yoga,role:p.accessibilityRole==='header'?'heading':p.accessibilityRole,onClick:p.onPress,'aria-label':p.accessibilityLabel,style:{whiteSpace:'pre-wrap',overflowWrap:'anywhere',...textStyle,textAlign:alignment}},p.children));
 }
 function Pressable(p){const timer=React.useRef();React.useEffect(()=>()=>clearTimeout(timer.current),[]);const stop=()=>clearTimeout(timer.current);return h('button',{'aria-label':p.accessibilityLabel,'aria-expanded':p.accessibilityState?.expanded,'aria-selected':p.accessibilityState?.selected,'aria-checked':p.accessibilityState?.checked,disabled:p.disabled,onClick:p.onPress,onPointerDown:e=>{if(p.disabled)return;p.onPressIn?.();const event={nativeEvent:{pageX:e.clientX,pageY:e.clientY}};if(p.onLongPress)timer.current=setTimeout(()=>p.onLongPress(event),p.delayLongPress??500);},onPointerUp:stop,onPointerLeave:stop,onPointerCancel:stop,'data-testid':p.testID,role:['tab','radio'].includes(p.accessibilityRole)?p.accessibilityRole:undefined,style:{font:'inherit',textAlign:'left',...css(typeof p.style==='function'?p.style({pressed:false}):p.style,true)}},typeof p.children==='function'?p.children({pressed:false}):p.children);}
 const ScrollView=React.forwardRef((p,ref)=>{const el=React.useRef(null);React.useImperativeHandle(ref,()=>({scrollTo:({y})=>el.current.scrollTo(0,y),scrollToEnd:()=>el.current.scrollTo(0,el.current.scrollHeight)}));return h('div',{ref:el,'data-testid':p.testID,style:{scrollbarGutter:'stable',overflowY:p.horizontal||p.scrollEnabled===false?'hidden':'auto',overflowX:p.horizontal?'auto':'hidden',flex:p.horizontal?'0 0 auto':1,minHeight:0,...css(p.style,true)}},h('div',{style:{...css(p.contentContainerStyle,true),...(p.horizontal?{flexDirection:'row',width:'max-content'}:{}),...(flat(p.contentContainerStyle).flexGrow?{minHeight:'100%'}:{})}},p.children));});
@@ -988,6 +991,60 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
       }
       assert.deepEqual(errors,[]);return;
     }
+    if(guideAudio){
+      for(const lang of ['ja','en','ko','ar']){
+        await page.setViewportSize({width:375,height:812});
+        await page.evaluate(l=>window.boot(l,true,{name:'GrammarGuide',params:{themeId:1,title:'1'}}),lang);
+        const audit=await page.evaluate(()=>{
+          const {guideWithoutReadings}=require('grammarGuideText');
+          const {indexGuideAudio,guideAudioRanges}=require('grammarGuideAudio');
+          const index=indexGuideAudio(window.data), remaining=[], reachable=new Set();
+          for(const [id, blocks] of Object.entries(window.data.GRAMMAR_GUIDE)){
+            for(const b of guideWithoutReadings(blocks)){
+              if(b.presentation?.role==='reading') remaining.push(id);
+              for(const t of [b.text,...(b.headers??[]),...(b.rows??[]).flat()].filter(Boolean)){
+                for(const range of guideAudioRanges(t.replace(/\*\*/g,''),index))reachable.add(range.clip.sha256);
+                if(/vidyārthī|gharmā|hoinã|sāthīsãga|kattiko|malāī|uhā̃le|(?:^|[^a-z])(?:ī|ā)(?![a-z])/u.test(t)) remaining.push(id+' '+t);
+              }
+            }
+          }
+          const exact=guideAudioRanges('म विद्यार्थी हुँ।',index);
+          const testIndex=new Map([['घर',1],['घरमा छ',2],['छ',3]]);
+          const sample=guideWithoutReadings([{type:'table',headers:['Form and reading','Reading','Meaning'],rows:[['म / ma\nI','ma','I']]},
+            {type:'p',text:'म (I) • मलाई (malāī, to me) • पढ्दै छु (I am reading)'}]);
+          return {themes:Object.keys(window.data.GRAMMAR_GUIDE).length, remaining, exact, sample,
+            unreachable:[...index.keys()].filter(s=>!reachable.has(index.get(s).sha256)),
+            missing:['घरहरू','घर','छ','मा','म घरमा छु र ऊ घरमा छ।'].flatMap(s=>guideAudioRanges(s,testIndex)),
+            phrase:guideAudioRanges('घरमा छ।',testIndex)};
+        });
+        assert.equal(audit.themes,36);assert.deepEqual(audit.remaining,[]);assert.deepEqual(audit.unreachable,[]);assert.equal(audit.exact.length,1);
+        assert.deepEqual(audit.missing,[]);assert.equal(audit.phrase.length,1);assert.equal(audit.phrase[0].clip,2);
+        assert.deepEqual(audit.sample[0].rows,[['म\nI','I']]);assert.equal(audit.sample[1].text,'म (I) • मलाई (to me) • पढ्दै छु (I am reading)');
+        const label=strings[lang].practice.playAudio+' · म विद्यार्थी हुँ।';
+        const trigger=page.getByRole('button',{name:label,exact:true}).first();
+        await trigger.click();await page.waitForFunction(()=>window.events.filter(e=>e[0]==='audio').length===1);
+        await trigger.click();await page.waitForFunction(()=>window.events.filter(e=>e[0]==='audio').length===2);
+        const expected={uri:audit.exact[0].clip.url};
+        assert.deepEqual(await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').map(e=>e[1])),[expected,expected]);
+        assert.equal(await page.evaluate(()=>window.activeAudio.size),1);
+        await page.getByRole('tab').nth(1).click();assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
+        await page.evaluate(()=>window.navigate('GrammarGuide',{themeId:35,title:'35'}));
+        await page.getByRole('tab').nth(1).click();
+        const conjugation=page.getByRole('button',{name:/लेख्नु.*·/,expanded:false}).first();
+        await conjugation.waitFor();
+        const hearWord=page.getByRole('button',{name:strings[lang].practice.playAudio+' · लेख्नु',exact:true}).first();
+        assert.equal(await hearWord.count(),0);assert.equal(await conjugation.getAttribute('aria-expanded'),'false');
+        await conjugation.click();await page.getByRole('button',{name:/लेख्नु.*·/,expanded:true}).first().waitFor();
+        await page.evaluate(()=>window.navigate('GrammarGuide',{themeId:5,title:'5'}));
+        await page.getByRole('tab').first().click();
+        const sentence='म बसबाट जान्छु।', before=await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length);
+        await page.getByRole('button',{name:strings[lang].practice.playAudio+' · '+sentence,exact:true}).first().click();
+        await page.waitForFunction(n=>window.events.filter(e=>e[0]==='audio').length===n+1,before);
+        assert.deepEqual(await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').at(-1)[1]),{uri:core.grammarGuideAudio[sentence].url});
+        console.log('PASS '+lang+': 36 lessons, complete sentence and table replay, no word or conjugation buttons, stops on tab change');
+      }
+      assert.deepEqual(errors,[]);return;
+    }
     if(grammarClarity){
       for(const lang of ['ja','en','ko','ar'])for(const [width,scale]of[[390,1],[320,1.4]]){
         const copy=await page.evaluate(lang=>require('grammarReading').readingCopy(lang),lang);
@@ -1024,7 +1081,7 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
             const overflow=await page.evaluate(()=>[...document.querySelectorAll('div,span')].filter(e=>{const b=e.getBoundingClientRect();return b.width>0&&b.x>=0&&b.right>innerWidth+2;}).map(e=>e.textContent.slice(0,70)));
             assert.deepEqual(overflow,[],`${lang}/${theme.id}/${width}/${part} text overflow`);
             if(['ja','en'].includes(lang)&&[3,21,23].includes(theme.id)&&part===copy.rules){
-              const rule=theme.id===23?(lang==='ja'?'2. 語尾の基本：オ → イ／ア':'2. The ending pattern: o → ī / ā'):theme.id===21?(lang==='ja'?'4. पर्छ → पर्यो：必要が生じた':'4. पर्छ → पर्यो: a need arose'):(lang==='ja'?'3. मलाई＋感覚＋लाग्नु：誰がどう感じる？':'3. मलाई + sensation + लाग्नु: who feels it?');
+              const rule=theme.id===23?(lang==='ja'?'2. 語尾の基本：オ → イ／ア':'2. The ending pattern: ◌ो → ◌ी / ◌ा'):theme.id===21?(lang==='ja'?'4. पर्छ → पर्यो：必要が生じた':'4. पर्छ → पर्यो: a need arose'):(lang==='ja'?'3. मलाई＋感覚＋लाग्नु：誰がどう感じる？':'3. मलाई + sensation + लाग्नु: who feels it?');
               await page.getByRole('heading',{name:rule,exact:true}).scrollIntoViewIfNeeded();
               await page.screenshot({path:path.join(work,`previews/grammar-${lang}-${theme.id}-${width}.png`)});
             }

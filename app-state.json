@@ -1,6 +1,6 @@
 {
   "_about": "App家族(聞いて話せるシリーズ)の横断状態ファイル。セッション分離の調整レイヤ。各セッションは開始時に読み、節目で更新する。安定仕様(不変)は『ポスター成果物契約.md』、本ファイルは動的状態。",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "coordinationModel": {
     "mode": "session-separation + app-state.json",
     "rule": "App固有作業はApp別セッションで並行可。共有コードは sharedLock を取得した1セッションだけが編集する。司令塔(全集約)モデルは廃止(=1セッションにコンテキストが肥大して上限に達する原因だった)。真に横断的な一括処理が要る時だけ workflow で一時的に起動する。",
@@ -11,6 +11,14 @@
     ]
   },
   "sharedLock": null,
+  "nepaliBuild_2_2_15": {"platform":"iOS","branch":"codex/nepali-2.2.15","submit":true,"content":"文法教材の4言語改訂と比較表26節、333例文のタップ再生を同梱。教材の基準は公開中のOTA 1228。"},
+  "nepaliGrammarSentenceTables_2026-12-01": "全36教材を確認し、23テーマ26節を比較表（66例）に改訂。文法教材ではローマ字読みを外し、下線の例文333文だけをタップ再生（Hemkala新規235・既存98）。単語・活用形単体・後置詞は対象外。4言語の画面試験、全音源のデコード・梱包、型検査、OTA読込を確認。対応シェルのビルドと本番配信は未実施。",
+  "nepaliGrammarScope_2026-12-01": "全34テーマと付録A・Bを確認し、17テーマの節や補足の配置を4言語で改訂。基本ルール188節を178節に整理。テーマ3に状態・感覚、4に傾向・変化、6に時間・費用の質問を収録。ローカル検証済み。OTA未配信。",
+  "nepaliGrammarTheme2_2026-12-01": "テーマ2の基本ルールに、場所を指す3語、ペンで比べる同定・存在・所持・所在、छ／छैनの肯定・否定の3表を配置。日英韓アの教材と日英マスターに反映し、旧・新両方の教材表示用データを確認。音声生成・OTA配信は未実施。",
+  "nepaliGrammarGuideTap_2026-12-01": "文法34テーマ＋付録A/Bの教材画面でローマ字読みを外し、収録済みのデーヴァナーガリーをタップ再生。4言語のローカル画面試験、型検査、OTA読込試験を確認。教材修正中のため新規音声・ビルド・配信は未実施。次のシェル更新後は共通コアのgrammarGuideAudioに本文と音源参照を追加してOTA差し替え可能。",
+  "nepaliGrammarOTA1228": "テーマ1③の否定表を②と同じ主語7行・同じ順序に統一。4言語の教材をOTA 1228で公開。公開目録2か所と本文を再取得し、②・⑤が前版と同じこと、③の主語と否定形の対応を確認。",
+  "nepaliSoundsOTA1227": "ホーム「似た発音」に「時・集会・羊を聞き分ける」を追加。बेला／भेला で語頭の b・bh、भेला／भेडा で後半の lā・ḍā を比較。OTA 1227を公開し、R2と旧版用GitHubの目録、4言語のカードと公開音声3件を確認。",
+  "nepaliGrammarTheme1_2026-12-01": "OTA 1226をR2とGitHubの互換目録へ公開。文法テーマ1の②・③・⑤に主語別7行、否定4型、हो・छの4組の表を収録。ホーム「似た発音」の先頭に दुःख／ढुक्क と कपाल／कपडा を追加。2.2.14内蔵の既存教材を引き継ぎ、日英韓アの公開教材、新規2組と公開音声4件のハッシュ・デコードを確認。",
   "nepaliMainIntegration_2026-12-01": "2.2.14（09ec7b2）までの4リリース、日英韓ア各6枚のストア完成PNG（2622×1206）、4言語ストア文面、プライバシーポリシーと運用資料をmainへ統合。発音教材はexpo-app/data/similar-sounds.json、教材配信はscripts/publish_content_ota.ps1。",
   "nepaliBuild_2_2_14": {"platform":"iOS","branch":"codex/nepali-2.2.14","commit":"09ec7b241f3cb619c8ef167f1bc69cf74e613573","run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/45847588531","submit":true,"status":"2026-11-27 GitHub Actions受付済み。TestFlight自動提出を指定。","content":"ホームの再開・復習ボタンを削除。似た発音の30組と独立したhの音声例を同梱し、以後は教材OTAで差し替え可能。"},
   "nepaliSoundsOTAAndHome_2026-11-26": "ローカル実装。「似た発音」の正本はネパール語版 expo-app/data/similar-sounds.json。対応版を1回ビルドした後、単語・音節ペア、並び順、4言語解説は既存 scripts/publish_content_ota.ps1 でR2配信。24組の単語、下点の音節6組（t/ṭ、d/ḍ、th/ṭh、dh/ḍh、n/ṇ、s/ṣ）、独立したhの見本हात。ホームの復習ボタンを削除。4言語UI・型検査・59音源・模擬OTA差替え／不正更新の拒否を確認。ビルド・本番配信前。",
@@ -158,7 +166,7 @@
         ]
       },
       "developmentVersion": "2.2.5",
-      "contentOTAVersion": 1225,
+      "contentOTAVersion": 1228,
       "contentManifest": "https://content.safa-lang.com/nepali/_manifest.json",
       "latestNativeBuild": {
         "version": "2.2.5",

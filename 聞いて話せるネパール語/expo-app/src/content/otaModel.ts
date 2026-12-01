@@ -45,6 +45,15 @@ export function validateContent(core: any, overlay: any, lang: string) {
       assertFile(e.audio);
     }
   }
+  if (core.grammarGuideAudio !== undefined) {
+    const clips = core.grammarGuideAudio;
+    if (!clips || typeof clips !== 'object' || Array.isArray(clips)) throw new Error('Invalid grammar guide recordings');
+    for (const [sentence, clip] of Object.entries<ContentFile>(clips)) {
+      if (!/[\u0900-\u097f]/.test(sentence)) throw new Error('Missing Nepali text for guide recording');
+      assertFile(clip);
+      if (clip.bytes > 512000) throw new Error('Grammar guide recording exceeds the learning audio limit');
+    }
+  }
   if (core.similarSounds !== undefined) {
     const lesson=core.similarSounds;
     const text=(v: unknown)=>typeof v==='string' && v.trim().length>0;

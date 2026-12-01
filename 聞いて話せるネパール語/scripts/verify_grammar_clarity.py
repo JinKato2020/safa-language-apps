@@ -3,8 +3,10 @@ import argparse
 import json
 import re
 import subprocess
+from copy import deepcopy
 from pathlib import Path
 from nepali_rule_clarifications import RULES, clarify
+from nepali_lesson_placement import place_sections, place_spoken_card
 from package_beginner_grammar_update import markdown
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -13,6 +15,23 @@ APP = ROOT / '聞いて話せるネパール語'
 
 def verify(baseline=None):
     changed = {}
+    for lang in ('ja', 'en', 'ko', 'ar'):
+        guides = json.loads((APP / f'expo-app/data/overlays/{lang}.json').read_text(encoding='utf-8-sig'))['grammarGuide']
+        assert len(guides) == 36
+        for key, blocks in guides.items():
+            assert place_sections(deepcopy(blocks), int(key), lang) == blocks
+            sections = [int(b['text'].split('.')[0]) for b in blocks
+                        if b['type'] == 'h' and re.match(r'^\d+\. ', b['text'])]
+            assert sections == list(range(1, len(sections) + 1)), (lang, key, 'rule numbering')
+        titles = [b['text'] for b in guides['3'] if b['type'] == 'h' and re.match(r'^\d+\. ', b['text'])]
+        assert len(titles) == 3
+        assert 'राम्रो हुन्छ' not in json.dumps(guides['3'], ensure_ascii=False)
+        assert 'एक घण्टा लाग्छ' not in json.dumps(guides['3'], ensure_ascii=False)
+        for key, terms in {'4': ['वसन्तमा यहाँको मौसम राम्रो हुन्छ।', 'अभ्यासले उच्चारण अझ राम्रो हुन्छ।'],
+                           '6': ['कति समय लाग्छ?', 'कति पैसा लाग्छ?', 'एक घण्टा लाग्यो।'],
+                           '29': ['पढिरहेको मान्छे']}.items():
+            assert all(t in json.dumps(guides[key], ensure_ascii=False) for t in terms), (lang, key)
+        assert [key for key, blocks in guides.items() if any(b.get('lessonSupplement', {}).get('id') == 'paincha-available' for b in blocks)] == ['21']
     for lang in ('ja', 'en'):
         path = APP / f'expo-app/data/overlays/{lang}.json'
         data = json.loads(path.read_text(encoding='utf-8-sig'))
@@ -53,6 +72,7 @@ def verify(baseline=None):
             original = json.loads(subprocess.check_output(['git', 'show', f'{baseline}:{path.relative_to(ROOT).as_posix()}'], cwd=ROOT))
             assert {k: v for k, v in original.items() if k != 'grammarGuide'} == {k: v for k, v in data.items() if k != 'grammarGuide'}, 'Only guides may change'
             changed[lang] = [int(k) for k in guides if guides[k] != original['grammarGuide'][k]]
+            place_spoken_card(original['grammarGuide'])
             for key in guides:
                 assert [b for b in guides[key] if b.get('lessonSupplement')] == [b for b in original['grammarGuide'][key] if b.get('lessonSupplement')], 'Culture cards must be preserved'
     print(json.dumps({'reviewedThemesPerLanguage': 36, 'clarifiedRules': len(RULES), 'changedThemes': changed,

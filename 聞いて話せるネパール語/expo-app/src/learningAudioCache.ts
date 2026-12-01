@@ -2,11 +2,13 @@ import * as FileSystem from 'expo-file-system/legacy';
 import type { LearningAudio, LearningAudioResolver } from '@safa/shared';
 import { contentHash } from './content/otaModel';
 import { INTRO_AUDIO } from './introAudio';
+import { GUIDE_SENTENCE_ASSETS } from './guideSentenceAssets';
 
 const pending = new Map<string, ReturnType<LearningAudioResolver>>();
 async function readClip(audio: LearningAudio) {
   if (!/^[a-f0-9]{64}$/.test(audio.sha256) || !Number.isSafeInteger(audio.bytes) || audio.bytes < 1 || audio.bytes > 512000) return null;
   if (INTRO_AUDIO[audio.sha256]) return INTRO_AUDIO[audio.sha256];
+  if (GUIDE_SENTENCE_ASSETS[audio.sha256]) return GUIDE_SENTENCE_ASSETS[audio.sha256];
   if (!/^https:\/\//.test(audio.url) || !FileSystem.documentDirectory) return null;
   const dir=FileSystem.documentDirectory+'intro-audio/', uri=dir+audio.sha256+'.mp3', temp=uri+'.part';
   async function valid(file: string) {

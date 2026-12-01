@@ -93,6 +93,8 @@ export type AppData = {
   CONV_VOCAB?: GrammarVocab;
   /** 文法教材(ルール解説)。composeでL1解決済み(overlay.grammarGuide)。未提供=教材ボタン非表示。OTA配信。 */
   GRAMMAR_GUIDE?: Record<string, unknown[]> | null;
+  /** Optional curriculum recordings, keyed by the exact Nepali text spoken. */
+  grammarGuideAudio?: Record<string, import('./learning').LearningAudio>;
   /** Optional localized label for grammar exercises with no recording. */
   grammarTextOnlyLabel?: string;
   /** 日本語文の読み補助 (かな+ローマ字)。聞き流しのネパール語UI時に使用。Claude API 生成 */

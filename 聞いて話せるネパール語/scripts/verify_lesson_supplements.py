@@ -5,6 +5,7 @@ import collections
 import json
 import re
 from nepali_lesson_breaks import CARDS,SOURCES,extra_blocks,_EDITORIAL
+from nepali_lesson_placement import place_spoken_card
 import hashlib
 
 def main():
@@ -40,6 +41,7 @@ def main():
         before=read(a.work/'live'/next(e['url'].rsplit('/',1)[1] for e in old['packs'] if e['l1']==lang))
         after=read(a.work/'publish'/next(e['url'].rsplit('/',1)[1] for e in new['packs'] if e['l1']==lang))
         assert before['grammarThemeNames']==after['grammarThemeNames']
+        place_spoken_card(before['grammarGuide'])
         for key,bs in after['grammarGuide'].items():
             base=[b for b in bs if not b.get('lessonSupplement')]
             oldbase=[b for b in before['grammarGuide'][key] if not b.get('lessonSupplement')]

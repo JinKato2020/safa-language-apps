@@ -25,14 +25,31 @@ I am a student.
 
 ### 2. Personal forms
 
-Compare **म हुँ** (I am…, an identity ending) / **हामी हौं** (we are…, an identity ending) / **यो हो** (this is…, an identity ending).
- Respectful तपाईं, तपाईंहरू, उहाँ and उहाँहरू take **हुनुहुन्छ**; this honorific verb form does not change for gender or number.
+With “student”, use **हुँ** for I and **हौं** for we. The respectful **हुनुहुन्छ** stays the same for one person or several, regardless of gender.
+
+| Subject | Identity form |
+| --- | --- |
+| म / ma<br>I | **हुँ** / hũ |
+| हामी / hāmī<br>we | **हौं** / haũ |
+| तपाईं / tapāĩ<br>you | **हुनुहुन्छ** / hunuhuncha |
+| तपाईंहरू / tapāĩharū<br>you all | **हुनुहुन्छ** / hunuhuncha |
+| उहाँ / uhā̃<br>he / she (respectful) | **हुनुहुन्छ** / hunuhuncha |
+| उहाँहरू / uhā̃harū<br>they (respectful) | **हुनुहुन्छ** / hunuhuncha |
+| यो / yo<br>this | **हो** / ho |
 
 ### 3. Negation with होइन
 
-Replace हो with **होइन**: यो किताब होइन (this is not a book).
- Use **होइनँ** with I, **होइनौं** with we and **हुनुहुन्न** with a respectful subject.
- Do not form this negative by combining हो and छैन.
+With म (I), use **होइनँ** at the end. म विद्यार्थी होइनँ। (ma vidyārthī hoinã) means “I am not a student.”
+
+| Subject | Negative identity form |
+| --- | --- |
+| म / ma<br>I | **होइनँ** / hoinã |
+| हामी / hāmī<br>we | **होइनौं** / hoinaũ |
+| तपाईं / tapāĩ<br>you | **हुनुहुन्न** / hunuhunna |
+| तपाईंहरू / tapāĩharū<br>you all | **हुनुहुन्न** / hunuhunna |
+| उहाँ / uhā̃<br>he / she (respectful) | **हुनुहुन्न** / hunuhunna |
+| उहाँहरू / uhā̃harū<br>they (respectful) | **हुनुहुन्न** / hunuhunna |
+| यो / yo<br>this | **होइन** / hoina |
 
 ### 4. Position of के and answers
 
@@ -42,8 +59,14 @@ Initial के in **के यो किताब हो?** (is this a book) int
 
 ### 5. Choosing हो or छ
 
-**यो राम्रो किताब हो** (this is a good book) identifies this as a good book. **यो किताब राम्रो छ** (this book is good) describes the book as good.
- The distinction is grammatical function, not simply permanent versus temporary.
+“What is this?” takes **हो** when the answer is “a good book”. “What is this book like?” takes **छ** when the answer is “good”, even for a lasting quality.
+
+| हो · What or who? | छ · Description, location, existence |
+| --- | --- |
+| यो राम्रो किताब **हो**।<br>yo rāmro kitāb ho<br>This is a good book. | यो किताब राम्रो **छ**।<br>yo kitāb rāmro cha<br>This book is good. |
+| यो मेरो घर **हो**।<br>yo mero ghar ho<br>This is my house. | मेरो घर यहाँ **छ**।<br>mero ghar yahā̃ cha<br>My house is here. |
+| यो चिया **हो**।<br>yo ciyā ho<br>This is tea. | चिया तातो **छ**।<br>ciyā tāto cha<br>The tea is hot. |
+| यो पानी **हो**।<br>yo pānī ho<br>This is water. | यहाँ पानी **छ**।<br>yahā̃ pānī cha<br>There is water here. |
 
 ### हुनु: three sets and matching forms
 
@@ -125,40 +148,36 @@ Use **छ for a singular thing**, **छन् for plural things**. For people, u
 | टेबलमा किताब छ।<br>ṭebalmā kitāb cha | There is a book on the table. |
 | टेबलमा दुई किताब छन्।<br>ṭebalmā duī kitāb chan | There are two books on the table. The number already marks plurality; हरू is not required here. |
 
-### 2. Locating and introducing
+### 2. Here, there and over there
 
-**किताब टेबलमा छ** (the book is on the table) locates the book; **टेबलमा किताब छ** (there is a book on the table) introduces a book on the table.
- Word order varies with information structure.
- The location marked by मा does not control the verb agreement.
+| Meaning | Nepali | When to use it |
+| --- | --- | --- |
+| Here | यहाँ | Point to where you are or somewhere nearby. |
+| There | त्यहाँ | Refer to a place near the listener or one already mentioned. It can also be far away. |
+| Over there | उहाँ | Point to a distant place. You can also say उ त्यहाँ while pointing. |
 
-### 3. Here, there and over there: यहाँ・त्यहाँ・उहाँ
+Ask “where?” with **कहाँ**. Use these place words on their own. Add **मा** to a place noun: घरमा means “at home”; टेबलमा means “on the table”. When **उहाँ** refers to a person, it means respectful “he” or “she” (theme 7).
 
-**यहाँ** (yahā̃) means here, **त्यहाँ** (tyahā̃) there, and **उहाँ** (uhā̃) can mean over there.
- Learn these three together, but they are not rigid distance categories: त्यहाँ also covers over there. **उ त्यहाँ** (over there, pointing to a distant place) explicitly points to a distant place. **यहाँ किताब छ** (there is a book here) places a book here; **त्यहाँ किताब छ** (there is a book there/over there) places it there or over there.
- In **उहाँ किताब छ** (there is a book over there), उहाँ refers to a place, over there.
- In **उहाँ शिक्षक हुनुहुन्छ** (he/she is a teacher (respectful)), it refers respectfully to a person, he or she; see topic 7. **कहाँ** asks where.
- Do not routinely add मा to these location words; place nouns instead combine with मा, as in **घरमा, नेपालमा**.
+### 3. Four ways to talk about the same pen
 
-### 4. Agreement in possession
-
-In **मसँग कलम छ** (I have a pen), मसँग marks the possessor and कलम is what exists, so use छ rather than छु.
- This differs from the subject म in **म घरमा छु** (I am at home).
- See topic 5 for possessive सँग.
-
-### 5. छैन versus होइन
-
-**घरमा छैन** (is not at home) denies presence at home; **घर होइन** (it is not a house) denies that something is a house.
- Location/existence uses the छैन family; identity uses होइन.
- In **उहाँ घरमा हुनुहुन्न** (he/she is not at home, respectful), घरमा identifies the location construction despite the shared honorific ending.
-
-### Compare here, there and over there
-
-| Location word and reading | Meaning and context |
+| What you want to say | Example and meaning |
 | --- | --- |
-| यहाँ<br>yahā̃ | Here: near the speaker. |
-| त्यहाँ<br>tyahā̃ | There: for example near the listener, or at an identified place. |
-| उहाँ<br>uhā̃ | Over there: a distant place. Context distinguishes it from respectful he/she. |
-| कहाँ<br>kahā̃ | Where: ask for the location. |
+| Identity | यो कलम **हो**।<br>This is a pen. |
+| Existence | यहाँ कलम **छ**।<br>There is a pen here. |
+| Possession | मसँग कलम **छ**।<br>I have a pen. |
+| Location | टेबलमा कलम **छ**।<br>There is a pen on the table. |
+
+**मसँग** means “with me”. The pen is what is present, so the verb is **छ** (see theme 5 for सँग). To answer “Where is the pen?”, put the pen first: **कलम टेबलमा छ।** means “The pen is on the table.”
+
+### 4. छ and छैन: saying what is present or absent
+
+| Use | Affirmative | Negative |
+| --- | --- | --- |
+| Existence | यहाँ कलम **छ**।<br>There is a pen here. | यहाँ कलम **छैन**।<br>There is no pen here. |
+| Possession | मसँग कलम **छ**।<br>I have a pen. | मसँग कलम **छैन**।<br>I don’t have a pen. |
+| Location | टेबलमा कलम **छ**।<br>There is a pen on the table. | टेबलमा कलम **छैन**।<br>There is no pen on the table. |
+
+For one pen, use **छ → छैन**. For plural things, use **छन् → छैनन्**. To deny what something is, change हो to होइन: **यो कलम होइन।** means “This is not a pen.”
 
 ### हुनु: three sets and matching forms
 
@@ -234,10 +253,17 @@ In **पानी चिसो छ** (the water is cold), चिसो describes
  A basic current description is **subject + adjective + छ-family verb**.
  Inflecting adjectives such as राम्रो and ठूलो also follow the agreement patterns in topic 23.
 
+**आज मौसम राम्रो छ।** means “The weather is good today.” राम्रो means “good”. The sentence describes the weather as it is now.
+
 ### 2. With I, use छु
 
-Compare **म व्यस्त छु** (I am busy) / **हामी व्यस्त छौं** (we are busy) / **उहाँ व्यस्त हुनुहुन्छ** (he/she is busy, respectful). व्यस्त stays unchanged; the ending marks person and respect.
- An invariable adjective does not make the verb invariably छ.
+व्यस्त stays the same. The ending tells you who is busy.
+
+| Example | Meaning |
+| --- | --- |
+| म व्यस्त **छु**। | I am busy. |
+| हामी व्यस्त **छौं**। | We are busy. |
+| उहाँ व्यस्त **हुनुहुन्छ**। | They are busy. (one person, respectfully) |
 
 ### 3. मलाई + sensation + लाग्नु: who feels it?
 
@@ -253,42 +279,6 @@ Use **मलाई/हामीलाई/तपाईंलाई/उहाँ�
 
 **लाग्छ → लाग्यो → लागेको छ** help distinguish a general feeling, a feeling that arose, and a resulting feeling now. Although लाग्यो is past in form, it can announce a present sensation such as becoming hungry.
 Negatives: **लाग्दैन (lāgdaina), लागेन (lāgena), लागेको छैन (lāgeko chaina)**.
-
-### 4. राम्रो छ (is good, current description) versus राम्रो हुन्छ (is generally good/becomes good)
-
-**यहाँको मौसम राम्रो छ** (the weather here is good) describes the weather in the present context. **वसन्तमा यहाँको मौसम राम्रो हुन्छ** (the weather here is generally good in spring) gives a regular springtime tendency.
- An adjective does not force छ when a habitual/general perspective is intended.
-
-### 5. Where negation goes
-
-In **पानी चिसो छैन** (the water is not cold), retain the adjective and negate the copula.
- Compare **म व्यस्त छैनँ** (I am not busy) / **उहाँ व्यस्त हुनुहुन्न** (he/she is not busy, respectful).
- This is different from a prohibition using न before a request verb.
-
-### 6. लाग्नु also expresses time and cost
-
-**लाग्नु (lāgnu) has several constructions**, not one fixed translation. With time or cost it means “take/cost”; मलाई is not automatically required.
-
-| Form and reading | Meaning and use |
-| --- | --- |
-| एक घण्टा लाग्छ।<br>ek ghaṇṭā lāgcha | It takes one hour. एक घण्टा = one hour. |
-| एक घण्टा लाग्यो।<br>ek ghaṇṭā lāgyo | It took one hour. Here लाग्यो reports the time actually taken. |
-
-Theme 31 explains “think/seem”; theme 22 explains “feel like doing”. The words before लाग्नु select the meaning.
-
-### हुनु: three sets and matching forms
-
-| Form and reading | Information supplied | Corresponding lesson |
-| --- | --- | --- |
-| हो / ho | Identity/classification: name, occupation, category | Topic 1 |
-| छ / cha | Existence/location or a quality/condition | Topic 2: existence/location; topic 3: qualities/conditions |
-| हुन्छ / huncha | Regular/conditional states, occurrences and outcomes | Topic 4; also permission in 21 and prohibition in 19 |
-
-| Compare with the same subject | Meaning | Why this set? |
-| --- | --- | --- |
-| म विद्यार्थी हुँ।<br>ma vidyārthī hũ | I am a student. | Identity, so the हो set: topic 1 |
-| म घरमा छु।<br>ma gharmā chu | I am at home. | Location, so the छ set: topic 2 |
-| म बिहान घरमा हुन्छु।<br>ma bihān gharmā hunchu | I am usually at home in the morning. | A regular time setting, so the हुन्छ set: topic 4 |
 
 ### छ set: six basic person groups, positive and negative
 
@@ -347,9 +337,15 @@ It gets cold in winter.
 
 ### ② Nepali grammar rules
 
-### 1. छ versus हुन्छ
+### 1. राम्रो छ and राम्रो हुन्छ: now, usually, or after a change
 
-**आज चिसो छ** (it is cold today) describes today's condition; **जाडोमा चिसो हुन्छ** (it is cold in winter generally) describes winter generally. हुन्छ can express a regular or conditional state, not only a change translated as become.
+| Situation | Example and meaning |
+| --- | --- |
+| Now | आज यहाँको मौसम राम्रो छ।<br>The weather here is good today. |
+| A seasonal pattern | वसन्तमा यहाँको मौसम राम्रो हुन्छ।<br>The weather here is usually good in spring. |
+| A change for the better | अभ्यासले उच्चारण अझ राम्रो हुन्छ।<br>With practice, pronunciation gets better. |
+
+Both examples use **राम्रो हुन्छ**. वसन्तमा (“in spring”) points to a seasonal pattern. In the pronunciation example, अझ (“even more”) signals improvement.
 
 ### 2. Habitual location
 
@@ -358,33 +354,26 @@ Compare **म अहिले घरमा छु** (I am at home now) with **�
 
 ### 3. हुँदैन versus छैन
 
-**यहाँ हल्ला हुँदैन** (there is usually no noise here) can describe the usual absence of noise; **अहिले हल्ला छैन** (there is no noise now) describes the present situation.
- Negate the हुन्छ family with **हुँदैन, हुँदिनँ, हुँदैनौं**, or respectful हुनुहुन्न.
+Choose the negative ending according to whether you mean right now or as a rule.
+
+| Example | Meaning |
+| --- | --- |
+| अहिले यहाँ हल्ला **छैन**। | It isn't noisy here now. |
+| बिहान यहाँ हल्ला **हुँदैन**। | It isn't usually noisy here in the morning. |
 
 ### 4. भयो versus थियो
 
-**काम भयो** (the work was done/accomplished) presents work as completed/accomplished; **काम थियो** (there was work) says there was work.
- Distinguish the past state थियो from the occurrence/change भयो rather than substituting भयो for every past छ.
+थियो describes an earlier state. भयो marks a change. Compare the same water in both sentences. For a change of profession you can use बन्नु.
 
-### 5. बन्नु and permissive हुन्छ
+| Example | Meaning |
+| --- | --- |
+| पानी चिसो **थियो**। | The water was cold. |
+| पानी चिसो **भयो**। | The water got cold. |
+| उहाँ डाक्टर **बन्नुभयो**। | They became a doctor. (respectful) |
 
-**डाक्टर बन्नु** (to become a doctor) uses बन्नु for becoming a doctor.
- In **जान हुन्छ?** (it is permissible to go), हुन्छ belongs to a permission construction, not a description of regular conditions.
- Compare permission and prohibition in topic 21.
+### 5. When does an event start?
 
-### हुनु: three sets and matching forms
-
-| Form and reading | Information supplied | Corresponding lesson |
-| --- | --- | --- |
-| हो / ho | Identity/classification: name, occupation, category | Topic 1 |
-| छ / cha | Existence/location or a quality/condition | Topic 2: existence/location; topic 3: qualities/conditions |
-| हुन्छ / huncha | Regular/conditional states, occurrences and outcomes | Topic 4; also permission in 21 and prohibition in 19 |
-
-| Compare with the same subject | Meaning | Why this set? |
-| --- | --- | --- |
-| म विद्यार्थी हुँ।<br>ma vidyārthī hũ | I am a student. | Identity, so the हो set: topic 1 |
-| म घरमा छु।<br>ma gharmā chu | I am at home. | Location, so the छ set: topic 2 |
-| म बिहान घरमा हुन्छु।<br>ma bihān gharmā hunchu | I am usually at home in the morning. | A regular time setting, so the हुन्छ set: topic 4 |
+**काम कहिले शुरू हुन्छ?** means “When does work start?” **सुरु हुन्छ** means “starts”. Replace कहिले (“when”) with a time: **काम नौ बजे सुरु हुन्छ।** means “Work starts at nine.” सुरु is also written शुरू.
 
 ### हुन्छ set: six basic person groups, positive and negative
 
@@ -443,8 +432,13 @@ I live in a house.
 
 ### 1. देखि and बाट: shared source meanings
 
-**देखि (dekhi)** marks a starting point in time or space. **बाट (bāṭa)** marks departure/source and can mark route or transport. **घरदेखि विद्यालयसम्म** (from home to school) frames a range from home to school; **घरबाट आएँ** (I came from home) names where the speaker came from.
- Spatial starting points allow overlap: देखि is not exclusively temporal.
+देखि often marks the start of a span; बाट often identifies where something comes from. Both can mark a starting place.
+
+| Example | Meaning |
+| --- | --- |
+| म बिहान**देखि** यहाँ छु। | I've been here since morning. |
+| म घर**देखि** विद्यालय**सम्म** हिँड्छु। | I walk from home to school. |
+| म नेपाल**बाट** आएँ। | I came from Nepal. |
 
 ### 2. Choose by time or means
 
@@ -463,8 +457,13 @@ I live in a house.
 
 ### 5. ले versus बाट: instrument and transport
 
-**कलमले लेख्छु** (I write with a pen) marks a writing instrument; **बसबाट जान्छु** (I go by bus) marks transport; **बसमा छु** (I am on the bus) gives location inside a bus. ले also marks an agent in **मैले पढेँ** (I read/studied, past).
- The instrument कलमले is not the writer.
+ले can mark a tool, बाट a means of transport, and मा a location inside a vehicle. With a past transitive verb, ले can also mark the person acting.
+
+| Example | Meaning |
+| --- | --- |
+| म कलम**ले** लेख्छु। | I write with a pen. |
+| म बस**बाट** जान्छु। | I go by bus. |
+| म बस**मा** छु। | I'm on the bus. |
 
 ### 6. सम्म, तिर and attachment order
 
@@ -590,17 +589,32 @@ Compare **उहाँ घरमा हुनुहुन्छ** (he/she is at 
 
 ### 2. को, कसले, कसलाई and कसको
 
-Who **को** changes to agent **कसले**, recipient/object **कसलाई**, or possessive **कसको/कसकी/कसका**. **कसले लेख्नुभयो?** (who wrote it, respectful) asks who wrote; **कसलाई लेख्नुभयो?** (to whom did you write, respectful) asks to whom.
- The marker changes the question's participant.
+Choose the form of “who” by its role in the sentence. The possessive कसको also has the forms कसकी and कसका according to the noun that follows.
+
+| Example | Meaning |
+| --- | --- |
+| यहाँ **को** छ? | Who is here? |
+| **कसले** खाना पकायो? | Who cooked the food? |
+| तपाईं **कसलाई** फोन गर्नुहुन्छ? | Whom do you call? |
+| यो **कसको** किताब हो? | Whose book is this? |
 
 ### 3. कुन versus कस्तो versus कसरी
 
 **कुन किताब?** (which book) selects which book; **कस्तो किताब?** (what kind of book) asks its type/quality. **कसरी जानुहुन्छ?** (how do you go, respectful) asks how someone goes. कस्तो has forms **कस्ती/कस्ता**; कुन does not have this gender/number alternation.
 
-### 4. Quantity and time questions
+### 4. कति and कहिले: number, time, duration and cost
 
 **कति बजे?** (what time) asks clock time, **कति दिन?** (how many days) a number of days, **कहिले?** when. **कहिलेदेखि?/कहिलेसम्म?** ask starting/end points.
  Use **कति जना?** (how many people) for people and **कति वटा?** (how many items) for countable items.
+
+Ask about time or cost with **कति + a time or money word + लाग्छ?** In the answer, give a number and its unit.
+
+| Question | Answer |
+| --- | --- |
+| कति समय लाग्छ?<br>How long does it take? | एक घण्टा लाग्छ।<br>It takes one hour. |
+| कति पैसा लाग्छ?<br>How much does it cost? | एक सय रुपैयाँ लाग्छ।<br>It costs one hundred rupees. |
+
+For time already spent, ask **कति समय लाग्यो?** (“How long did it take?”). Answer **एक घण्टा लाग्यो।** (“It took one hour.”).
 
 ### 5. Answering के and किन
 
@@ -928,7 +942,13 @@ Use **म, हामी, तपाईं, तपाईंहरू, उहाँ
 
 ### 2. उ/ऊ versus उनी
 
-**उ/ऊ** is a familiar singular third-person pronoun, with low-grade **छ/गर्छ** forms. **उनी** can refer to one person with a more considerate grade, taking **छन्/गर्छन्**. उनी alone does not guarantee a plural referent.
+All three sentences can refer to one person. As the level of respect changes, both the pronoun and the ending change. उ is also written ऊ.
+
+| Example | Meaning |
+| --- | --- |
+| **उ** यहाँ **छ**। | They're here. (familiar) |
+| **उनी** यहाँ **छन्**। | They're here. (some respect) |
+| **उहाँ** यहाँ **हुनुहुन्छ**। | That person is here. (respectful) |
 
 ### 3. उनीहरू versus उहाँहरू
 
@@ -1043,13 +1063,12 @@ Compare **म पढ्छु** (I read/study) / **हामी पढ्छौ�
 
 ### 4. Habitual versus progressive
 
-**म बिहान पढ्छु** (I study in the morning) describes a morning routine; **म अहिले पढ्दै छु** (I am reading now) an action in progress. पढ्छु is not limited to right now; frequent combinations include **सधैं, ****हरेक दिन** (every day)**, प्रायः**.
+For the same activity, use the simple present for a habit and -दै with a form of छ for an action in progress.
 
-### 5. Present forms for plans
-
-**भोलि म जान्छु** (I will go tomorrow) describes a future plan using a present form plus भोलि.
- Dedicated future जानेछु is another option.
- Compare negative **जान्छु→जाँदिनँ** and question **कहिले जानुहुन्छ?** (when do you go, respectful).
+| Example | Meaning |
+| --- | --- |
+| म हरेक दिन किताब **पढ्छु**। | I read a book every day. |
+| म अहिले किताब **पढ्दै छु**। | I'm reading a book right now. |
 
 ### A moment in Nepal｜Dal bhat: a meal that changes with each mouthful
 
@@ -1179,12 +1198,6 @@ Usage varies, including whether feminine agreement is expressed in conversation.
 **पढ्दै छैनँ** (I am not reading) denies reading in progress; **पढ्दै थिएँ** (I was reading) locates it in the past.
  The auxiliary carries polarity/time while पढ्दै remains. **पढ्दिनँ** is instead a habitual/intentional negative.
 
-### 5. Progressive noun modifiers
-
-**पढिरहेको मान्छे** (the person who is reading) is a person reading; **मान्छे पढिरहेको छ** (the person is reading) is a complete clause.
- Do not retain the finite छ inside the modifier before मान्छे.
- See topic 29 for noun modification.
-
 Practice focus: An ongoing action uses -दै/-तै plus the छ family, with the auxiliary agreeing with the subject.
 
 
@@ -1241,10 +1254,14 @@ A ले-marked agent does not force one invariant ending.
  Other third-person constructions can show agreement related to the object.
  Use the six basic person-group examples as the starting pattern.
 
-### 5. Past थियो versus भयो
+### 5. Went or was there? गएँ and थिएँ
 
-**म घरमा थिएँ** (I was at home) gives past location; **म घर गएँ** (I went home) a completed movement. **काम थियो** (there was work) says there was work; **काम भयो** (the work was done/accomplished) presents accomplishment/occurrence.
- Similar translated past tenses do not make these predicates interchangeable.
+गएँ describes going home. थिएँ locates you there in the past. Add मा to घर for the location.
+
+| Example | Meaning |
+| --- | --- |
+| म घर **गएँ**। | I went home. |
+| म घर**मा थिएँ**। | I was at home. |
 
 ### A moment in Nepal｜Another helping, and the etiquette of sharing
 
@@ -1334,11 +1351,6 @@ A denied transitive event can retain **मैले**, as in **मैले क�
  Past absence with I uses **म थिइनँ** (I was not there); a respectful past-state negative can use **हुनुहुन्थेन**.
  These are not action negatives.
 
-### 5. Not yet versus did not
-
-**अझै गरेको छैन** (has not done it yet) expresses not yet completed, while **हिजो गरेनँ** (I did not do it yesterday) denies yesterday's event.
- A present-perfect negative uses **-एको + छैन-family auxiliary**; adding अझै alone does not change a past negative into that construction.
-
 Practice focus: Compare past negatives: the first-person -इनँ family, plural -एनौं, and respectful -नुभएन.
 
 
@@ -1409,11 +1421,6 @@ Both **भोलि जान्छु** (I will go tomorrow, a present-form pla
 
 **जाने बस** (the bus that goes) is a bus that goes; **बस जानेछ** (the bus will go) is a future clause. -ने alone is not necessarily a complete future predicate: check whether it modifies a following noun.
 
-### 5. Other plans and intention forms
-
-**म जान्छु** (I go; I will go) can state a plan/intention; **म जाऊँ?** (shall I go, an offer) offers to go; **हामी जाऔं** (let us go) proposes going together.
- Future tense, an offer and a suggestion are distinct constructions.
-
 ### Heard in conversation｜पछि भेटौंला when parting
 
 **पछि भेटौंला** is a natural parting expression, see you later.
@@ -1458,8 +1465,12 @@ I used to work here.
 
 ### 1. गर्थें versus गरेँ
 
-**म पहिले यहाँ बस्थें** (I used to live here) describes former habitual residence; **म हिजो यहाँ बसेँ** (I stayed/sat here yesterday) locates a completed stay/sitting event yesterday.
- Contrast habitual **गर्थें/बस्थें** with simple past **गरेँ/बसेँ**.
+Use different endings for a past habit and a single event, even with the same job and place.
+
+| Example | Meaning |
+| --- | --- |
+| म पहिले यहाँ काम **गर्थें**। | I used to work here. |
+| मैले हिजो यहाँ काम **गरेँ**। | I worked here yesterday. |
 
 ### 2. Stem and person
 
@@ -1536,9 +1547,12 @@ Compare **उहाँले पढ्नुभएको छ** (he/she has read 
 
 ### 5. Not yet and never
 
-**अझै गरेको छैन** (has not done it yet) means not yet completed; **कहिल्यै गरेको छैन** (has never done it) means never done.
- Negate the auxiliary with the **छैन family**, keeping the participle.
- Personal forms include **गरेको छैनँ** (I have not done it).
+अझै with a negative means “not yet”; कहिल्यै with a negative means “never”. In both sentences the negative ending is a form of छैन.
+
+| Example | Meaning |
+| --- | --- |
+| मैले यो फिल्म **अझै** हेरेको छैनँ। | I haven't seen this film yet. |
+| मैले यो फिल्म **कहिल्यै** हेरेको छैनँ। | I've never seen this film. |
 
 ### 6. -एको, -एकी, -एका: what do they agree with?
 
@@ -1605,8 +1619,13 @@ Compare **म गएको थिएँ** (I had gone) / **हामी गए�
 
 ### 5. Compare progressive and habitual past
 
-**पढ्दै थिएँ** (I was reading) describes ongoing reading, **पढेको थिएँ** (I had read it) prior completion, and **पढ्थें** a former routine.
- A translation such as was reading does not collapse these three Nepali patterns.
+Picture a moment in the past. Was the reading in progress, already complete, or a habit at that time?
+
+| Example | Meaning |
+| --- | --- |
+| म त्यस बेला किताब **पढ्दै थिएँ**। | I was reading a book then. |
+| मैले त्यो किताब पहिले नै **पढेको थिएँ**। | I had already read that book. |
+| म पहिले हरेक रात किताब **पढ्थें**। | I used to read a book every night. |
 
 Practice focus: For completion before a past reference time, use a perfect form + the थियो family: I → थिएँ, we → थियौं, respectful -नुभएको → थियो.
 
@@ -1667,11 +1686,6 @@ The lowest and familiar forms differ in their final vowel; notice the final ् 
 
 Final न in **गर न** (gara na, do it, please) adds an urging/requesting tone. Negative **नगर** (nagara, do not do it) places न before the verb.
 
-### 5. A request versus an offer
-
-**गर्नुहोस्** requests the listener's action; **गरूँ?** offers the speaker's action; **गरौं** proposes shared action.
- These participant differences are encoded in the verb form.
-
 ### Heard in conversation｜Shortened polite दिनुस्
 
 Polite **दिनुहोस्** is often heard in shortened form **दिनुस्**.
@@ -1705,7 +1719,13 @@ May I sit here?
 
 ### 1. First-person offers
 
-**म गरूँ** (shall I do it, an offer)? / **म जाऊँ** (shall I go, an offer)? / **म ल्याऊँ** (shall I bring it, an offer)? offer to do, go or bring something. **गर्छु** instead states an action/intention; it is not the same offering form.
+To offer to do something yourself, use म with the offer form and a questioning tone.
+
+| Example | Meaning |
+| --- | --- |
+| म ढोका **खोलूँ**? | Shall I open the door? |
+| म पानी **ल्याऊँ**? | Shall I bring some water? |
+| म पहिले **बोलूँ**? | Shall I speak first? |
 
 ### 2. -औं for shared suggestions
 
@@ -1766,8 +1786,12 @@ Prefix **न** to a request form: **नगर्नुहोस्, नजान
 
 ### 2. Statement versus negative request
 
-**उहाँ जानुहुन्न** (he/she does not go, respectful) reports that the person does not go; **नजानुहोस्** requests not going.
- Contrast **-नुहुन्न** with **न-…-नुहोस्** in both form and function.
+When describing what someone doesn't do, the negative is in the verb ending. To ask someone not to do something, put न at the beginning of the verb.
+
+| Example | Meaning |
+| --- | --- |
+| उहाँ आज बाहिर **जानुहुन्न**। | They aren't going out today. (respectful) |
+| आज बाहिर **नजानुहोस्**। | Please don't go out today. |
 
 ### 3. Negative न versus softening न
 
@@ -1782,11 +1806,6 @@ Prefix **न** to a request form: **नगर्नुहोस्, नजान
 yahā̃ dhūmrapān garnu hũdaina.
 Smoking is not allowed here.
 **नगर्नुहोस्** (nagarnuhos, please do not do it) directly addresses someone. **गर्नु हुँदैन** (garnu hũdaina) describes a prohibited action. In conversation, हुँदैन can shorten to **हुन्न** (hunna).
-
-### 5. Prohibition versus no obligation
-
-**जानु हुँदैन** (must not go) prohibits going; **जानु पर्दैन** (do not need to go) removes the need to go.
- Negating permission हुन्छ and necessity पर्छ gives different meanings.
 
 ### Heard in conversation｜Initial न versus final न
 
@@ -1883,18 +1902,6 @@ Compare **an action in -न + सक्नु, “be able”**, with **an object
 
 **काम सकेको थिएँ** (kām sakeko thiẽ, had finished the work) in theme 16 uses the “finish” meaning.
 
-### Heard in conversation｜पाइन्छ? for availability
-
-In a shop, **पाइन्छ?** asks whether something is available or can be obtained.
- This differs from personal ability with **सक्नु**.
- The question asks about obtaining tea, not the customer’s ability to make it.
-
-**यहाँ चिया पाइन्छ?**
-
-yahā̃ ciyā pāincha?
-
-Can I get tea here?
-
 Practice focus: Ability uses a verb’s -न form + सक्नु. Match the auxiliary: सक्छु, सक्छौं, or respectful सक्नुहुन्छ.
 
 
@@ -1940,9 +1947,12 @@ Compare **पढ्न सक्छु** (can read) with **पढ्नु प�
 
 ### 2. पर्दैन versus हुँदैन
 
-**जानु पर्दैन** (do not need to go) removes necessity; **जानु हुँदैन** (must not go) prohibits going.
- Affirmative **पर्छ** expresses obligation/need; permission constructions with **हुन्छ** express acceptability.
- Keep their negatives distinct.
+पर्दैन leaves the choice open: it's unnecessary. हुँदैन in a rule takes the choice away: it's forbidden.
+
+| Example | Meaning |
+| --- | --- |
+| आज यहाँ बस्नु **पर्दैन**। | You don't need to stay here today. |
+| आज यहाँ बस्नु **हुँदैन**। | You mustn't stay here today. |
 
 ### 3. Permission हुन्छ versus respectful -नुहुन्छ
 
@@ -1997,6 +2007,18 @@ Distinguish these from ability **सक्छु**. With a thing, पाइन�
 | पानी पर्छ → पानी पर्यो<br>pānī parcha → pānī paryo | It rains → it rained. पानी refers to rain in this combination. |
 | यो कति पर्छ?<br>yo kati parcha? | How much does this cost? Asking a price. |
 | मलाई चिया मन पर्छ।<br>malāī ciyā man parcha | I like tea. Treat मन पर्छ as a unit. |
+
+### Heard in conversation｜पाइन्छ? for availability
+
+In a shop, **पाइन्छ?** asks whether something is available or can be obtained.
+ This differs from personal ability with **सक्नु**.
+ The question asks about obtaining tea, not the customer’s ability to make it.
+
+**यहाँ चिया पाइन्छ?**
+
+yahā̃ ciyā pāincha?
+
+Can I get tea here?
 
 ### Heard in conversation｜मिल्छ for permission and feasibility
 
@@ -2097,11 +2119,6 @@ Negatives: **मन पर्दैन/मन परेन** (man pardaina / man
 Compare **म जान चाहन्नँ** (I do not want to go) with **मलाई जान मन लाग्दैन** (I do not feel like going).
  One negates चाहनु, the other लाग्नु.
  Preserve each construction's experiencer/subject marking when forming the negative.
-
-### 5. Desire, need and ability
-
-**जान चाहन्छु** (I want to go), **जानु पर्छ** (need to go) and **जान सक्छु** (I can go) express desire, necessity and ability.
- Even the preceding form differs, **जान/जानु**; they are not one universal pattern with a freely replaceable final word.
 
 ### A moment in Nepal｜Momo: the filling and sauce make a difference
 
@@ -2247,8 +2264,13 @@ I walk slowly.
 
 ### 5. Scope of पनि and मात्र
 
-**म पनि जान्छु** (I go too) adds the speaker; **म चिया मात्र खान्छु** (I drink only tea) limits the item to tea.
- Scope depends on the expression before पनि/मात्र, so placement changes what is added or restricted.
+पनि adds something; मात्र limits it. Put each immediately after the person or thing it applies to.
+
+| Example | Meaning |
+| --- | --- |
+| म **पनि** चिया पिउँछु। | I drink tea too, like someone else. |
+| म चिया **पनि** पिउँछु। | I drink tea as well as other things. |
+| म चिया **मात्र** पिउँछु। | I drink only tea. |
 
 ### 6. कति can ask or exclaim
 
@@ -2293,7 +2315,13 @@ This house is bigger than that house.
 
 ### 1. भन्दा follows the standard
 
-In **यो घर त्यो घरभन्दा ठूलो छ** (this house is bigger than that house), यो घर (this house) is the target and त्यो घरभन्दा (than that house) the standard. भन्दा with ठूलो already forms the comparison; an extra word corresponding to more is not always required.
+Attach भन्दा to the thing you compare against, then name the quality you're comparing.
+
+| Example | Meaning |
+| --- | --- |
+| यो घर त्यो घर**भन्दा** ठूलो छ। | This house is bigger than that house. |
+| चिया कफी**भन्दा** सस्तो छ। | Tea is cheaper than coffee. |
+| आज हिजो**भन्दा** चिसो छ। | It's colder today than yesterday. |
 
 ### 2. अझ versus धेरै
 
@@ -2370,7 +2398,12 @@ I like tea and coffee.
 
 ### 1. र versus अनि
 
-**चिया र पानी** (tea and water) coordinates two items. **खाना खाएँ अनि गएँ** (I ate and then went) explicitly sequences eating then going. र can also join clauses, but अनि foregrounds succession.
+र joins items and can also join clauses. अनि makes the order of actions explicit.
+
+| Example | Meaning |
+| --- | --- |
+| यहाँ किताब **र** कापी छन्। | There is a book and a notebook here. |
+| म घर जान्छु **अनि** सुत्छु। | I go home and then go to sleep. |
 
 ### 2. तर versus पनि
 
@@ -2382,10 +2415,9 @@ I like tea and coffee.
 **म गएनँ किनभने पानी पर्यो** (I did not go because it rained) introduces the reason after the main statement. **पानी परेकोले म गएनँ** (I did not go because it rained) places a **-एकोले** reason clause first.
  Do not attach ले directly to every finite simple-past verb.
 
-### 4. Cause versus purpose
+### 4. Give a cause with a noun and का कारण
 
-**वर्षाका कारण** (because of rain) supplies a cause, rain; **पढ्नको लागि** (in order to read/study) an intended purpose, study.
- Cause **का कारण** (because of) and purpose **को लागि** (for; in order to) are not interchangeable.
+**वर्षाका कारण बाटो बन्द छ।** means “The road is closed because of the rain.” वर्षा is the noun “rain”. Use **का कारण** after a noun to give a cause. Compare **पानी परेकोले** (“because it rained”), which gives the cause as an event.
 
 ### 5. Concession with भए पनि (even if/although it is)
 
@@ -2460,8 +2492,12 @@ I study while listening to music.
 
 ### 1. -दै versus -दा
 
-**खाँदै बोल्नु** (to speak while eating) combines simultaneous eating and speaking; **खाँदा** supplies when eating. **-दै** marks overlap/progression, while **-दा/-ँदा** forms a temporal background.
- A finite progressive adds a छ-family auxiliary to -दै.
+Use -दै for two actions done at the same time. Use -दा or -ँदा to set the time when another event happens.
+
+| Example | Meaning |
+| --- | --- |
+| म गीत **गाउँदै** हिँड्छु। | I walk along singing. |
+| म घर **पुग्दा** पानी पर्न थाल्यो। | It started to rain when I got home. |
 
 ### 2. After versus at the time of
 
@@ -2475,8 +2511,13 @@ Compare **खानुअघि** before eating with **खाएपछि** afte
 
 ### 4. सम्म versus भित्र versus पछि
 
-**दुई बजेसम्म** (until/by two o'clock, depending on the verb) means until/by two o'clock, **दुई घण्टाभित्र** (within two hours) within two hours, **दुई घण्टापछि** (after two hours) after two hours.
- The unit and marker jointly express endpoint, deadline or delay.
+सम्म marks the end of a continuing activity, भित्र a time limit, and पछि a later point. Notice the unit after the number.
+
+| Example | Meaning |
+| --- | --- |
+| म दुई बजे**सम्म** पर्खन्छु। | I'll wait until two o'clock. |
+| म दुई घण्टा**भित्र** फर्कन्छु। | I'll be back within two hours. |
+| म दुई घण्टा**पछि** फर्कन्छु। | I'll be back in two hours' time. |
 
 ### 5. बित्तिकै versus पछि
 
@@ -2533,8 +2574,12 @@ Use **पढ्नको लागि** (in order to read/study) / **काम �
 
 ### 5. Purpose versus reason
 
-**पढ्नको लागि आएँ** (I came in order to study) gives an intended purpose; **पानी परेकोले आएनँ** (I did not come because it rained) a causal circumstance.
- Nepali distinguishes them in the linking morphology itself.
+को लागि introduces what you came to do. A form ending in ले can give the reason something happened or didn't happen.
+
+| Example | Meaning |
+| --- | --- |
+| म नेपाली पढ्न**को लागि** आएँ। | I came to study Nepali. |
+| पानी **परेकोले** म आइनँ। | I didn't come because it rained. |
 
 Practice focus: The verb ending -नको लागि expresses purpose (“in order to”), distinct from पछि (after) and अघि (before).
 
@@ -2567,6 +2612,8 @@ The person who lives here is my friend.
 
 **बस्ने मान्छे** (the person who lives/sits, depending on context) describes someone who lives; **आएको मान्छे** (the person who came) someone who came. **-ने** often marks habitual/prospective function, **-एको** completion. जाने in **जाने बस** (the bus that goes) modifies बस; it is not the future predicate जानेछ.
 
+To identify someone by an action in progress, say **पढिरहेको मान्छे** (“the person who is reading”). Compare **मान्छे पढिरहेको छ।** (“The person is reading.”). In the noun phrase, पढिरहेको comes before मान्छे and the final छ drops out.
+
 ### 2. Subjects and respect inside modifiers
 
 Compare **म पढ्ने किताब** (the book I read) with **मैले पढेको किताब** (the book I read, completed); a completed transitive modifier can still mark its agent.
@@ -2589,8 +2636,13 @@ Compare **म पढ्ने किताब** (the book I read) with **मै�
 
 ### 5. Place, direction and time correlatives
 
-**जहाँ…त्यहाँ** links place; **जता…त्यता** direction; **जब…तब** time. **जहिले** can introduce recurring whenever contexts.
- Unlike interrogative **कहाँ/कहिले**, these ज-forms link clauses.
+The first clause introduces a place, direction, or time; the second picks it up. जहिले also works for recurring occasions.
+
+| Example | Meaning |
+| --- | --- |
+| **जहाँ** पानी छ, **त्यहाँ** जीवन छ। | Where there is water, there is life. |
+| **जता** उहाँ जानुहुन्छ, म पनि **त्यतै** जान्छु। | I go in the same direction as them. |
+| **जब** पानी पर्छ, **तब** बाटो हिलो हुन्छ। | When it rains, the road gets muddy. |
 
 ### 6. Manner, degree and -सुकै
 
@@ -2714,7 +2766,13 @@ The order **मलाई लाग्छ, …** (malāī lāgcha, I think …) a
 
 ### 2. हो, होला and हुन सक्छ (may be; can be)
 
-**यो ठीक हो** (this is correct) asserts correctness; **यो ठीक होला** (this is probably correct) supposes it; **यो ठीक हुन सक्छ** (this may be correct) allows the possibility. होला and हुन सक्छ (may be; can be) do not encode fixed numerical probabilities.
+For the same claim you can state it, make a guess, or leave it open as a possibility. These endings don't express fixed percentages.
+
+| Example | Meaning |
+| --- | --- |
+| यो ठीक **हो**। | This is correct. |
+| यो ठीक **होला**। | This is probably correct. |
+| यो ठीक **हुन सक्छ**। | This may be correct. |
 
 ### 3. Supposition about completion
 
@@ -2762,8 +2820,12 @@ The door was opened.
 
 ### 1. Passive खोलियो versus intransitive खुल्यो
 
-**ढोका खोलियो** (the door was opened) is passive was opened, from **खोल्नु**; **ढोका खुल्यो** (the door opened) is intransitive opened, from **खुल्नु**.
- Similar translated subjects do not make them the same verb construction.
+खोल्नु means to open something; खुल्नु means to open by itself or come open. The same door can be described in terms of someone's action or the change in its state.
+
+| Example | Meaning |
+| --- | --- |
+| ढोका **खोलियो**। | The door was opened. |
+| ढोका **खुल्यो**। | The door opened. |
 
 ### 2. Present, past and negative passive
 
@@ -2775,10 +2837,12 @@ Compare **लेखिन्छ/लेखियो/लेखिएन** for pres
 **शिक्षकद्वारा लेखिएको** (written by the teacher) names an agent in a formal passive modifier. **शिक्षकले लेख्नुभयो** (the teacher wrote it, respectful) is an active respectful clause.
  Changing perspective affects both participant marking and verb form.
 
-### 4. द्वारा versus मार्फत
+### 4. Who did it, or through whom?
 
-**हुलाकमार्फत** means through the post; **प्रतिनिधिमार्फत** through a representative. मार्फत highlights a channel/intermediary, whereas द्वारा can identify an agent/means.
- Transmission through someone does not automatically make that person the agent.
+| Example | Who did what? |
+| --- | --- |
+| यो पत्र शिक्षकद्वारा लेखिएको हो।<br>This letter was written by the teacher. | The teacher wrote it. द्वारा introduces the writer in a passive sentence. |
+| मैले साथीमार्फत खबर पठाएँ।<br>I sent the news through a friend. | I sent it. The friend was the intermediary. See theme 5 for मार्फत as a route or channel. |
 
 ### 5. Impersonal -इयो
 
@@ -2833,8 +2897,12 @@ The final **लगाउनुभयो** carries past tense and respect; the pr
 
 ### 4. खुवाउनु versus खान दिनु (to let someone eat)
 
-**खुवाउनु** expresses feeding/causing eating. **खान दिनु** (to let someone eat) can mean letting or allowing someone to eat.
- The translation feed/let eat depends on whether the action is caused or permitted.
+खुवाउनु means to feed someone. खान दिनु means to let them eat.
+
+| Example | Meaning |
+| --- | --- |
+| आमाले बच्चालाई भात **खुवाउनुभयो**। | The mother fed rice to the child. |
+| आमाले बच्चालाई भात **खान दिनुभयो**। | The mother let the child eat the rice. |
 
 ### 5. Causative polarity and time
 
@@ -2881,14 +2949,18 @@ In **उहाँले «म आउँछु» भन्नुभयो** (he/s
 
 ### 4. Negation inside or outside the quote
 
-**«आउँदिनँ» भन्नुभयो** (said, “I will not come”) reports saying I will not come. **«आउँछु» भन्नुभएन** (did not say, “I will come”) denies saying I will come.
- Moving negation across the quotation boundary changes what is asserted.
+A negative inside the quote changes what was said. Negating भन्नु outside the quote changes whether it was said at all.
 
-### 5. Time words and habitual reporting
+| Example | Meaning |
+| --- | --- |
+| उहाँले «**आउँदिनँ**» भन्नुभयो। | They said, “I won't come.” |
+| उहाँले «आउँछु» **भन्नुभएन**। | They didn't say, “I'll come.” |
 
-Quoted **भोलि** is tomorrow relative to the original speech.
- Contrast habitual reporting **भन्नुहुन्थ्यो** with a completed report **भन्नुभयो**.
- Indirect reporting follows the intended time relations rather than obligatory English-style backshift.
+### 5. Whose “tomorrow” are you reporting?
+
+**शिक्षकले «भोलि परीक्षा छ» भन्नुभयो।** means “The teacher said, ‘There is an exam tomorrow.’” भोलि is the day after the teacher spoke. If that was Monday, the exam is Tuesday. When retelling it later, **मङ्गलबार** (“Tuesday”) makes the day clear.
+
+**भन्नुभयो** reports one occasion (“said”). **भन्ने गर्नुहुन्थ्यो** (“used to say”) marks repeated advice in the reporting verb. Theme 14 explains past habits.
 
 ### Heard in conversation｜रे as a hearsay signal
 

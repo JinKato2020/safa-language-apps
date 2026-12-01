@@ -21,6 +21,13 @@ const soundLesson=JSON.parse(source(DIR+'data/similar-sounds.json'));
 actualCore.similarSounds=soundLesson;
 for(const lang of ['ja','en','ko','ar']){
   const actualOverlay=JSON.parse(source(DIR+`data/overlays/${lang}.json`));models.validateContent(actualCore,actualOverlay,lang);
+  const guideAudio=JSON.parse(source(DIR+'data/grammar-guide-audio.json'));
+  const [sentence,clip]=Object.entries(guideAudio)[0];
+  const withAudio={...actualCore,grammarGuideAudio:guideAudio};
+  models.validateContent(withAudio,actualOverlay,lang);
+  const composed=compose.composePack(appData.makeNeCore(withAudio),{...actualOverlay,nativeLang:lang},{version:'test'});
+  assert.deepEqual(composed.grammarGuideAudio,guideAudio);
+  assert.throws(()=>models.validateContent({...withAudio,grammarGuideAudio:{[sentence]:{...clip,sha256:'bad'}}},actualOverlay,lang),/Invalid content file/);
   const incomplete=structuredClone(soundLesson);
   delete incomplete.heading[lang];
   assert.throws(()=>models.validateContent({...actualCore,similarSounds:incomplete},actualOverlay,lang),/Invalid similar sounds lesson/);
@@ -50,6 +57,7 @@ if(name==='../pack/compose')return compose;if(name==='../appData')return appData
 if(name==='../pack/quizAudio')return{quizAudio:{}};
 if(name==='../pack/puzzleAlternatives')return{puzzleAlternatives:{}};
 if(name.endsWith('/similar-sounds.json'))return soundLesson;
+if(name.endsWith('/grammar-guide-audio.json'))return JSON.parse(source(DIR+'data/grammar-guide-audio.json'));
 if(name.includes('ota-baseline/core'))return bundleCore;if(name.includes('overlays/'))return bundleOverlay(name.includes('ar.json')?'ar':name.includes('ko.json')?'ko':name.includes('en.json')?'en':'ja');return require(name);
 },{fetch:async(url,options)=>{requests.push(url);requestOptions.push(options);if(offline)throw Error('offline');const u=url.split('?')[0];if(!remote.has(u))return{ok:false,status:404};return{ok:true,text:async()=>remote.get(u).toString('utf8')};}});
 const ota=loadOta();

@@ -83,12 +83,52 @@
     },
     {
       "type": "p",
-      "text": "Compare **म हुँ** (I am…, an identity ending) / **हामी हौं** (we are…, an identity ending) / **यो हो** (this is…, an identity ending).\n Respectful तपाईं, तपाईंहरू, उहाँ and उहाँहरू take **हुनुहुन्छ**; this honorific verb form does not change for gender or number.",
+      "text": "With “student”, use **हुँ** for I and **हौं** for we. The respectful **हुनुहुन्छ** stays the same for one person or several, regardless of gender.",
       "presentation": {
         "tone": "violet",
-        "role": "plain"
+        "role": "body"
       },
       "l1ExampleSupport": 1
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Subject",
+        "Identity form"
+      ],
+      "rows": [
+        [
+          "म / ma\nI",
+          "**हुँ** / hũ"
+        ],
+        [
+          "हामी / hāmī\nwe",
+          "**हौं** / haũ"
+        ],
+        [
+          "तपाईं / tapāĩ\nyou",
+          "**हुनुहुन्छ** / hunuhuncha"
+        ],
+        [
+          "तपाईंहरू / tapāĩharū\nyou all",
+          "**हुनुहुन्छ** / hunuhuncha"
+        ],
+        [
+          "उहाँ / uhā̃\nhe / she (respectful)",
+          "**हुनुहुन्छ** / hunuhuncha"
+        ],
+        [
+          "उहाँहरू / uhā̃harū\nthey (respectful)",
+          "**हुनुहुन्छ** / hunuhuncha"
+        ],
+        [
+          "यो / yo\nthis",
+          "**हो** / ho"
+        ]
+      ],
+      "presentation": {
+        "tone": "violet"
+      }
     },
     {
       "type": "h",
@@ -101,12 +141,52 @@
     },
     {
       "type": "p",
-      "text": "Replace हो with **होइन**: यो किताब होइन (this is not a book).\n Use **होइनँ** with I, **होइनौं** with we and **हुनुहुन्न** with a respectful subject.\n Do not form this negative by combining हो and छैन.",
+      "text": "With म (I), use **होइनँ** at the end. म विद्यार्थी होइनँ। (ma vidyārthī hoinã) means “I am not a student.”",
       "presentation": {
         "tone": "violet",
-        "role": "plain"
+        "role": "body"
       },
       "l1ExampleSupport": 1
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Subject",
+        "Negative identity form"
+      ],
+      "rows": [
+        [
+          "म / ma\nI",
+          "**होइनँ** / hoinã"
+        ],
+        [
+          "हामी / hāmī\nwe",
+          "**होइनौं** / hoinaũ"
+        ],
+        [
+          "तपाईं / tapāĩ\nyou",
+          "**हुनुहुन्न** / hunuhunna"
+        ],
+        [
+          "तपाईंहरू / tapāĩharū\nyou all",
+          "**हुनुहुन्न** / hunuhunna"
+        ],
+        [
+          "उहाँ / uhā̃\nhe / she (respectful)",
+          "**हुनुहुन्न** / hunuhunna"
+        ],
+        [
+          "उहाँहरू / uhā̃harū\nthey (respectful)",
+          "**हुनुहुन्न** / hunuhunna"
+        ],
+        [
+          "यो / yo\nthis",
+          "**होइन** / hoina"
+        ]
+      ],
+      "presentation": {
+        "tone": "violet"
+      }
     },
     {
       "type": "h",
@@ -137,12 +217,40 @@
     },
     {
       "type": "p",
-      "text": "**यो राम्रो किताब हो** (this is a good book) identifies this as a good book. **यो किताब राम्रो छ** (this book is good) describes the book as good.\n The distinction is grammatical function, not simply permanent versus temporary.",
+      "text": "“What is this?” takes **हो** when the answer is “a good book”. “What is this book like?” takes **छ** when the answer is “good”, even for a lasting quality.",
       "presentation": {
         "tone": "rose",
         "role": "body"
       },
       "l1ExampleSupport": 1
+    },
+    {
+      "type": "table",
+      "headers": [
+        "हो · What or who?",
+        "छ · Description, location, existence"
+      ],
+      "rows": [
+        [
+          "यो राम्रो किताब **हो**।\nyo rāmro kitāb ho\nThis is a good book.",
+          "यो किताब राम्रो **छ**।\nyo kitāb rāmro cha\nThis book is good."
+        ],
+        [
+          "यो मेरो घर **हो**।\nyo mero ghar ho\nThis is my house.",
+          "मेरो घर यहाँ **छ**।\nmero ghar yahā̃ cha\nMy house is here."
+        ],
+        [
+          "यो चिया **हो**।\nyo ciyā ho\nThis is tea.",
+          "चिया तातो **छ**।\nciyā tāto cha\nThe tea is hot."
+        ],
+        [
+          "यो पानी **हो**।\nyo pānī ho\nThis is water.",
+          "यहाँ पानी **छ**।\nyahā̃ pānī cha\nThere is water here."
+        ]
+      ],
+      "presentation": {
+        "tone": "rose"
+      }
     },
     {
       "type": "h",
@@ -536,111 +644,134 @@
     },
     {
       "type": "h",
-      "text": "2. Locating and introducing",
+      "text": "2. Here, there and over there",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**किताब टेबलमा छ** (the book is on the table) locates the book; **टेबलमा किताब छ** (there is a book on the table) introduces a book on the table.\n Word order varies with information structure.\n The location marked by मा does not control the verb agreement.",
-      "presentation": {
-        "tone": "violet",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "3. Here, there and over there: यहाँ・त्यहाँ・उहाँ",
-      "presentation": {
-        "tone": "violet",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**यहाँ** (yahā̃) means here, **त्यहाँ** (tyahā̃) there, and **उहाँ** (uhā̃) can mean over there.\n Learn these three together, but they are not rigid distance categories: त्यहाँ also covers over there. **उ त्यहाँ** (over there, pointing to a distant place) explicitly points to a distant place. **यहाँ किताब छ** (there is a book here) places a book here; **त्यहाँ किताब छ** (there is a book there/over there) places it there or over there.\n In **उहाँ किताब छ** (there is a book over there), उहाँ refers to a place, over there.\n In **उहाँ शिक्षक हुनुहुन्छ** (he/she is a teacher (respectful)), it refers respectfully to a person, he or she; see topic 7. **कहाँ** asks where.\n Do not routinely add मा to these location words; place nouns instead combine with मा, as in **घरमा, नेपालमा**.",
-      "presentation": {
-        "tone": "violet",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "4. Agreement in possession",
-      "presentation": {
-        "tone": "teal",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "In **मसँग कलम छ** (I have a pen), मसँग marks the possessor and कलम is what exists, so use छ rather than छु.\n This differs from the subject म in **म घरमा छु** (I am at home).\n See topic 5 for possessive सँग.",
-      "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "5. छैन versus होइन",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**घरमा छैन** (is not at home) denies presence at home; **घर होइन** (it is not a house) denies that something is a house.\n Location/existence uses the छैन family; identity uses होइन.\n In **उहाँ घरमा हुनुहुन्न** (he/she is not at home, respectful), घरमा identifies the location construction despite the shared honorific ending.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "Compare here, there and over there",
-      "presentation": {
-        "tone": "blue",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
     },
     {
       "type": "table",
       "headers": [
-        "Location word and reading",
-        "Meaning and context"
+        "Meaning",
+        "Nepali",
+        "When to use it"
       ],
       "rows": [
         [
-          "यहाँ\nyahā̃",
-          "Here: near the speaker."
+          "Here",
+          "यहाँ",
+          "Point to where you are or somewhere nearby."
         ],
         [
-          "त्यहाँ\ntyahā̃",
-          "There: for example near the listener, or at an identified place."
+          "There",
+          "त्यहाँ",
+          "Refer to a place near the listener or one already mentioned. It can also be far away."
         ],
         [
-          "उहाँ\nuhā̃",
-          "Over there: a distant place. Context distinguishes it from respectful he/she."
-        ],
-        [
-          "कहाँ\nkahā̃",
-          "Where: ask for the location."
+          "Over there",
+          "उहाँ",
+          "Point to a distant place. You can also say उ त्यहाँ while pointing."
         ]
       ],
       "presentation": {
         "tone": "blue"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Ask “where?” with **कहाँ**. Use these place words on their own. Add **मा** to a place noun: घरमा means “at home”; टेबलमा means “on the table”. When **उहाँ** refers to a person, it means respectful “he” or “she” (theme 7).",
+      "presentation": {
+        "tone": "teal",
+        "role": "body"
+      }
+    },
+    {
+      "type": "h",
+      "text": "3. Four ways to talk about the same pen",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "What you want to say",
+        "Example and meaning"
+      ],
+      "rows": [
+        [
+          "Identity",
+          "यो कलम **हो**।\nThis is a pen."
+        ],
+        [
+          "Existence",
+          "यहाँ कलम **छ**।\nThere is a pen here."
+        ],
+        [
+          "Possession",
+          "मसँग कलम **छ**।\nI have a pen."
+        ],
+        [
+          "Location",
+          "टेबलमा कलम **छ**।\nThere is a pen on the table."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
+    },
+    {
+      "type": "p",
+      "text": "**मसँग** means “with me”. The pen is what is present, so the verb is **छ** (see theme 5 for सँग). To answer “Where is the pen?”, put the pen first: **कलम टेबलमा छ।** means “The pen is on the table.”",
+      "presentation": {
+        "tone": "teal",
+        "role": "body"
+      }
+    },
+    {
+      "type": "h",
+      "text": "4. छ and छैन: saying what is present or absent",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Use",
+        "Affirmative",
+        "Negative"
+      ],
+      "rows": [
+        [
+          "Existence",
+          "यहाँ कलम **छ**।\nThere is a pen here.",
+          "यहाँ कलम **छैन**।\nThere is no pen here."
+        ],
+        [
+          "Possession",
+          "मसँग कलम **छ**।\nI have a pen.",
+          "मसँग कलम **छैन**।\nI don’t have a pen."
+        ],
+        [
+          "Location",
+          "टेबलमा कलम **छ**।\nThere is a pen on the table.",
+          "टेबलमा कलम **छैन**।\nThere is no pen on the table."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
+    },
+    {
+      "type": "p",
+      "text": "For one pen, use **छ → छैन**. For plural things, use **छन् → छैनन्**. To deny what something is, change हो to होइन: **यो कलम होइन।** means “This is not a pen.”",
+      "presentation": {
+        "tone": "teal",
+        "role": "body"
       }
     },
     {
@@ -1000,6 +1131,14 @@
       "l1ExampleSupport": 1
     },
     {
+      "type": "p",
+      "text": "**आज मौसम राम्रो छ।** means “The weather is good today.” राम्रो means “good”. The sentence describes the weather as it is now.",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
       "type": "h",
       "text": "2. With I, use छु",
       "presentation": {
@@ -1010,12 +1149,35 @@
     },
     {
       "type": "p",
-      "text": "Compare **म व्यस्त छु** (I am busy) / **हामी व्यस्त छौं** (we are busy) / **उहाँ व्यस्त हुनुहुन्छ** (he/she is busy, respectful). व्यस्त stays unchanged; the ending marks person and respect.\n An invariable adjective does not make the verb invariably छ.",
+      "text": "व्यस्त stays the same. The ending tells you who is busy.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म व्यस्त **छु**।",
+          "I am busy."
+        ],
+        [
+          "हामी व्यस्त **छौं**।",
+          "We are busy."
+        ],
+        [
+          "उहाँ व्यस्त **हुनुहुन्छ**।",
+          "They are busy. (one person, respectfully)"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -1073,164 +1235,6 @@
         "role": "body"
       },
       "clarityReview": "2026-11-3-3"
-    },
-    {
-      "type": "h",
-      "text": "4. राम्रो छ (is good, current description) versus राम्रो हुन्छ (is generally good/becomes good)",
-      "presentation": {
-        "tone": "teal",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**यहाँको मौसम राम्रो छ** (the weather here is good) describes the weather in the present context. **वसन्तमा यहाँको मौसम राम्रो हुन्छ** (the weather here is generally good in spring) gives a regular springtime tendency.\n An adjective does not force छ when a habitual/general perspective is intended.",
-      "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "5. Where negation goes",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "In **पानी चिसो छैन** (the water is not cold), retain the adjective and negate the copula.\n Compare **म व्यस्त छैनँ** (I am not busy) / **उहाँ व्यस्त हुनुहुन्न** (he/she is not busy, respectful).\n This is different from a prohibition using न before a request verb.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "6. लाग्नु also expresses time and cost",
-      "presentation": {
-        "tone": "violet",
-        "role": "plain"
-      },
-      "clarityReview": "2026-11-3-6"
-    },
-    {
-      "type": "p",
-      "text": "**लाग्नु (lāgnu) has several constructions**, not one fixed translation. With time or cost it means “take/cost”; मलाई is not automatically required.",
-      "presentation": {
-        "tone": "violet",
-        "role": "plain"
-      },
-      "clarityReview": "2026-11-3-6"
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Form and reading",
-        "Meaning and use"
-      ],
-      "rows": [
-        [
-          "एक घण्टा लाग्छ।\nek ghaṇṭā lāgcha",
-          "It takes one hour. एक घण्टा = one hour."
-        ],
-        [
-          "एक घण्टा लाग्यो।\nek ghaṇṭā lāgyo",
-          "It took one hour. Here लाग्यो reports the time actually taken."
-        ]
-      ],
-      "presentation": {
-        "tone": "blue",
-        "rowTones": [
-          "blue",
-          "green"
-        ]
-      },
-      "clarityReview": "2026-11-3-6"
-    },
-    {
-      "type": "p",
-      "text": "Theme 31 explains “think/seem”; theme 22 explains “feel like doing”. The words before लाग्नु select the meaning.",
-      "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "clarityReview": "2026-11-3-6"
-    },
-    {
-      "type": "h",
-      "text": "हुनु: three sets and matching forms",
-      "presentation": {
-        "tone": "blue",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Form and reading",
-        "Information supplied",
-        "Corresponding lesson"
-      ],
-      "rows": [
-        [
-          "हो / ho",
-          "Identity/classification: name, occupation, category",
-          "Topic 1"
-        ],
-        [
-          "छ / cha",
-          "Existence/location or a quality/condition",
-          "Topic 2: existence/location; topic 3: qualities/conditions"
-        ],
-        [
-          "हुन्छ / huncha",
-          "Regular/conditional states, occurrences and outcomes",
-          "Topic 4; also permission in 21 and prohibition in 19"
-        ]
-      ],
-      "presentation": {
-        "tone": "blue",
-        "rowTones": [
-          "blue",
-          "green",
-          "violet"
-        ]
-      }
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Compare with the same subject",
-        "Meaning",
-        "Why this set?"
-      ],
-      "rows": [
-        [
-          "म विद्यार्थी हुँ।\nma vidyārthī hũ",
-          "I am a student.",
-          "Identity, so the हो set: topic 1"
-        ],
-        [
-          "म घरमा छु।\nma gharmā chu",
-          "I am at home.",
-          "Location, so the छ set: topic 2"
-        ],
-        [
-          "म बिहान घरमा हुन्छु।\nma bihān gharmā hunchu",
-          "I am usually at home in the morning.",
-          "A regular time setting, so the हुन्छ set: topic 4"
-        ]
-      ],
-      "presentation": {
-        "tone": "blue"
-      }
     },
     {
       "type": "h",
@@ -1535,7 +1539,7 @@
     },
     {
       "type": "h",
-      "text": "1. छ versus हुन्छ",
+      "text": "1. राम्रो छ and राम्रो हुन्छ: now, usually, or after a change",
       "presentation": {
         "tone": "violet",
         "role": "plain"
@@ -1543,13 +1547,36 @@
       "l1ExampleSupport": 1
     },
     {
+      "type": "table",
+      "headers": [
+        "Situation",
+        "Example and meaning"
+      ],
+      "rows": [
+        [
+          "Now",
+          "आज यहाँको मौसम राम्रो छ।\nThe weather here is good today."
+        ],
+        [
+          "A seasonal pattern",
+          "वसन्तमा यहाँको मौसम राम्रो हुन्छ।\nThe weather here is usually good in spring."
+        ],
+        [
+          "A change for the better",
+          "अभ्यासले उच्चारण अझ राम्रो हुन्छ।\nWith practice, pronunciation gets better."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
+    },
+    {
       "type": "p",
-      "text": "**आज चिसो छ** (it is cold today) describes today's condition; **जाडोमा चिसो हुन्छ** (it is cold in winter generally) describes winter generally. हुन्छ can express a regular or conditional state, not only a change translated as become.",
+      "text": "Both examples use **राम्रो हुन्छ**. वसन्तमा (“in spring”) points to a seasonal pattern. In the pronunciation example, अझ (“even more”) signals improvement.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
     },
     {
       "type": "h",
@@ -1580,12 +1607,31 @@
     },
     {
       "type": "p",
-      "text": "**यहाँ हल्ला हुँदैन** (there is usually no noise here) can describe the usual absence of noise; **अहिले हल्ला छैन** (there is no noise now) describes the present situation.\n Negate the हुन्छ family with **हुँदैन, हुँदिनँ, हुँदैनौं**, or respectful हुनुहुन्न.",
+      "text": "Choose the negative ending according to whether you mean right now or as a rule.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "अहिले यहाँ हल्ला **छैन**।",
+          "It isn't noisy here now."
+        ],
+        [
+          "बिहान यहाँ हल्ला **हुँदैन**।",
+          "It isn't usually noisy here in the morning."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -1598,16 +1644,39 @@
     },
     {
       "type": "p",
-      "text": "**काम भयो** (the work was done/accomplished) presents work as completed/accomplished; **काम थियो** (there was work) says there was work.\n Distinguish the past state थियो from the occurrence/change भयो rather than substituting भयो for every past छ.",
+      "text": "थियो describes an earlier state. भयो marks a change. Compare the same water in both sentences. For a change of profession you can use बन्नु.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "पानी चिसो **थियो**।",
+          "The water was cold."
+        ],
+        [
+          "पानी चिसो **भयो**।",
+          "The water got cold."
+        ],
+        [
+          "उहाँ डाक्टर **बन्नुभयो**।",
+          "They became a doctor. (respectful)"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
-      "text": "5. बन्नु and permissive हुन्छ",
+      "text": "5. When does an event start?",
       "presentation": {
         "tone": "rose",
         "role": "plain"
@@ -1616,81 +1685,10 @@
     },
     {
       "type": "p",
-      "text": "**डाक्टर बन्नु** (to become a doctor) uses बन्नु for becoming a doctor.\n In **जान हुन्छ?** (it is permissible to go), हुन्छ belongs to a permission construction, not a description of regular conditions.\n Compare permission and prohibition in topic 21.",
+      "text": "**काम कहिले शुरू हुन्छ?** means “When does work start?” **सुरु हुन्छ** means “starts”. Replace कहिले (“when”) with a time: **काम नौ बजे सुरु हुन्छ।** means “Work starts at nine.” सुरु is also written शुरू.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "हुनु: three sets and matching forms",
-      "presentation": {
-        "tone": "blue",
+        "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Form and reading",
-        "Information supplied",
-        "Corresponding lesson"
-      ],
-      "rows": [
-        [
-          "हो / ho",
-          "Identity/classification: name, occupation, category",
-          "Topic 1"
-        ],
-        [
-          "छ / cha",
-          "Existence/location or a quality/condition",
-          "Topic 2: existence/location; topic 3: qualities/conditions"
-        ],
-        [
-          "हुन्छ / huncha",
-          "Regular/conditional states, occurrences and outcomes",
-          "Topic 4; also permission in 21 and prohibition in 19"
-        ]
-      ],
-      "presentation": {
-        "tone": "blue",
-        "rowTones": [
-          "blue",
-          "green",
-          "violet"
-        ]
-      }
-    },
-    {
-      "type": "table",
-      "headers": [
-        "Compare with the same subject",
-        "Meaning",
-        "Why this set?"
-      ],
-      "rows": [
-        [
-          "म विद्यार्थी हुँ।\nma vidyārthī hũ",
-          "I am a student.",
-          "Identity, so the हो set: topic 1"
-        ],
-        [
-          "म घरमा छु।\nma gharmā chu",
-          "I am at home.",
-          "Location, so the छ set: topic 2"
-        ],
-        [
-          "म बिहान घरमा हुन्छु।\nma bihān gharmā hunchu",
-          "I am usually at home in the morning.",
-          "A regular time setting, so the हुन्छ set: topic 4"
-        ]
-      ],
-      "presentation": {
-        "tone": "blue"
       }
     },
     {
@@ -1972,12 +1970,35 @@
     },
     {
       "type": "p",
-      "text": "**देखि (dekhi)** marks a starting point in time or space. **बाट (bāṭa)** marks departure/source and can mark route or transport. **घरदेखि विद्यालयसम्म** (from home to school) frames a range from home to school; **घरबाट आएँ** (I came from home) names where the speaker came from.\n Spatial starting points allow overlap: देखि is not exclusively temporal.",
+      "text": "देखि often marks the start of a span; बाट often identifies where something comes from. Both can mark a starting place.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म बिहान**देखि** यहाँ छु।",
+          "I've been here since morning."
+        ],
+        [
+          "म घर**देखि** विद्यालय**सम्म** हिँड्छु।",
+          "I walk from home to school."
+        ],
+        [
+          "म नेपाल**बाट** आएँ।",
+          "I came from Nepal."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -2044,12 +2065,35 @@
     },
     {
       "type": "p",
-      "text": "**कलमले लेख्छु** (I write with a pen) marks a writing instrument; **बसबाट जान्छु** (I go by bus) marks transport; **बसमा छु** (I am on the bus) gives location inside a bus. ले also marks an agent in **मैले पढेँ** (I read/studied, past).\n The instrument कलमले is not the writer.",
+      "text": "ले can mark a tool, बाट a means of transport, and मा a location inside a vehicle. With a past transitive verb, ले can also mark the person acting.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म कलम**ले** लेख्छु।",
+          "I write with a pen."
+        ],
+        [
+          "म बस**बाट** जान्छु।",
+          "I go by bus."
+        ],
+        [
+          "म बस**मा** छु।",
+          "I'm on the bus."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -2589,12 +2633,39 @@
     },
     {
       "type": "p",
-      "text": "Who **को** changes to agent **कसले**, recipient/object **कसलाई**, or possessive **कसको/कसकी/कसका**. **कसले लेख्नुभयो?** (who wrote it, respectful) asks who wrote; **कसलाई लेख्नुभयो?** (to whom did you write, respectful) asks to whom.\n The marker changes the question's participant.",
+      "text": "Choose the form of “who” by its role in the sentence. The possessive कसको also has the forms कसकी and कसका according to the noun that follows.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "यहाँ **को** छ?",
+          "Who is here?"
+        ],
+        [
+          "**कसले** खाना पकायो?",
+          "Who cooked the food?"
+        ],
+        [
+          "तपाईं **कसलाई** फोन गर्नुहुन्छ?",
+          "Whom do you call?"
+        ],
+        [
+          "यो **कसको** किताब हो?",
+          "Whose book is this?"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -2616,7 +2687,7 @@
     },
     {
       "type": "h",
-      "text": "4. Quantity and time questions",
+      "text": "4. कति and कहिले: number, time, duration and cost",
       "presentation": {
         "tone": "teal",
         "role": "plain"
@@ -2631,6 +2702,42 @@
         "role": "body"
       },
       "l1ExampleSupport": 1
+    },
+    {
+      "type": "p",
+      "text": "Ask about time or cost with **कति + a time or money word + लाग्छ?** In the answer, give a number and its unit.",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "कति समय लाग्छ?\nHow long does it take?",
+          "एक घण्टा लाग्छ।\nIt takes one hour."
+        ],
+        [
+          "कति पैसा लाग्छ?\nHow much does it cost?",
+          "एक सय रुपैयाँ लाग्छ।\nIt costs one hundred rupees."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
+    },
+    {
+      "type": "p",
+      "text": "For time already spent, ask **कति समय लाग्यो?** (“How long did it take?”). Answer **एक घण्टा लाग्यो।** (“It took one hour.”).",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
     },
     {
       "type": "h",
@@ -4097,12 +4204,35 @@
     },
     {
       "type": "p",
-      "text": "**उ/ऊ** is a familiar singular third-person pronoun, with low-grade **छ/गर्छ** forms. **उनी** can refer to one person with a more considerate grade, taking **छन्/गर्छन्**. उनी alone does not guarantee a plural referent.",
+      "text": "All three sentences can refer to one person. As the level of respect changes, both the pronoun and the ending change. उ is also written ऊ.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "**उ** यहाँ **छ**।",
+          "They're here. (familiar)"
+        ],
+        [
+          "**उनी** यहाँ **छन्**।",
+          "They're here. (some respect)"
+        ],
+        [
+          "**उहाँ** यहाँ **हुनुहुन्छ**।",
+          "That person is here. (respectful)"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -4633,30 +4763,31 @@
     },
     {
       "type": "p",
-      "text": "**म बिहान पढ्छु** (I study in the morning) describes a morning routine; **म अहिले पढ्दै छु** (I am reading now) an action in progress. पढ्छु is not limited to right now; frequent combinations include **सधैं, ****हरेक दिन** (every day)**, प्रायः**.",
+      "text": "For the same activity, use the simple present for a habit and -दै with a form of छ for an action in progress.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "5. Present forms for plans",
-      "presentation": {
-        "tone": "rose",
+        "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
     },
     {
-      "type": "p",
-      "text": "**भोलि म जान्छु** (I will go tomorrow) describes a future plan using a present form plus भोलि.\n Dedicated future जानेछु is another option.\n Compare negative **जान्छु→जाँदिनँ** and question **कहिले जानुहुन्छ?** (when do you go, respectful).",
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म हरेक दिन किताब **पढ्छु**।",
+          "I read a book every day."
+        ],
+        [
+          "म अहिले किताब **पढ्दै छु**।",
+          "I'm reading a book right now."
+        ]
+      ],
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -5197,24 +5328,6 @@
       "l1ExampleSupport": 1
     },
     {
-      "type": "h",
-      "text": "5. Progressive noun modifiers",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**पढिरहेको मान्छे** (the person who is reading) is a person reading; **मान्छे पढिरहेको छ** (the person is reading) is a complete clause.\n Do not retain the finite छ inside the modifier before मान्छे.\n See topic 29 for noun modification.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
       "type": "note",
       "text": "Practice focus: An ongoing action uses -दै/-तै plus the छ family, with the auxiliary agreeing with the subject.",
       "practiceRuleV3": true,
@@ -5418,7 +5531,7 @@
     },
     {
       "type": "h",
-      "text": "5. Past थियो versus भयो",
+      "text": "5. Went or was there? गएँ and थिएँ",
       "presentation": {
         "tone": "rose",
         "role": "plain"
@@ -5427,12 +5540,31 @@
     },
     {
       "type": "p",
-      "text": "**म घरमा थिएँ** (I was at home) gives past location; **म घर गएँ** (I went home) a completed movement. **काम थियो** (there was work) says there was work; **काम भयो** (the work was done/accomplished) presents accomplishment/occurrence.\n Similar translated past tenses do not make these predicates interchangeable.",
+      "text": "गएँ describes going home. थिएँ locates you there in the past. Add मा to घर for the location.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म घर **गएँ**।",
+          "I went home."
+        ],
+        [
+          "म घर**मा थिएँ**।",
+          "I was at home."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -5839,24 +5971,6 @@
       "l1ExampleSupport": 1
     },
     {
-      "type": "h",
-      "text": "5. Not yet versus did not",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**अझै गरेको छैन** (has not done it yet) expresses not yet completed, while **हिजो गरेनँ** (I did not do it yesterday) denies yesterday's event.\n A present-perfect negative uses **-एको + छैन-family auxiliary**; adding अझै alone does not change a past negative into that construction.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
       "type": "note",
       "text": "Practice focus: Compare past negatives: the first-person -इनँ family, plural -एनौं, and respectful -नुभएन.",
       "practiceRuleV3": true,
@@ -6151,24 +6265,6 @@
     },
     {
       "type": "h",
-      "text": "5. Other plans and intention forms",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**म जान्छु** (I go; I will go) can state a plan/intention; **म जाऊँ?** (shall I go, an offer) offers to go; **हामी जाऔं** (let us go) proposes going together.\n Future tense, an offer and a suggestion are distinct constructions.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
       "text": "Heard in conversation｜पछि भेटौंला when parting",
       "presentation": {
         "tone": "teal",
@@ -6367,12 +6463,31 @@
     },
     {
       "type": "p",
-      "text": "**म पहिले यहाँ बस्थें** (I used to live here) describes former habitual residence; **म हिजो यहाँ बसेँ** (I stayed/sat here yesterday) locates a completed stay/sitting event yesterday.\n Contrast habitual **गर्थें/बस्थें** with simple past **गरेँ/बसेँ**.",
+      "text": "Use different endings for a past habit and a single event, even with the same job and place.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म पहिले यहाँ काम **गर्थें**।",
+          "I used to work here."
+        ],
+        [
+          "मैले हिजो यहाँ काम **गरेँ**।",
+          "I worked here yesterday."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -6659,12 +6774,31 @@
     },
     {
       "type": "p",
-      "text": "**अझै गरेको छैन** (has not done it yet) means not yet completed; **कहिल्यै गरेको छैन** (has never done it) means never done.\n Negate the auxiliary with the **छैन family**, keeping the participle.\n Personal forms include **गरेको छैनँ** (I have not done it).",
+      "text": "अझै with a negative means “not yet”; कहिल्यै with a negative means “never”. In both sentences the negative ending is a form of छैन.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "मैले यो फिल्म **अझै** हेरेको छैनँ।",
+          "I haven't seen this film yet."
+        ],
+        [
+          "मैले यो फिल्म **कहिल्यै** हेरेको छैनँ।",
+          "I've never seen this film."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -6927,12 +7061,35 @@
     },
     {
       "type": "p",
-      "text": "**पढ्दै थिएँ** (I was reading) describes ongoing reading, **पढेको थिएँ** (I had read it) prior completion, and **पढ्थें** a former routine.\n A translation such as was reading does not collapse these three Nepali patterns.",
+      "text": "Picture a moment in the past. Was the reading in progress, already complete, or a habit at that time?",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म त्यस बेला किताब **पढ्दै थिएँ**।",
+          "I was reading a book then."
+        ],
+        [
+          "मैले त्यो किताब पहिले नै **पढेको थिएँ**।",
+          "I had already read that book."
+        ],
+        [
+          "म पहिले हरेक रात किताब **पढ्थें**।",
+          "I used to read a book every night."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "note",
@@ -7168,24 +7325,6 @@
     },
     {
       "type": "h",
-      "text": "5. A request versus an offer",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**गर्नुहोस्** requests the listener's action; **गरूँ?** offers the speaker's action; **गरौं** proposes shared action.\n These participant differences are encoded in the verb form.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
       "text": "Heard in conversation｜Shortened polite दिनुस्",
       "presentation": {
         "tone": "teal",
@@ -7332,12 +7471,35 @@
     },
     {
       "type": "p",
-      "text": "**म गरूँ** (shall I do it, an offer)? / **म जाऊँ** (shall I go, an offer)? / **म ल्याऊँ** (shall I bring it, an offer)? offer to do, go or bring something. **गर्छु** instead states an action/intention; it is not the same offering form.",
+      "text": "To offer to do something yourself, use म with the offer form and a questioning tone.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म ढोका **खोलूँ**?",
+          "Shall I open the door?"
+        ],
+        [
+          "म पानी **ल्याऊँ**?",
+          "Shall I bring some water?"
+        ],
+        [
+          "म पहिले **बोलूँ**?",
+          "Shall I speak first?"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -7586,12 +7748,31 @@
     },
     {
       "type": "p",
-      "text": "**उहाँ जानुहुन्न** (he/she does not go, respectful) reports that the person does not go; **नजानुहोस्** requests not going.\n Contrast **-नुहुन्न** with **न-…-नुहोस्** in both form and function.",
+      "text": "When describing what someone doesn't do, the negative is in the verb ending. To ask someone not to do something, put न at the beginning of the verb.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "उहाँ आज बाहिर **जानुहुन्न**।",
+          "They aren't going out today. (respectful)"
+        ],
+        [
+          "आज बाहिर **नजानुहोस्**।",
+          "Please don't go out today."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -7628,24 +7809,6 @@
         "role": "plain"
       },
       "clarityReview": "2026-11-19-4"
-    },
-    {
-      "type": "h",
-      "text": "5. Prohibition versus no obligation",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**जानु हुँदैन** (must not go) prohibits going; **जानु पर्दैन** (do not need to go) removes the need to go.\n Negating permission हुन्छ and necessity पर्छ gives different meanings.",
-      "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
     },
     {
       "type": "h",
@@ -8091,74 +8254,6 @@
       "clarityReview": "2026-11-20-6"
     },
     {
-      "type": "h",
-      "text": "Heard in conversation｜पाइन्छ? for availability",
-      "presentation": {
-        "tone": "teal",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1,
-      "lessonSupplement": {
-        "id": "paincha-available",
-        "kind": "spoken"
-      }
-    },
-    {
-      "type": "p",
-      "text": "In a shop, **पाइन्छ?** asks whether something is available or can be obtained.\n This differs from personal ability with **सक्नु**.\n The question asks about obtaining tea, not the customer’s ability to make it.",
-      "presentation": {
-        "tone": "teal",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1,
-      "lessonSupplement": {
-        "id": "paincha-available",
-        "kind": "spoken"
-      }
-    },
-    {
-      "type": "p",
-      "text": "**यहाँ चिया पाइन्छ?**",
-      "presentation": {
-        "tone": "green",
-        "role": "example",
-        "join": "start"
-      },
-      "l1ExampleSupport": 1,
-      "lessonSupplement": {
-        "id": "paincha-available",
-        "kind": "spoken"
-      }
-    },
-    {
-      "type": "p",
-      "text": "yahā̃ ciyā pāincha?",
-      "presentation": {
-        "tone": "green",
-        "role": "reading",
-        "join": "middle"
-      },
-      "l1ExampleSupport": 1,
-      "lessonSupplement": {
-        "id": "paincha-available",
-        "kind": "spoken"
-      }
-    },
-    {
-      "type": "p",
-      "text": "Can I get tea here?",
-      "presentation": {
-        "tone": "green",
-        "role": "translation",
-        "join": "end"
-      },
-      "l1ExampleSupport": 1,
-      "lessonSupplement": {
-        "id": "paincha-available",
-        "kind": "spoken"
-      }
-    },
-    {
       "type": "note",
       "text": "Practice focus: Ability uses a verb’s -न form + सक्नु. Match the auxiliary: सक्छु, सक्छौं, or respectful सक्नुहुन्छ.",
       "practiceRuleV3": true,
@@ -8351,12 +8446,31 @@
     },
     {
       "type": "p",
-      "text": "**जानु पर्दैन** (do not need to go) removes necessity; **जानु हुँदैन** (must not go) prohibits going.\n Affirmative **पर्छ** expresses obligation/need; permission constructions with **हुन्छ** express acceptability.\n Keep their negatives distinct.",
+      "text": "पर्दैन leaves the choice open: it's unnecessary. हुँदैन in a rule takes the choice away: it's forbidden.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "आज यहाँ बस्नु **पर्दैन**।",
+          "You don't need to stay here today."
+        ],
+        [
+          "आज यहाँ बस्नु **हुँदैन**।",
+          "You mustn't stay here today."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -8599,6 +8713,74 @@
         ]
       },
       "clarityReview": "2026-11-21-7"
+    },
+    {
+      "type": "h",
+      "text": "Heard in conversation｜पाइन्छ? for availability",
+      "presentation": {
+        "tone": "teal",
+        "role": "plain"
+      },
+      "l1ExampleSupport": 1,
+      "lessonSupplement": {
+        "id": "paincha-available",
+        "kind": "spoken"
+      }
+    },
+    {
+      "type": "p",
+      "text": "In a shop, **पाइन्छ?** asks whether something is available or can be obtained.\n This differs from personal ability with **सक्नु**.\n The question asks about obtaining tea, not the customer’s ability to make it.",
+      "presentation": {
+        "tone": "teal",
+        "role": "plain"
+      },
+      "l1ExampleSupport": 1,
+      "lessonSupplement": {
+        "id": "paincha-available",
+        "kind": "spoken"
+      }
+    },
+    {
+      "type": "p",
+      "text": "**यहाँ चिया पाइन्छ?**",
+      "presentation": {
+        "tone": "green",
+        "role": "example",
+        "join": "start"
+      },
+      "l1ExampleSupport": 1,
+      "lessonSupplement": {
+        "id": "paincha-available",
+        "kind": "spoken"
+      }
+    },
+    {
+      "type": "p",
+      "text": "yahā̃ ciyā pāincha?",
+      "presentation": {
+        "tone": "green",
+        "role": "reading",
+        "join": "middle"
+      },
+      "l1ExampleSupport": 1,
+      "lessonSupplement": {
+        "id": "paincha-available",
+        "kind": "spoken"
+      }
+    },
+    {
+      "type": "p",
+      "text": "Can I get tea here?",
+      "presentation": {
+        "tone": "green",
+        "role": "translation",
+        "join": "end"
+      },
+      "l1ExampleSupport": 1,
+      "lessonSupplement": {
+        "id": "paincha-available",
+        "kind": "spoken"
+      }
     },
     {
       "type": "h",
@@ -9067,24 +9249,6 @@
       "text": "Compare **म जान चाहन्नँ** (I do not want to go) with **मलाई जान मन लाग्दैन** (I do not feel like going).\n One negates चाहनु, the other लाग्नु.\n Preserve each construction's experiencer/subject marking when forming the negative.",
       "presentation": {
         "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "h",
-      "text": "5. Desire, need and ability",
-      "presentation": {
-        "tone": "rose",
-        "role": "plain"
-      },
-      "l1ExampleSupport": 1
-    },
-    {
-      "type": "p",
-      "text": "**जान चाहन्छु** (I want to go), **जानु पर्छ** (need to go) and **जान सक्छु** (I can go) express desire, necessity and ability.\n Even the preceding form differs, **जान/जानु**; they are not one universal pattern with a freely replaceable final word.",
-      "presentation": {
-        "tone": "rose",
         "role": "body"
       },
       "l1ExampleSupport": 1
@@ -9639,12 +9803,35 @@
     },
     {
       "type": "p",
-      "text": "**म पनि जान्छु** (I go too) adds the speaker; **म चिया मात्र खान्छु** (I drink only tea) limits the item to tea.\n Scope depends on the expression before पनि/मात्र, so placement changes what is added or restricted.",
+      "text": "पनि adds something; मात्र limits it. Put each immediately after the person or thing it applies to.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म **पनि** चिया पिउँछु।",
+          "I drink tea too, like someone else."
+        ],
+        [
+          "म चिया **पनि** पिउँछु।",
+          "I drink tea as well as other things."
+        ],
+        [
+          "म चिया **मात्र** पिउँछु।",
+          "I drink only tea."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -9846,12 +10033,35 @@
     },
     {
       "type": "p",
-      "text": "In **यो घर त्यो घरभन्दा ठूलो छ** (this house is bigger than that house), यो घर (this house) is the target and त्यो घरभन्दा (than that house) the standard. भन्दा with ठूलो already forms the comparison; an extra word corresponding to more is not always required.",
+      "text": "Attach भन्दा to the thing you compare against, then name the quality you're comparing.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "यो घर त्यो घर**भन्दा** ठूलो छ।",
+          "This house is bigger than that house."
+        ],
+        [
+          "चिया कफी**भन्दा** सस्तो छ।",
+          "Tea is cheaper than coffee."
+        ],
+        [
+          "आज हिजो**भन्दा** चिसो छ।",
+          "It's colder today than yesterday."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -10205,12 +10415,31 @@
     },
     {
       "type": "p",
-      "text": "**चिया र पानी** (tea and water) coordinates two items. **खाना खाएँ अनि गएँ** (I ate and then went) explicitly sequences eating then going. र can also join clauses, but अनि foregrounds succession.",
+      "text": "र joins items and can also join clauses. अनि makes the order of actions explicit.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "यहाँ किताब **र** कापी छन्।",
+          "There is a book and a notebook here."
+        ],
+        [
+          "म घर जान्छु **अनि** सुत्छु।",
+          "I go home and then go to sleep."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -10250,7 +10479,7 @@
     },
     {
       "type": "h",
-      "text": "4. Cause versus purpose",
+      "text": "4. Give a cause with a noun and का कारण",
       "presentation": {
         "tone": "teal",
         "role": "plain"
@@ -10259,12 +10488,11 @@
     },
     {
       "type": "p",
-      "text": "**वर्षाका कारण** (because of rain) supplies a cause, rain; **पढ्नको लागि** (in order to read/study) an intended purpose, study.\n Cause **का कारण** (because of) and purpose **को लागि** (for; in order to) are not interchangeable.",
+      "text": "**वर्षाका कारण बाटो बन्द छ।** means “The road is closed because of the rain.” वर्षा is the noun “rain”. Use **का कारण** after a noun to give a cause. Compare **पानी परेकोले** (“because it rained”), which gives the cause as an event.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
     },
     {
       "type": "h",
@@ -10629,12 +10857,31 @@
     },
     {
       "type": "p",
-      "text": "**खाँदै बोल्नु** (to speak while eating) combines simultaneous eating and speaking; **खाँदा** supplies when eating. **-दै** marks overlap/progression, while **-दा/-ँदा** forms a temporal background.\n A finite progressive adds a छ-family auxiliary to -दै.",
+      "text": "Use -दै for two actions done at the same time. Use -दा or -ँदा to set the time when another event happens.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म गीत **गाउँदै** हिँड्छु।",
+          "I walk along singing."
+        ],
+        [
+          "म घर **पुग्दा** पानी पर्न थाल्यो।",
+          "It started to rain when I got home."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -10683,12 +10930,35 @@
     },
     {
       "type": "p",
-      "text": "**दुई बजेसम्म** (until/by two o'clock, depending on the verb) means until/by two o'clock, **दुई घण्टाभित्र** (within two hours) within two hours, **दुई घण्टापछि** (after two hours) after two hours.\n The unit and marker jointly express endpoint, deadline or delay.",
+      "text": "सम्म marks the end of a continuing activity, भित्र a time limit, and पछि a later point. Notice the unit after the number.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म दुई बजे**सम्म** पर्खन्छु।",
+          "I'll wait until two o'clock."
+        ],
+        [
+          "म दुई घण्टा**भित्र** फर्कन्छु।",
+          "I'll be back within two hours."
+        ],
+        [
+          "म दुई घण्टा**पछि** फर्कन्छु।",
+          "I'll be back in two hours' time."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -10902,12 +11172,31 @@
     },
     {
       "type": "p",
-      "text": "**पढ्नको लागि आएँ** (I came in order to study) gives an intended purpose; **पानी परेकोले आएनँ** (I did not come because it rained) a causal circumstance.\n Nepali distinguishes them in the linking morphology itself.",
+      "text": "को लागि introduces what you came to do. A form ending in ले can give the reason something happened or didn't happen.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "म नेपाली पढ्न**को लागि** आएँ।",
+          "I came to study Nepali."
+        ],
+        [
+          "पानी **परेकोले** म आइनँ।",
+          "I didn't come because it rained."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "note",
@@ -11034,6 +11323,14 @@
       "l1ExampleSupport": 1
     },
     {
+      "type": "p",
+      "text": "To identify someone by an action in progress, say **पढिरहेको मान्छे** (“the person who is reading”). Compare **मान्छे पढिरहेको छ।** (“The person is reading.”). In the noun phrase, पढिरहेको comes before मान्छे and the final छ drops out.",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
       "type": "h",
       "text": "2. Subjects and respect inside modifiers",
       "presentation": {
@@ -11123,12 +11420,35 @@
     },
     {
       "type": "p",
-      "text": "**जहाँ…त्यहाँ** links place; **जता…त्यता** direction; **जब…तब** time. **जहिले** can introduce recurring whenever contexts.\n Unlike interrogative **कहाँ/कहिले**, these ज-forms link clauses.",
+      "text": "The first clause introduces a place, direction, or time; the second picks it up. जहिले also works for recurring occasions.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "**जहाँ** पानी छ, **त्यहाँ** जीवन छ।",
+          "Where there is water, there is life."
+        ],
+        [
+          "**जता** उहाँ जानुहुन्छ, म पनि **त्यतै** जान्छु।",
+          "I go in the same direction as them."
+        ],
+        [
+          "**जब** पानी पर्छ, **तब** बाटो हिलो हुन्छ।",
+          "When it rains, the road gets muddy."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -11619,12 +11939,35 @@
     },
     {
       "type": "p",
-      "text": "**यो ठीक हो** (this is correct) asserts correctness; **यो ठीक होला** (this is probably correct) supposes it; **यो ठीक हुन सक्छ** (this may be correct) allows the possibility. होला and हुन सक्छ (may be; can be) do not encode fixed numerical probabilities.",
+      "text": "For the same claim you can state it, make a guess, or leave it open as a possibility. These endings don't express fixed percentages.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "यो ठीक **हो**।",
+          "This is correct."
+        ],
+        [
+          "यो ठीक **होला**।",
+          "This is probably correct."
+        ],
+        [
+          "यो ठीक **हुन सक्छ**।",
+          "This may be correct."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -11803,12 +12146,31 @@
     },
     {
       "type": "p",
-      "text": "**ढोका खोलियो** (the door was opened) is passive was opened, from **खोल्नु**; **ढोका खुल्यो** (the door opened) is intransitive opened, from **खुल्नु**.\n Similar translated subjects do not make them the same verb construction.",
+      "text": "खोल्नु means to open something; खुल्नु means to open by itself or come open. The same door can be described in terms of someone's action or the change in its state.",
       "presentation": {
         "tone": "violet",
         "role": "plain"
-      },
-      "l1ExampleSupport": 1
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "ढोका **खोलियो**।",
+          "The door was opened."
+        ],
+        [
+          "ढोका **खुल्यो**।",
+          "The door opened."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -11848,7 +12210,7 @@
     },
     {
       "type": "h",
-      "text": "4. द्वारा versus मार्फत",
+      "text": "4. Who did it, or through whom?",
       "presentation": {
         "tone": "teal",
         "role": "plain"
@@ -11856,13 +12218,24 @@
       "l1ExampleSupport": 1
     },
     {
-      "type": "p",
-      "text": "**हुलाकमार्फत** means through the post; **प्रतिनिधिमार्फत** through a representative. मार्फत highlights a channel/intermediary, whereas द्वारा can identify an agent/means.\n Transmission through someone does not automatically make that person the agent.",
+      "type": "table",
+      "headers": [
+        "Example",
+        "Who did what?"
+      ],
+      "rows": [
+        [
+          "यो पत्र शिक्षकद्वारा लेखिएको हो।\nThis letter was written by the teacher.",
+          "The teacher wrote it. द्वारा introduces the writer in a passive sentence."
+        ],
+        [
+          "मैले साथीमार्फत खबर पठाएँ।\nI sent the news through a friend.",
+          "I sent it. The friend was the intermediary. See theme 5 for मार्फत as a route or channel."
+        ]
+      ],
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -12082,12 +12455,31 @@
     },
     {
       "type": "p",
-      "text": "**खुवाउनु** expresses feeding/causing eating. **खान दिनु** (to let someone eat) can mean letting or allowing someone to eat.\n The translation feed/let eat depends on whether the action is caused or permitted.",
+      "text": "खुवाउनु means to feed someone. खान दिनु means to let them eat.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "आमाले बच्चालाई भात **खुवाउनुभयो**।",
+          "The mother fed rice to the child."
+        ],
+        [
+          "आमाले बच्चालाई भात **खान दिनुभयो**।",
+          "The mother let the child eat the rice."
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
@@ -12275,16 +12667,35 @@
     },
     {
       "type": "p",
-      "text": "**«आउँदिनँ» भन्नुभयो** (said, “I will not come”) reports saying I will not come. **«आउँछु» भन्नुभएन** (did not say, “I will come”) denies saying I will come.\n Moving negation across the quotation boundary changes what is asserted.",
+      "text": "A negative inside the quote changes what was said. Negating भन्नु outside the quote changes whether it was said at all.",
       "presentation": {
-        "tone": "teal",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "उहाँले «**आउँदिनँ**» भन्नुभयो।",
+          "They said, “I won't come.”"
+        ],
+        [
+          "उहाँले «आउँछु» **भन्नुभएन**।",
+          "They didn't say, “I'll come.”"
+        ]
+      ],
+      "presentation": {
+        "tone": "blue"
+      }
     },
     {
       "type": "h",
-      "text": "5. Time words and habitual reporting",
+      "text": "5. Whose “tomorrow” are you reporting?",
       "presentation": {
         "tone": "rose",
         "role": "plain"
@@ -12293,12 +12704,19 @@
     },
     {
       "type": "p",
-      "text": "Quoted **भोलि** is tomorrow relative to the original speech.\n Contrast habitual reporting **भन्नुहुन्थ्यो** with a completed report **भन्नुभयो**.\n Indirect reporting follows the intended time relations rather than obligatory English-style backshift.",
+      "text": "**शिक्षकले «भोलि परीक्षा छ» भन्नुभयो।** means “The teacher said, ‘There is an exam tomorrow.’” भोलि is the day after the teacher spoke. If that was Monday, the exam is Tuesday. When retelling it later, **मङ्गलबार** (“Tuesday”) makes the day clear.",
       "presentation": {
-        "tone": "rose",
-        "role": "body"
-      },
-      "l1ExampleSupport": 1
+        "tone": "violet",
+        "role": "plain"
+      }
+    },
+    {
+      "type": "p",
+      "text": "**भन्नुभयो** reports one occasion (“said”). **भन्ने गर्नुहुन्थ्यो** (“used to say”) marks repeated advice in the reporting verb. Theme 14 explains past habits.",
+      "presentation": {
+        "tone": "violet",
+        "role": "plain"
+      }
     },
     {
       "type": "h",

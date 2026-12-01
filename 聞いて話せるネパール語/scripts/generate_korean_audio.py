@@ -17,7 +17,7 @@ from xml.sax.saxutils import escape
 
 APP = Path(__file__).resolve().parents[1]
 WORK = APP / '文法教材'
-PLAN_SHA = 'ac6629df02c24a25d71f2ae77fd9506339a70b552675457e1e94395d1104fece'
+PLAN_SHA = '7f6163b5ff2949d80f3b295398d1bb0bc8b2153a79e7876ef03c30dc3156e82c'
 VOICE = 'ko-KR-SunHiNeural'
 FORMAT = 'audio-24khz-48kbitrate-mono-mp3'
 MANIFEST = WORK / 'korean_audio_manifest.json'
@@ -33,7 +33,7 @@ def configure(language):
     LANGUAGE = language
     if language == 'ar':
         LOCALE, SOURCE_NAME, VOICE = 'ar-SA', 'arabic', 'ar-SA-ZariyahNeural'
-        PLAN_SHA = 'b5e4bc972f04be1cf1607199cf19f602e7f794657a81a426b3cac423e24380cc'
+        PLAN_SHA = 'c408d32e2bb4a4eabbc091217a3bbc5b32951c420b97516f60d8cf578f681165'
         MANIFEST = WORK / 'arabic_audio_manifest.json'
         CHARACTER_LIMIT = 250000
 

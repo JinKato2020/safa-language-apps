@@ -10,6 +10,7 @@ export type NeAudioMaps = { conv: Record<string, number | string>; gram: Record<
 
 // core.json の形 (packLoader が取得して渡す)。
 export type NeCoreJson = {
+  grammarGuideAudio?: NeCore['grammarGuideAudio'];
   similarSounds?: NeCore['similarSounds'];
   curriculumRevision?: number;
   themes: any[];
@@ -31,6 +32,7 @@ const EMPTY_CORE: NeCoreJson = {
 export function makeNeCore(core: NeCoreJson = EMPTY_CORE, audio: NeAudioMaps = { conv: {}, gram: {} }): NeCore {
   return {
     similarSounds: core.similarSounds,
+    grammarGuideAudio: core.grammarGuideAudio,
     themes: core.themes as any,
     levels: core.levels as any,
     wordCategories: core.wordCategories as any,

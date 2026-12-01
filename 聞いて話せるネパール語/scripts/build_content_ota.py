@@ -31,6 +31,7 @@ def stage_media(output, value, images=None):
         sha=value.get('sha256')
         if sha and 'url' in value:
             source=APP/f'expo-app/assets/learning-audio/learning-{sha}.mp3'
+            if not source.is_file():source=APP/f'expo-app/assets/guide-audio/guide-{sha}.mp3'
             assert source.is_file(),f'Missing local learning audio: {sha}'
             assert hashlib.sha256(source.read_bytes()).hexdigest()==sha and source.stat().st_size==value['bytes']
             name=f'learning/{sha}.mp3';target=output/name
@@ -56,6 +57,7 @@ def inventory(output):
 
 def prepare_media(output):
     output.mkdir(parents=True,exist_ok=True)
+    stage_media(output,read(APP/'expo-app/data/grammar-guide-audio.json'))
     for lang in ['ja','en','ko','ar']:stage_media(output,read(APP/f'expo-app/data/overlays/{lang}.json'))
     files=inventory(output);write(output/'_assets.json',{'appId':'nepali','files':files})
     print(f'Media prepared: {len(files)} immutable files, {sum(f["size"] for f in files.values())} bytes')
@@ -114,6 +116,8 @@ def build(output,version,archives=None,audio_updates=None):
         return {'sha256':sha,'bytes':len(raw),'url':BASE+name}
     core=read(APP/'expo-app/data/ota-baseline/core.json');core.pop('curriculumRevision',None)
     core['similarSounds']=read(APP/'expo-app/data/similar-sounds.json')
+    core['grammarGuideAudio']=read(APP/'expo-app/data/grammar-guide-audio.json')
+    stage_media(output,core['grammarGuideAudio'])
     manifest={'appId':'nepali','schema':1,'version':version,'core':chunk(core),'audio':audio['_core'],'languages':{}}
     for lang in ['ja','en','ko','ar']:
         overlay=read(APP/f'expo-app/data/overlays/{lang}.json');guides=overlay.pop('grammarGuide');overlay.pop('version',None);overlay.pop('curriculumRevision',None)
