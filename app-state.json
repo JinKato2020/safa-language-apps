@@ -11,7 +11,9 @@
     ]
   },
   "sharedLock": null,
-  "nepaliBuild_2_2_17": {"platform":"iOS","branch":"codex/nepali-2.2.17","submit":true,"content":"辞書と文字・音のデーバナーガリーをタップで再生。文章パズル正解時の自動再生。ひと休みと辞書のパステルヘッダー。"},
+  "nepaliBuild_2_2_18": {"platform":"iOS","branch":"codex/nepali-2.2.18","submit":true,"content":"文字と音の子音・複合文字の上段リストを選択専用にし、全6ページの説明欄を表示専用に変更。音の一覧と例単語はタップで再生。4言語の画面テストと型検査を完了。"},
+  "nepaliLetterAudioControls_2026-12-02": "「子音＋母音」「複合文字」の上段を無音の行選択に変更。全6ページの説明欄は文字表示のみとし、一覧の音と例単語のタップ再生を確認。4言語の画面テストと型検査を完了。2.2.17ビルド受付後の変更。",
+  "nepaliBuild_2_2_17": {"platform":"iOS","branch":"codex/nepali-2.2.17","commit":"6eee4285","submit":true,"run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/46797125905","status":"2026-12-02 ビルドとTestFlight自動提出を受付。","content":"辞書と文字・音のデーバナーガリーをタップで再生。文章パズル正解時の自動再生。ひと休みと辞書のパステルヘッダー。"},
   "nepaliPronunciationUI_2026-12-02": "辞書は見出し語で発音・＋で詳細。文字と音はデーバナーガリーで再生。文章パズルは会話・文法とも正解の語順で自動再生。ひと休み・辞書の冒頭カードを単語と同じパステルに統一。4言語の画面試験と型検査を完了。2.2.16ビルド受付後のローカル修正。",
   "nepaliBuild_2_2_16": {"platform":"iOS","branch":"codex/nepali-2.2.16","commit":"766b45ad","submit":true,"run":"https://github.com/JinKato2020/safa-language-apps/actions/runs/46794255150","status":"2026-12-02 ビルドとTestFlight自動提出を受付。","content":"ホームのヒーロー・見出し・6カードと文法教材一覧の4言語表示を既存R2教材OTAに対応。案内文2件を非表示。教材基準1228。"},
   "nepaliLibraryLabels_2026-12-02": "教材一覧の「学ぶテーマを選ぶ」とカードの「教材を読む」を4言語で削除。全36テーマの表示と遷移、型検査を確認。2.2.15のビルド受付後のローカル変更。",

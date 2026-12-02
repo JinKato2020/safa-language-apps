@@ -160,6 +160,23 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
     await page.goto('file:///'+path.join(work,'index.html').replaceAll('\\','/'));
     if(tapPronunciation){
       const by=id=>page.getByTestId(id);
+      const soundCount=()=>page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length);
+      const play=async(control,url)=>{
+        const count=await soundCount();
+        await by(control).click();
+        await page.waitForFunction(({url,count})=>{
+          const events=window.events.filter(e=>e[0]==='audio');
+          return events.length===count+1&&events.at(-1)[1].uri===url;
+        },{url,count});
+      };
+      const checkStaticDetail=async(id,text)=>{
+        const detail=by(id);
+        if(text)assert((await detail.innerText()).includes(text));
+        assert.notEqual(await detail.getAttribute('role'),'button');
+        const count=await soundCount();
+        await detail.click();
+        assert.equal(await soundCount(),count);
+      };
       for(const lang of ['ja','en','ko','ar']){
         await page.evaluate(lang=>window.boot(lang,true,{name:'HomeTab'}),lang);
         for(const [card,intro] of [['home-culture-break','culture-intro'],['home-dictionary','dictionary-intro']]){
@@ -167,24 +184,45 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
           assert.equal(await by(intro).evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(227, 235, 245)');
           await by('study-back').click();
         }
-        await by('home-letters').click();await by('letters-category-vowels').click();
-        const sample=await page.evaluate(lang=>require('letterPresentation').prepareLetterPresentation(window.data.LETTERS_SOUNDS,lang).sections.find(s=>s.id==='vowels').samples.find(s=>s.examples?.length),lang);
-        for(const [control,url] of [['letters-play-'+sample.id,sample.audio.url],['letters-selected-sound',sample.audio.url],['letters-play-word-0',sample.examples[0].audio.url]]){
+        await by('home-letters').click();
+        const letters=await page.evaluate(lang=>require('letterPresentation').prepareLetterPresentation(window.data.LETTERS_SOUNDS,lang),lang);
+        for(const id of ['start','vowels','marks']){
+          const section=letters.sections.find(s=>s.id===id);
+          const sample=section.samples.find(s=>s.audio&&s.examples?.length)??section.samples.find(s=>s.audio);
+          await by('letters-category-'+id).click();
           assert.equal(await page.getByText('▶',{exact:false}).count(),0);
-          const count=await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length);
-          await by(control).click();
-          await page.waitForFunction(({url,count})=>{
-            const events=window.events.filter(e=>e[0]==='audio');
-            return events.length===count+1&&events.at(-1)[1].uri===url;
-          },{url,count});
+          await play('letters-play-'+sample.id,sample.audio.url);
+          await checkStaticDetail('letters-selection-glyph',sample.ne);
+          if(sample.examples?.length)await play('letters-play-word-0',sample.examples[0].audio.url);
+          await by('letters-library').click();
         }
-        await by('letters-library').click();await by('letters-category-combinations').click();
-        await by('letters-consonant-ख').click();
-        await page.waitForFunction(()=>window.activeAudio.size===1);
-        assert.equal(await by('letters-selected-sound').innerText(),'ख');
-        await page.locator('[data-testid^="letters-symbol-"]').first().click();
-        assert.equal(await by('letters-selected-sound').count(),0);
-        assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
+        for(const id of ['combinations','conjuncts']){
+          const isConjunct=id==='conjuncts';
+          const row=isConjunct?letters.conjunctCombinations[0]:letters.combinations.find(r=>r.consonant==='ख');
+          const base=letters.sections.find(s=>s.id==='conjuncts').samples.find(s=>s.ne===row.consonant);
+          const selector=by(isConjunct?'letters-conjunct-'+base.id:'letters-consonant-'+row.consonant);
+          await by('letters-category-'+id).click();
+          const count=await soundCount();
+          await selector.click();
+          assert.equal(await selector.getAttribute('aria-selected'),'true');
+          assert.equal(await soundCount(),count,'The top chart selects a row silently');
+          assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
+          const sample=isConjunct?row.samples.find(s=>s.examples?.length):row.samples.find(s=>s.ne===row.consonant);
+          await checkStaticDetail('letters-selection-glyph',sample.ne);
+          await play('letters-play-'+sample.id,sample.audio.url);
+          if(isConjunct){
+            assert.equal(sample.examples[0].ne,'कक्षा');
+            await play('letters-play-word-0',sample.examples[0].audio.url);
+          }else{
+            await by('letters-symbol-'+row.samples[0].id).click();
+            await checkStaticDetail('letters-selection-glyph',row.samples[0].ne);
+          }
+          await by('letters-library').click();
+        }
+        await by('letters-category-numbers').click();
+        const one=letters.sections.find(s=>s.id==='numbers').samples.find(s=>s.value===1);
+        await play('letters-play-'+one.id,one.audio.url);
+        await checkStaticDetail('letters-number-word',one.speech);
         for(const mode of ['conversation','grammar']){
           const setup=await page.evaluate(mode=>{
             const pool=require('practicePool'),ref=mode==='conversation'?pool.conversationPuzzleItems(window.data,1,1)[0]:window.data.LEARNING_PATH.steps[0].items[0];
@@ -1067,11 +1105,10 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
           await by('letters-category-'+category).click();
           const rows=category==='combinations'?letters.combinations:letters.conjunctCombinations;
           for(const row of rows){
-            const base=category==='combinations'?row.samples.find(s=>s.ne===row.consonant)
-              :letters.sections.find(s=>s.id==='conjuncts').samples.find(s=>s.ne===row.consonant);
-            const selector=category==='combinations'?'letters-consonant-'+row.consonant:'letters-conjunct-'+base.id;
-            if(base?.audio)await play(selector,base.audio.url);
-            else{await by(selector).click();assert.equal(await page.evaluate(()=>window.activeAudio.size),0);}
+            const selector=category==='combinations'?'letters-consonant-'+row.consonant
+              :'letters-conjunct-'+letters.sections.find(s=>s.id==='conjuncts').samples.find(s=>s.ne===row.consonant).id;
+            await by(selector).click();
+            assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
             assert.equal(await by('letters-sound-chart').getByRole('button').count(),category==='combinations'?12:11);
             if(category==='conjuncts')assert.equal(await by('letters-play-word-0').count(),1,'Each conjunct starts at a form with a natural word');
             for(const sample of row.samples){

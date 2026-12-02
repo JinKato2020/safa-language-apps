@@ -58,8 +58,8 @@ export default function LettersSoundsScreen() {
   const sample = samples[selectionIndex] ?? samples[0];
   const isChart = isCombination || isConjunct;
   const chartLetters = isConjunct
-    ? conjuncts.map(s => ({ id: s.id, ne: s.ne, sample: s }))
-    : data.combinations.map(r => ({ id: r.consonant, ne: r.consonant, sample: r.samples.find(s => s.ne === r.consonant) }));
+    ? conjuncts.map(s => ({ id: s.id, ne: s.ne }))
+    : data.combinations.map(r => ({ id: r.consonant, ne: r.consonant }));
   const chartIndex = isConjunct ? conjunctIndex : row;
   const words = sample?.examples?.slice(0, 1);
   const move = (index: number | null) => {
@@ -68,10 +68,16 @@ export default function LettersSoundsScreen() {
   };
   const play = (id: string, audio: LearningAudio) => setPlaying({ id, audio, key: ++serial.current });
   const selectChartLetter = (index: number) => {
-    const base = chartLetters[index].sample;
-    if (isConjunct) setConjunctIndex(index); else setRow(index);
-    setSelected(isConjunct || !base ? null : data.combinations[index].samples.indexOf(base));
-    if (base?.audio) play(base.id, base.audio); else stop();
+    stop();
+    if (isConjunct) {
+      setConjunctIndex(index);
+      setSelected(null);
+      return;
+    }
+    const combination = data.combinations[index];
+    const base = combination.samples.findIndex(sample => sample.ne === combination.consonant);
+    setRow(index);
+    setSelected(base < 0 ? null : base);
   };
   const startLoop = () => {
     if (counting[0]?.audio) setPlaying({ id: counting[0].id, audio: counting[0].audio, key: ++serial.current, loopIndex: 0 });
@@ -158,7 +164,7 @@ export default function LettersSoundsScreen() {
           </>}
         </>}
         {isChart && <View style={styles.combinationPanel}>
-          <View testID={isConjunct ? 'letters-conjunct-grid' : 'letters-consonant-grid'} style={styles.letterGrid}>{chartLetters.map((letter, i) => <Pressable key={letter.id} testID={isConjunct ? `letters-conjunct-${letter.id}` : `letters-consonant-${letter.id}`} accessibilityRole="button" accessibilityLabel={`${isConjunct ? (trCopy('c_110bd970bb4f', '複合文字', 'Conjunct')) : (trCopy('c_f7ae5439c9df', '子音', 'Consonant'))} ${letter.ne}`} accessibilityState={{ selected: chartIndex === i }} onPress={() => selectChartLetter(i)} style={[styles.letterTile, chartIndex === i && styles.tileActive]}><Text style={[styles.tileText, !!letter.sample?.audio && styles.audioLink, chartIndex === i && styles.white, ss(22, 32)]}>{letter.ne}</Text></Pressable>)}</View>
+          <View testID={isConjunct ? 'letters-conjunct-grid' : 'letters-consonant-grid'} style={styles.letterGrid}>{chartLetters.map((letter, i) => <Pressable key={letter.id} testID={isConjunct ? `letters-conjunct-${letter.id}` : `letters-consonant-${letter.id}`} accessibilityRole="button" accessibilityLabel={`${isConjunct ? (trCopy('c_110bd970bb4f', '複合文字', 'Conjunct')) : (trCopy('c_f7ae5439c9df', '子音', 'Consonant'))} ${letter.ne}`} accessibilityState={{ selected: chartIndex === i }} onPress={() => selectChartLetter(i)} style={[styles.letterTile, chartIndex === i && styles.tileActive]}><Text style={[styles.tileText, chartIndex === i && styles.white, ss(22, 32)]}>{letter.ne}</Text></Pressable>)}</View>
         </View>}
         {sample && <>
           <Text style={[styles.stepLabel, ss(13, 22)]}>{isCombination ? (trCopy('c_1a76eaaec24c', '12通り · 先頭は母音なし（音声は k・s のみ）', '12 FORMS · FIRST: NO VOWEL (AUDIO: k / s ONLY)')) : current.id === 'start' ? (trCopy('c_dd260c9ff1fb', '子音＋a ／ 母音なしを聞き比べる', 'COMPARE: WITH a / WITHOUT A VOWEL')) : isConjunct ? (trCopy('c_5cc06dafae4b', '11通りの母音付き', '11 VOWEL FORMS')) : (trCopy('c_957d0f61920b', '文字をタップして確かめよう', 'TAP A LETTER TO COMPARE'))}</Text>
@@ -171,9 +177,11 @@ export default function LettersSoundsScreen() {
             </Pressable>;
           })}</View>
           {!isNumbers && <View style={styles.selectionCard} testID="letters-selection">
-            <View style={styles.selectionRow}>{sample.audio ? <Text testID="letters-selected-sound" accessibilityRole="button" accessibilityLabel={sample.ne + ' · ' + trCopy('c_afb671b91dfe', '音を聞く', 'Play sound')}
-              onPress={() => { if (sample.audio) play(sample.id, sample.audio); }} style={[styles.selectionGlyph, styles.audioLink, ss(26, 38)]}>{sample.ne}</Text>
-              : <Text style={[styles.selectionGlyph, ss(26, 38)]}>{sample.ne}</Text>}<Text style={[styles.chartRoman, ss(15, 24)]}>{sample.roman}</Text><Text style={[styles.body, styles.selectionMeaning, ss(14, 23)]}>{sample.meaning}</Text></View>
+            <View style={styles.selectionRow}>
+              <Text testID="letters-selection-glyph" style={[styles.selectionGlyph, ss(26, 38)]}>{sample.ne}</Text>
+              <Text style={[styles.chartRoman, ss(15, 24)]}>{sample.roman}</Text>
+              <Text style={[styles.body, styles.selectionMeaning, ss(14, 23)]}>{sample.meaning}</Text>
+            </View>
             {current.id === 'marks' && sample.detail && <Text style={[styles.body, ss(14, 23)]}>{sample.detail}</Text>}
             {!!words?.length && exampleWords(words)}
           </View>}
@@ -195,9 +203,7 @@ export default function LettersSoundsScreen() {
     {current && (playing || numberDetail) && <View style={styles.playerBar}>
       <View style={styles.playerMessage}>
         {numberDetail && <View style={styles.selectionRow} testID="letters-number-detail">
-          <Text testID="letters-number-word" accessibilityRole={numberDetail.audio ? 'button' : 'text'}
-            onPress={numberDetail.audio ? () => { if (numberDetail.audio) { setSelectedNumber(numberDetail.id); play(numberDetail.id, numberDetail.audio); } } : undefined}
-            style={[styles.tileText, !!numberDetail.audio && styles.audioLink, ss(17, 24)]}>{numberValue(numberDetail)} · {numberDetail.speech}</Text>
+          <Text testID="letters-number-word" style={[styles.tileText, ss(17, 24)]}>{numberValue(numberDetail)} · {numberDetail.speech}</Text>
           <Text style={[styles.chartRoman, ss(13, 20)]}>{numberDetail.roman}</Text>
         </View>}
         {playing && <LearningSound key={playing.key} audio={playing.audio} onFinished={() => finishClip(playing.key)}/>}
