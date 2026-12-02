@@ -8,6 +8,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { colors, spacing, radius } from '../theme';
 import type { RootStackParamList } from '../types';
 import { useI18n } from '../i18n';
+import { StudyIntro } from '../StudyIntro';
 import { useSettings, useScaleStyle } from '../SettingsContext';
 import { useAppData } from '../AppDataContext';
 import { usePosterLessons } from '../PosterContext';
@@ -51,10 +52,9 @@ export default function VocabCategoryScreen() {
           </Pressable>
         </View>
       )}
-      {library ? <View style={styles.libraryIntro} testID="vocab-library-intro">
-        <Text accessibilityRole="header" style={[styles.libraryTitle, ss(26, 38)]}>{t('nav.vocabulary')}</Text>
-        <Text testID="vocab-theme-description" style={[styles.libraryBody, ss(15, 26)]}>{t('vocab.themeSelectDesc')}</Text>
-      </View> : <Text testID="vocab-theme-description" style={styles.desc}>{showPoster ? t('vocab.modePosterDesc') : t('vocab.themeSelectDesc')}</Text>}
+      {library ? <StudyIntro testID="vocab-library-intro" title={t('nav.vocabulary')}
+        descriptionID="vocab-theme-description" description={t('vocab.themeSelectDesc')} />
+        : <Text testID="vocab-theme-description" style={styles.desc}>{showPoster ? t('vocab.modePosterDesc') : t('vocab.themeSelectDesc')}</Text>}
       {vocabularyQuiz && !showPoster && !posterOnly && <View style={styles.directions}>
         {(['ne2ja', 'ja2ne'] as const).map(value => <Pressable key={value} testID={`vocab-direction-${value}`} accessibilityRole="tab" accessibilityState={{ selected: vocabularyDirection === value }} onPress={() => setVocabularyDirection(value)} style={[styles.direction, vocabularyDirection === value && styles.directionSelected]}>
           <Text style={[styles.directionText, vocabularyDirection === value && styles.directionSelectedText, ss(14, 23)]}>{t(`directions.${value}`)}</Text>
@@ -120,9 +120,6 @@ const styles = StyleSheet.create({
   container: { padding: spacing.lg, paddingBottom: spacing.xxl, maxWidth: 760, width: '100%', alignSelf: 'center' },
   libraryRoot: { backgroundColor: '#f3f5f8' },
   libraryContainer: { padding: 20, paddingBottom: 44 },
-  libraryIntro: { padding: 22, borderRadius: 24, backgroundColor: '#e3ebf5', gap: 8 },
-  libraryTitle: { color: '#173758', fontWeight: '700' },
-  libraryBody: { color: '#304b61' },
   libraryCard: { minHeight: 64, borderRadius: 18, borderColor: '#dce4ed' },
   libraryName: { color: '#193b59', fontWeight: '600' },
   head: { marginBottom: spacing.lg },

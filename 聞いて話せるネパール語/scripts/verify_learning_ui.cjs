@@ -7,6 +7,7 @@ const compile=s=>ts.transpileModule(s,{compilerOptions:{module:ts.ModuleKind.Com
 const modules={};for(const[p,file]of[['react','react.production.js'],['react/jsx-runtime','react-jsx-runtime.production.js'],['react-dom','react-dom.production.js'],['react-dom/client','react-dom-client.production.js'],['scheduler','scheduler.production.js']])modules[p]=fs.readFileSync(path.join(path.dirname(require.resolve(p.split('/')[0]+'/package.json')),'cjs',file),'utf8');
 for(const name of ['textDirection','nepaliDictionary','SettingsContext','letterPresentation','vocabularyQuiz','PuzzleBoard','puzzleDrag','practicePool','freePractice','guidedPractice','LearningSound','learning','learningCopy','LearningContext','LearningLaunch','StudyHeader','themeLabels','theme','l1','transliterate','grammarReading','grammarPresentation'])modules[name]=compile(source(`packages/shared/src/${name}.${['SettingsContext','PuzzleBoard','LearningContext','LearningLaunch','LearningSound','StudyHeader'].includes(name)?'tsx':'ts'}`));
 for(const name of ['SimilarSoundsScreen','NepaliDictionaryScreen','VocabularyQuizScreen','SettingsScreen','VocabCategoryScreen','VocabDirectionScreen','FlashcardScreen','FreePracticeScreen','GuidedPracticeScreen','ExampleStudyScreen','LearningHomeScreen','LettersSoundsScreen','PracticeScreen','GrammarGuideScreen','GrammarLibraryScreen','ThemeScreen'])modules[name]=compile(source(`packages/shared/src/screens/${name}.tsx`));
+modules.StudyIntro=compile(source('packages/shared/src/StudyIntro.tsx'));
 modules.studyScreenSettings=compile(source('packages/shared/src/studyScreenSettings.ts'));
 modules['nepaliScreenContent.json']='module.exports='+source('packages/shared/src/nepaliScreenContent.json');
 modules.entitlement=compile(source('packages/shared/src/entitlement.tsx'));
@@ -47,7 +48,8 @@ if(homeNotices){
   }
 }
 const screenConfig=process.argv.includes('--screen-content');
-if(tabDesigns||studyModes||grammarClarity||guideAudio||screenConfig)for(const lang of ['ko','ar']){
+const tapPronunciation=process.argv.includes('--tap-pronunciation');
+if(tabDesigns||studyModes||grammarClarity||guideAudio||screenConfig||tapPronunciation)for(const lang of ['ko','ar']){
   overlays[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/data/overlays/${lang}.json`));
   strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));
 }
@@ -156,6 +158,53 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
       window.navigate('Practice',require('learning').practiceParams(item,session));
     });
     await page.goto('file:///'+path.join(work,'index.html').replaceAll('\\','/'));
+    if(tapPronunciation){
+      const by=id=>page.getByTestId(id);
+      for(const lang of ['ja','en','ko','ar']){
+        await page.evaluate(lang=>window.boot(lang,true,{name:'HomeTab'}),lang);
+        for(const [card,intro] of [['home-culture-break','culture-intro'],['home-dictionary','dictionary-intro']]){
+          await by(card).click();await by(intro).getByRole('heading').waitFor();
+          assert.equal(await by(intro).evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(227, 235, 245)');
+          await by('study-back').click();
+        }
+        await by('home-letters').click();await by('letters-category-vowels').click();
+        const sample=await page.evaluate(lang=>require('letterPresentation').prepareLetterPresentation(window.data.LETTERS_SOUNDS,lang).sections.find(s=>s.id==='vowels').samples.find(s=>s.examples?.length),lang);
+        for(const [control,url] of [['letters-play-'+sample.id,sample.audio.url],['letters-selected-sound',sample.audio.url],['letters-play-word-0',sample.examples[0].audio.url]]){
+          assert.equal(await page.getByText('▶',{exact:false}).count(),0);
+          const count=await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length);
+          await by(control).click();
+          await page.waitForFunction(({url,count})=>{
+            const events=window.events.filter(e=>e[0]==='audio');
+            return events.length===count+1&&events.at(-1)[1].uri===url;
+          },{url,count});
+        }
+        await by('letters-library').click();await by('letters-category-combinations').click();
+        await by('letters-consonant-ख').click();
+        await page.waitForFunction(()=>window.activeAudio.size===1);
+        assert.equal(await by('letters-selected-sound').innerText(),'ख');
+        await page.locator('[data-testid^="letters-symbol-"]').first().click();
+        assert.equal(await by('letters-selected-sound').count(),0);
+        assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
+        for(const mode of ['conversation','grammar']){
+          const setup=await page.evaluate(mode=>{
+            const pool=require('practicePool'),ref=mode==='conversation'?pool.conversationPuzzleItems(window.data,1,1)[0]:window.data.LEARNING_PATH.steps[0].items[0];
+            const session={kind:'course',items:[ref],choiceSeed:42,freePractice:{stage:4,answered:0,puzzleOnly:true}};
+            const q=require('freePractice').freePracticeQuestion(window.data,ref,42);
+            const src=ref.exerciseId?window.data.LEARNING_PATH.exercises[ref.exerciseId].audio.url:window.data.audio.nepaliAudio[q.sentenceId];
+            window.events=[];window.navigate('Practice',require('learning').practiceParams(ref,session));
+            return {words:q.answerWords.length,src};
+          },mode);
+          for(let i=0;i<setup.words;i++){
+            assert.equal(await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length),0);
+            await by('free-token-word-'+i).click();
+          }
+          await page.waitForFunction(src=>{const a=window.events.filter(e=>e[0]==='audio');return a.length===1&&(a[0][1]?.uri??a[0][1])===src;},setup.src);
+          await by('free-next').click();await by('free-model').click();
+          assert.equal(await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length),1,'Showing the model is silent');
+        }
+      }
+      assert.deepEqual(errors,[]);console.log('PASS four locales: pastel library headers, letter and word recordings, text-only forms, grammar and conversation puzzle autoplay.');return;
+    }
     if(screenConfig){
       const defaults=JSON.parse(source('packages/shared/src/nepaliScreenContent.json'));
       const by=id=>page.getByTestId(id);
@@ -299,11 +348,12 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
             const ids=require('practicePool').puzzleSentenceWords(alt.ne).map(w=>remaining.splice(remaining.findIndex(t=>t.text===w),1)[0].id);
             if(!matchesPuzzle(q.puzzleTokens,ids,q.answerWords,alt.ne)||matchesPuzzle(q.puzzleTokens,[...ids].reverse(),q.answerWords,alt.ne))throw Error('answer validation');
             window.navigate('Practice',require('learning').practiceParams(ref,session));
-            return {ids,alt};
+            window.events=[];return {ids,alt};
           },{mode,alternatives:puzzleAlternatives});
           for(const id of result.ids)await by('free-token-'+id).click();
           const completed=by('free-completed-sentence');assert((await completed.innerText()).includes(result.alt.ne));
-          await completed.click();await page.waitForFunction(src=>window.events.some(([k,v])=>k==='audio'&&v===src),result.alt.audio);
+          await page.waitForFunction(src=>window.events.filter(([k])=>k==='audio').length===1&&window.events.find(([k])=>k==='audio')[1]===src,result.alt.audio);
+          await completed.click();await page.waitForFunction(src=>window.events.filter(([k,v])=>k==='audio'&&v===src).length===2,result.alt.audio);
         }
       }
       assert.deepEqual(errors,[]);console.log('PASS JA/EN/KO/AR: translation order/timing/persistence, answer-only vocabulary, grammar/conversation alternative order and matching playback.');return;
@@ -398,10 +448,10 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
           assert((await page.getByTestId('dictionary-clear').boundingBox()).x<(await page.getByTestId('dictionary-search').boundingBox()).x);
           const entry=page.locator('[data-testid^="dictionary-entry-"]').first();await entry.click();
           const content=await page.getByTestId('dictionary-detail').innerText();assert(content.includes(expected),`${query}: ${content}`);
-          const glyphs=await entry.locator(':scope > span').boundingBox(),word=await entry.locator(':scope > div').boundingBox();
+          const glyphs=await entry.boundingBox(),word=await page.locator('[data-testid^="dictionary-word-"]').first().boundingBox();
           assert(glyphs.x<word.x,'Arabic entry disclosure stays on the left');
-          if(await page.getByTestId('dictionary-listen').count()){
-            await page.getByTestId('dictionary-listen').click();await page.waitForTimeout(50);
+          if(await page.locator('[data-testid^="dictionary-word-"]').first().count()){
+            await page.locator('[data-testid^="dictionary-word-"]').first().click();await page.waitForTimeout(50);
             assert.equal(await page.evaluate(()=>window.activeAudio.size),1);
           }
           assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),`${query}/${width}/${scale}`);
@@ -552,7 +602,7 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
           await page.getByTestId('dictionary-search').fill(query);
           const result=page.locator('[data-testid^="dictionary-entry-"]').first();await result.click();
           assert(/[가-힣]/.test(await page.getByTestId('dictionary-detail').innerText()));
-          await page.getByTestId('dictionary-listen').click();await page.waitForTimeout(50);
+          await page.locator('[data-testid^="dictionary-word-"]').first().click();await page.waitForTimeout(50);
           assert.equal(await page.evaluate(()=>window.activeAudio.size),1);
           assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2));
         }
@@ -651,10 +701,16 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
         for(const [q,meaning] of [['ghar',lang==='en'?'house':'家'],['家',lang==='en'?'house':'家'],['house',lang==='en'?'house':'家'],['गर्छु',lang==='en'?'do':'する'],['死ぬ',lang==='en'?'die':'死ぬ'],['捨てる',lang==='en'?'discard':'捨てる'],['मर्‍यो',lang==='en'?'die':'死ぬ']]){
           await by('dictionary-search').fill(q);await page.waitForTimeout(80);
           const result=page.locator('[data-testid^="dictionary-entry-"]').first();
+          const word=page.locator('[data-testid^="dictionary-word-"]').first();
+          await word.click();
+          await page.waitForFunction(()=>window.activeAudio.size===1);
+          assert.equal(await by('dictionary-detail').count(),0,'Pronunciation keeps the entry collapsed');
+          const before=await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length);
           await result.click();await by('dictionary-detail').waitFor();
           assert((await by('dictionary-detail').innerText()).includes(meaning));
-          await by('dictionary-listen').click();await page.waitForTimeout(80);
-          assert.equal(await page.evaluate(()=>window.activeAudio.size),1);
+          assert.equal(await page.evaluate(()=>window.events.filter(e=>e[0]==='audio').length),before,'Disclosure does not replay');
+          await word.click();
+          await page.waitForFunction(n=>window.events.filter(e=>e[0]==='audio').length===n+1,before);
           await by('dictionary-search').fill('zzzz-no-match');await page.waitForTimeout(80);
           assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
           await page.getByText(lang==='en'?'No matching word yet':'一致することばがありません',{exact:true}).waitFor();
@@ -1011,8 +1067,11 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
           await by('letters-category-'+category).click();
           const rows=category==='combinations'?letters.combinations:letters.conjunctCombinations;
           for(const row of rows){
-            const selector=category==='combinations'?'letters-consonant-'+row.consonant:'letters-conjunct-'+letters.sections.find(s=>s.id==='conjuncts').samples.find(s=>s.ne===row.consonant).id;
-            await by(selector).click();assert.equal(await page.evaluate(()=>window.activeAudio.size),0);
+            const base=category==='combinations'?row.samples.find(s=>s.ne===row.consonant)
+              :letters.sections.find(s=>s.id==='conjuncts').samples.find(s=>s.ne===row.consonant);
+            const selector=category==='combinations'?'letters-consonant-'+row.consonant:'letters-conjunct-'+base.id;
+            if(base?.audio)await play(selector,base.audio.url);
+            else{await by(selector).click();assert.equal(await page.evaluate(()=>window.activeAudio.size),0);}
             assert.equal(await by('letters-sound-chart').getByRole('button').count(),category==='combinations'?12:11);
             if(category==='conjuncts')assert.equal(await by('letters-play-word-0').count(),1,'Each conjunct starts at a form with a natural word');
             for(const sample of row.samples){

@@ -1,4 +1,4 @@
-import { useCallback, useLayoutEffect, useMemo, useState } from 'react';
+import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { Text } from '../Text';
@@ -6,6 +6,7 @@ import { useAppData } from '../AppDataContext';
 import { useI18n } from '../i18n';
 import { useScaleStyle } from '../SettingsContext';
 import { LearningSound } from '../LearningSound';
+import { StudyIntro } from '../StudyIntro';
 import { dictionaryKey, dictionaryPos, dictionaryTranslation, indexDictionary, searchDictionary, type NepaliDictionaryEntry } from '../nepaliDictionary';
 import { textDirection } from '../textDirection';
 import { withoutThemePrefix } from '../themeLabels';
@@ -15,31 +16,38 @@ export default function NepaliDictionaryScreen() {
   const data=useAppData(), {lang, copy: trCopy }=useI18n(), nav=useNavigation<any>(), ss=useScaleStyle(), en=lang==='en';
   const [query,setQuery]=useState(''), [category,setCategory]=useState<number>(), [selected,setSelected]=useState<string>(), [playing,setPlaying]=useState<{id:string;key:number}>();
   const [filters,setFilters]=useState(false);
+  const request=useRef(0);
+  const title=trCopy('c_b4a9b4f2903e', 'ネパール語辞書', 'Nepali dictionary');
   const rtl=lang==='ar', inputDirection=textDirection(query)??(rtl?'rtl':'ltr');
   const entries=data.NEPALI_DICTIONARY?.entries??EMPTY;
   const index=useMemo(()=>indexDictionary(entries),[entries]);
   const results=useMemo(()=>searchDictionary(index,query,category),[index, query, category]);
   const stop=useCallback(()=>setPlaying(undefined),[]);
   useFocusEffect(useCallback(()=>()=>stop(),[stop]));
-  useLayoutEffect(()=>nav.setOptions({title:trCopy('c_b4a9b4f2903e', 'ネパール語辞書', 'Nepali dictionary')}),[nav,en, trCopy]);
+  useLayoutEffect(()=>nav.setOptions({title}),[nav,title]);
   const search=(value:string)=>{setQuery(value);setSelected(undefined);stop();};
-  const toggle=(id:string)=>{setSelected(old=>old===id?undefined:id);stop();};
+  const toggle=(id:string)=>setSelected(old=>old===id?undefined:id);
   const button=(label:string,onPress:()=>void,testID?:string)=> <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} onPress={onPress} style={s.button}><Text style={[s.buttonText,ss(14,22)]}>{label}</Text></Pressable>;
   const renderItem=({item:e}:{item:NepaliDictionaryEntry})=>{
     const open=selected===e.id, matchedForm=query.trim() && dictionaryKey(e.ne)!==dictionaryKey(query) && e.forms.some(f=>dictionaryKey(f)===dictionaryKey(query));
     return <View style={[s.entry,open&&s.open]}>
-      <Pressable testID={`dictionary-entry-${e.id}`} accessibilityRole="button" accessibilityState={{expanded:open}} accessibilityLabel={`${e.ne}, ${e.senses.map(v=>dictionaryTranslation(v,lang)).join('; ')}`} onPress={()=>toggle(e.id)} style={[s.entryTop,rtl&&s.rtlRow]}>
+      <View style={[s.entryTop,rtl&&s.rtlRow]}>
         <View style={{flex:1,gap:4}}>
           {matchedForm&&<Text style={[s.formMatch,ss(12,20)]}>{query.trim()} → {trCopy('c_090b19410db3', '基本形', 'Base form')}</Text>}
-          <Text style={[s.word,ss(25,36)]}>{e.ne}</Text>
+          {e.audio ? <Pressable testID={`dictionary-word-${e.id}`} accessibilityRole="button"
+            accessibilityLabel={`${e.ne} · ${trCopy('c_537af8ab23b2', '発音を聞く', 'Listen')}`}
+            style={s.wordTarget} onPress={()=>setPlaying({id:e.id,key:++request.current})}>
+            <Text style={[s.word,s.audioLink,ss(25,36)]}>{e.ne}</Text>
+          </Pressable> : <Text style={[s.word,ss(25,36)]}>{e.ne}</Text>}
           <Text style={[s.roman,ss(14,22)]}>{e.roman}</Text>
           {!open&&<Text style={[s.gloss,ss(16,25)]}>{e.senses.map(v=>dictionaryTranslation(v,lang)).join(' / ')}</Text>}
         </View>
-        <Text style={[s.expand,ss(23,30)]}>{open?'−':'+'}</Text>
-      </Pressable>
+        <Pressable testID={`dictionary-entry-${e.id}`} accessibilityRole="button" accessibilityState={{expanded:open}}
+          accessibilityLabel={`${e.ne} · ${lang==='ar'?'تفاصيل الكلمة':lang==='ko'?'단어 상세':en?'Word details':'単語の詳細'}`}
+          onPress={()=>toggle(e.id)} style={s.expandButton}><Text style={[s.expand,ss(23,30)]}>{open?'−':'+'}</Text></Pressable>
+      </View>
+      {playing?.id===e.id && e.audio && <View style={s.playStatus}><LearningSound key={playing.key} audio={e.audio} onFinished={stop}/></View>}
       {open&&<View testID="dictionary-detail" style={s.detail}>
-        {e.audio&&button(playing?.id===e.id?(trCopy('c_ec7502ce7fde', '停止', 'Stop')):(trCopy('c_537af8ab23b2', '発音を聞く', 'Listen')),()=>setPlaying(old=>old?.id===e.id?undefined:{id:e.id,key:Date.now()}),'dictionary-listen')}
-        {playing?.id===e.id&&e.audio&&<LearningSound key={playing.key} audio={e.audio} onFinished={stop}/>}
         {e.senses.map((sense,i)=><View key={i} style={s.sense}>
           <Text style={[s.pos,ss(12,20)]}>{e.senses.length>1?`${i+1} · `:''}{dictionaryPos[sense.pos]?.[lang==='ar'?3:lang==='ko'?2:en?1:0]??sense.pos}</Text>
           <Text style={[s.gloss,ss(18,28)]}>{dictionaryTranslation(sense,lang)}</Text>
@@ -54,7 +62,8 @@ export default function NepaliDictionaryScreen() {
   };
   return <View style={s.page}>
     <View style={s.searchArea}>
-      <Text style={[s.hint,ss(13,22)]}>{trCopy('c_83237b1f08fc', 'ネパール語・ローマ字・日本語・英語で検索', 'Search Nepali, romanization, English or Japanese.')}</Text>
+      <StudyIntro testID="dictionary-intro" title={title}
+        description={trCopy('c_83237b1f08fc', 'ネパール語・ローマ字・日本語・英語で検索', 'Search Nepali, romanization, English or Japanese.')} />
       <View style={[s.searchRow,rtl&&s.rtlRow]}><TextInput testID="dictionary-search" accessibilityLabel={trCopy('c_ce749f20b982', '辞書を検索', 'Search dictionary')} value={query} onChangeText={search} placeholder={trCopy('c_04904c289eec', 'ghar / 家 / गर्छु', 'ghar / house / गर्छु')} placeholderTextColor="#657777" autoCapitalize="none" autoCorrect={false} returnKeyType="search" style={[s.input,ss(18,28),{writingDirection:inputDirection,textAlign:inputDirection==='rtl'?'right':'left'}]}/>{query.length>0&&button(trCopy('c_192b504b979f', '消去', 'Clear'),()=>search(''),'dictionary-clear')}</View>
       <View style={[s.filterRow,rtl&&s.rtlRow]}>
         <Text testID="dictionary-count" accessibilityLiveRegion="polite" style={[s.hint,ss(12,20)]}>{trCopy('c_3ec230bb4da9', `${results.length}語`, `${results.length} ${results.length===1?'entry':'entries'}`, {p0: results.length, p1: results.length===1?'entry':'entries'})}</Text>
@@ -69,6 +78,8 @@ export default function NepaliDictionaryScreen() {
   </View>;
 }
 const s=StyleSheet.create({
+  wordTarget:{minHeight:44,alignSelf:'flex-start',justifyContent:'center'},audioLink:{textDecorationLine:'underline',color:'#075978'},
+  expandButton:{minWidth:44,minHeight:44,alignItems:'center',justifyContent:'center'},playStatus:{paddingHorizontal:17,paddingBottom:8},
   rtlRow:{direction:'ltr',flexDirection:'row-reverse'},rtlExample:{paddingLeft:0,borderLeftWidth:0,paddingRight:12,borderRightWidth:3,borderRightColor:'#72B6A5'},
   page:{flex:1,backgroundColor:'#F2F5F3'},searchArea:{padding:16,paddingBottom:8,gap:10,backgroundColor:'#F8FAF9'},
   hint:{color:'#52666C'},searchRow:{flexDirection:'row',alignItems:'center',gap:8},input:{flex:1,minWidth:0,minHeight:52,borderWidth:1,borderColor:'#A5BDB5',borderRadius:14,paddingHorizontal:14,paddingVertical:10,color:'#123039',backgroundColor:'#fff'},

@@ -14,6 +14,7 @@ import { colors, spacing, radius } from '../theme';
 import type { RootStackParamList } from '../types';
 import { useScaleStyle, useGlobalScaleStyle } from '../SettingsContext';
 import { useI18n } from '../i18n';
+import { StudyIntro } from '../StudyIntro';
 import { partitionLesson, readingGroups, readingCopy, examplePreview, cultureBreaks, type ReadingPart, type ReadingGroup } from '../grammarReading';
 import { useGrammarGuide, useGrammarGuideImageResolver, type GuideBlock, type GuideImage } from '../grammarGuide';
 import { guidePalette, guideStep, type GuidePresentation } from '../grammarPresentation';
@@ -243,6 +244,11 @@ export function CultureBreakScreen() {
   const [open, setOpen] = useState<string | null>(null);
   useLayoutEffect(() => nav.setOptions({ title }), [nav, title]);
   return <ScrollView style={styles.root} contentContainerStyle={styles.container} testID="culture-break-library">
+    <View style={{ marginBottom: 14 }}><StudyIntro testID="culture-intro" title={title}
+      description={lang === 'ar' ? 'اكتشف نيبال من خلال مائدة العائلة ومشاهد الحياة اليومية.'
+        : lang === 'ko' ? '네팔의 식탁과 거리 풍경을 만나 보세요.'
+        : lang === 'en' ? 'Explore everyday Nepal, from family meals to life on the street.'
+        : '食卓や街の風景から、ネパールの暮らしをのぞいてみよう。'} /></View>
     {[...cards].map(([id, blocks]) => {
       const heading = blocks.find(b => b.type === 'h');
       const label = heading?.type === 'h' ? heading.text.replace(/^.*?｜\s*/, '') : title;

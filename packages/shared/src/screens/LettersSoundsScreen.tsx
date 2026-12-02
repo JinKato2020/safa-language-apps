@@ -57,7 +57,9 @@ export default function LettersSoundsScreen() {
   const selectionIndex = selected ?? (isConjunct ? Math.max(0, samples.findIndex(s => s.examples?.length)) : 0);
   const sample = samples[selectionIndex] ?? samples[0];
   const isChart = isCombination || isConjunct;
-  const chartLetters = isConjunct ? conjuncts.map(s => ({ id: s.id, ne: s.ne })) : data.combinations.map(r => ({ id: r.consonant, ne: r.consonant }));
+  const chartLetters = isConjunct
+    ? conjuncts.map(s => ({ id: s.id, ne: s.ne, sample: s }))
+    : data.combinations.map(r => ({ id: r.consonant, ne: r.consonant, sample: r.samples.find(s => s.ne === r.consonant) }));
   const chartIndex = isConjunct ? conjunctIndex : row;
   const words = sample?.examples?.slice(0, 1);
   const move = (index: number | null) => {
@@ -65,6 +67,12 @@ export default function LettersSoundsScreen() {
     scroll.current?.scrollTo({ y: 0, animated: false });
   };
   const play = (id: string, audio: LearningAudio) => setPlaying({ id, audio, key: ++serial.current });
+  const selectChartLetter = (index: number) => {
+    const base = chartLetters[index].sample;
+    if (isConjunct) setConjunctIndex(index); else setRow(index);
+    setSelected(isConjunct || !base ? null : data.combinations[index].samples.indexOf(base));
+    if (base?.audio) play(base.id, base.audio); else stop();
+  };
   const startLoop = () => {
     if (counting[0]?.audio) setPlaying({ id: counting[0].id, audio: counting[0].audio, key: ++serial.current, loopIndex: 0 });
   };
@@ -84,7 +92,7 @@ export default function LettersSoundsScreen() {
       accessibilityLabel={`${numberValue(s)}: ${s.speech ?? s.ne}, ${s.roman}`} accessibilityState={{ selected: active, disabled: !s.audio }}
       disabled={!s.audio} onPress={() => { if (s.audio) { setSelectedNumber(s.id); play(s.id, s.audio); } }}
       style={({ pressed }) => [styles.numberTile, compact ? { width: cellWidth } : styles.extraNumberTile, active && styles.tileActive, pressed && styles.pressed]}>
-      <Text style={[styles.tileText, active && styles.white, ss(16, 22)]}>{s.ne}</Text>
+      <Text style={[styles.tileText, s.audio && styles.audioLink, active && styles.white, ss(16, 22)]}>{s.ne}</Text>
       <Text style={[styles.muted, active && styles.white, ss(11, 16)]}>{numberValue(s).toLocaleString('en-US')}</Text>
     </Pressable>;
   };
@@ -104,7 +112,7 @@ export default function LettersSoundsScreen() {
   };
   const exampleWords = (words: SoundSample[]) => <View style={styles.wordsCard} testID="letters-example-words"><Text style={[styles.muted, ss(12, 20)]}>{trCopy('c_2cf567a2c0ef', '例単語', 'EXAMPLE WORD')}</Text>{words.map((word, i) => <View key={word.id} style={[styles.wordRow, i > 0 && styles.wordDivider]}>
     <Pressable testID={`letters-play-word-${i}`} accessibilityRole="button" accessibilityLabel={`${lang === 'ar' ? 'استمع إلى الكلمة' : lang === 'ko' ? '단어 듣기' : en ? 'Play word' : '単語を聞く'}: ${word.ne}`} onPress={() => play(word.id, word.audio)} style={({ pressed }) => [styles.wordButton, pressed && styles.pressed]}>
-      <View style={styles.wordContent}><View style={styles.wordTitleRow}><Text style={[styles.wordNe, ss(23, 35)]}>{word.ne}</Text><Text style={[styles.wordRoman, ss(14, 23)]}>{word.roman}</Text></View><Text style={[styles.body, ss(14, 23)]}>{word.meaning}</Text></View><View style={[styles.wordPlay, playing?.id === word.id && styles.tileActive]}><Text style={[styles.helpTitle, playing?.id === word.id && styles.white, ss(16, 24)]}>▶</Text></View>
+      <View style={styles.wordContent}><View style={styles.wordTitleRow}><Text style={[styles.wordNe, styles.audioLink, ss(23, 35)]}>{word.ne}</Text><Text style={[styles.wordRoman, ss(14, 23)]}>{word.roman}</Text></View><Text style={[styles.body, ss(14, 23)]}>{word.meaning}</Text></View>
     </Pressable>
   </View>)}</View>;
 
@@ -150,7 +158,7 @@ export default function LettersSoundsScreen() {
           </>}
         </>}
         {isChart && <View style={styles.combinationPanel}>
-          <View testID={isConjunct ? 'letters-conjunct-grid' : 'letters-consonant-grid'} style={styles.letterGrid}>{chartLetters.map((letter, i) => <Pressable key={letter.id} testID={isConjunct ? `letters-conjunct-${letter.id}` : `letters-consonant-${letter.id}`} accessibilityRole="button" accessibilityLabel={`${isConjunct ? (trCopy('c_110bd970bb4f', '複合文字', 'Conjunct')) : (trCopy('c_f7ae5439c9df', '子音', 'Consonant'))} ${letter.ne}`} accessibilityState={{ selected: chartIndex === i }} onPress={() => { stop(); if (isConjunct) setConjunctIndex(i); else setRow(i); setSelected(null); }} style={[styles.letterTile, chartIndex === i && styles.tileActive]}><Text style={[styles.tileText, chartIndex === i && styles.white, ss(22, 32)]}>{letter.ne}</Text></Pressable>)}</View>
+          <View testID={isConjunct ? 'letters-conjunct-grid' : 'letters-consonant-grid'} style={styles.letterGrid}>{chartLetters.map((letter, i) => <Pressable key={letter.id} testID={isConjunct ? `letters-conjunct-${letter.id}` : `letters-consonant-${letter.id}`} accessibilityRole="button" accessibilityLabel={`${isConjunct ? (trCopy('c_110bd970bb4f', '複合文字', 'Conjunct')) : (trCopy('c_f7ae5439c9df', '子音', 'Consonant'))} ${letter.ne}`} accessibilityState={{ selected: chartIndex === i }} onPress={() => selectChartLetter(i)} style={[styles.letterTile, chartIndex === i && styles.tileActive]}><Text style={[styles.tileText, !!letter.sample?.audio && styles.audioLink, chartIndex === i && styles.white, ss(22, 32)]}>{letter.ne}</Text></Pressable>)}</View>
         </View>}
         {sample && <>
           <Text style={[styles.stepLabel, ss(13, 22)]}>{isCombination ? (trCopy('c_1a76eaaec24c', '12通り · 先頭は母音なし（音声は k・s のみ）', '12 FORMS · FIRST: NO VOWEL (AUDIO: k / s ONLY)')) : current.id === 'start' ? (trCopy('c_dd260c9ff1fb', '子音＋a ／ 母音なしを聞き比べる', 'COMPARE: WITH a / WITHOUT A VOWEL')) : isConjunct ? (trCopy('c_5cc06dafae4b', '11通りの母音付き', '11 VOWEL FORMS')) : (trCopy('c_957d0f61920b', '文字をタップして確かめよう', 'TAP A LETTER TO COMPARE'))}</Text>
@@ -158,13 +166,14 @@ export default function LettersSoundsScreen() {
             const active = playing?.id === s.id;
             if (!s.audio) return <Pressable key={s.id} testID={`letters-symbol-${s.id}`} accessibilityRole="button" accessibilityLabel={`${trCopy('c_361e9322db89', '文字を選ぶ', 'Select written form')}: ${s.ne}, ${s.roman}`} accessibilityState={{ selected: selectionIndex === i }} onPress={() => { stop(); setSelected(i); }} style={[styles.soundTile, isChart && styles.compactSoundTile, styles.referenceTile, selectionIndex === i && styles.soundTileSelected]}><Text style={[styles.tileText, ss(isChart ? 24 : 28, isChart ? 34 : 42)]}>{s.ne}</Text><Text style={[styles.chartRoman, styles.tileRoman, ss(isChart ? 12 : 14, isChart ? 18 : 22)]}>{s.roman}</Text><Text style={[styles.tileCue, ss(10, 16)]}>{trCopy('c_b9b20f15dc57', '文字', 'Text')}</Text></Pressable>;
             return <Pressable key={s.id} testID={`letters-play-${s.id}`} accessibilityRole="button" accessibilityLabel={`${trCopy('c_afb671b91dfe', '音を聞く', 'Play sound')}: ${s.speech ?? s.ne}`} accessibilityState={{ selected: selectionIndex === i }} onPress={() => { setSelected(i); if (s.audio) play(s.id, s.audio); }} style={({ pressed }) => [styles.soundTile, isChart && styles.compactSoundTile, current.id === 'start' && styles.pairTile, selectionIndex === i && styles.soundTileSelected, active && styles.tileActive, pressed && styles.pressed]}>
-              <Text style={[styles.tileText, active && styles.white, ss(isChart ? 24 : 28, isChart ? 34 : 42)]}>{s.ne}</Text>
+              <Text style={[styles.tileText, styles.audioLink, active && styles.white, ss(isChart ? 24 : 28, isChart ? 34 : 42)]}>{s.ne}</Text>
               <Text style={[styles.chartRoman, styles.tileRoman, active && styles.white, ss(isChart ? 12 : 14, isChart ? 18 : 22)]}>{s.roman}</Text>
-              <Text style={[styles.tileCue, active && styles.white, ss(11, 18)]}>{active ? '●' : '▶'}</Text>
             </Pressable>;
           })}</View>
           {!isNumbers && <View style={styles.selectionCard} testID="letters-selection">
-            <View style={styles.selectionRow}><Text style={[styles.selectionGlyph, ss(26, 38)]}>{sample.ne}</Text><Text style={[styles.chartRoman, ss(15, 24)]}>{sample.roman}</Text><Text style={[styles.body, styles.selectionMeaning, ss(14, 23)]}>{sample.meaning}</Text></View>
+            <View style={styles.selectionRow}>{sample.audio ? <Text testID="letters-selected-sound" accessibilityRole="button" accessibilityLabel={sample.ne + ' · ' + trCopy('c_afb671b91dfe', '音を聞く', 'Play sound')}
+              onPress={() => { if (sample.audio) play(sample.id, sample.audio); }} style={[styles.selectionGlyph, styles.audioLink, ss(26, 38)]}>{sample.ne}</Text>
+              : <Text style={[styles.selectionGlyph, ss(26, 38)]}>{sample.ne}</Text>}<Text style={[styles.chartRoman, ss(15, 24)]}>{sample.roman}</Text><Text style={[styles.body, styles.selectionMeaning, ss(14, 23)]}>{sample.meaning}</Text></View>
             {current.id === 'marks' && sample.detail && <Text style={[styles.body, ss(14, 23)]}>{sample.detail}</Text>}
             {!!words?.length && exampleWords(words)}
           </View>}
@@ -183,16 +192,17 @@ export default function LettersSoundsScreen() {
         </View>
       </>}
     </ScrollView>
-    {current && (samples.length > 0 || numberDetail) && <View style={styles.playerBar}>
+    {current && (playing || numberDetail) && <View style={styles.playerBar}>
       <View style={styles.playerMessage}>
         {numberDetail && <View style={styles.selectionRow} testID="letters-number-detail">
-          <Text style={[styles.tileText, ss(17, 24)]}>{numberValue(numberDetail)} · {numberDetail.speech}</Text>
+          <Text testID="letters-number-word" accessibilityRole={numberDetail.audio ? 'button' : 'text'}
+            onPress={numberDetail.audio ? () => { if (numberDetail.audio) { setSelectedNumber(numberDetail.id); play(numberDetail.id, numberDetail.audio); } } : undefined}
+            style={[styles.tileText, !!numberDetail.audio && styles.audioLink, ss(17, 24)]}>{numberValue(numberDetail)} · {numberDetail.speech}</Text>
           <Text style={[styles.chartRoman, ss(13, 20)]}>{numberDetail.roman}</Text>
         </View>}
-        {playing ? <LearningSound key={playing.key} audio={playing.audio} onFinished={() => finishClip(playing.key)}/>
-          : !isNumbers && <Text style={[styles.muted, ss(13, 22)]}>{trCopy('c_6df7faf395a9', '▶ のある文字・単語をタップして再生。', '▶ marks a recording. Tap to listen again.')}</Text>}
+        {playing && <LearningSound key={playing.key} audio={playing.audio} onFinished={() => finishClip(playing.key)}/>}
       </View>
-      {(!isNumbers || playing) && textButton(trCopy('c_ec7502ce7fde', '停止', 'Stop'), stop, false, !playing, 'letters-stop')}
+      {playing && textButton(trCopy('c_ec7502ce7fde', '停止', 'Stop'), stop, false, false, 'letters-stop')}
     </View>}
   </View>;
 }
@@ -217,7 +227,7 @@ const styles = StyleSheet.create({
   groupTab: { minHeight: 48, paddingHorizontal: 16, paddingVertical: 10, borderRadius: 24, backgroundColor: '#e6eee7', justifyContent: 'center' },
   groupTabActive: { backgroundColor: teal }, groupText: { color: ink, fontWeight: '600' },
   flexTitle: { flex: 1, minWidth: 140 },
-  helpTitle: { color: teal, fontWeight: '600' }, helpBody: { paddingHorizontal: 8, gap: 14 },
+  helpBody: { paddingHorizontal: 8, gap: 14 },
   body: { color: ink }, combinationPanel: { gap: 10 }, letterGrid: { direction: 'ltr', flexDirection: 'row', flexWrap: 'wrap', gap: 4 },
   stepLabel: { color: muted, fontWeight: '700', letterSpacing: .5 },
   soundGrid: { direction: 'ltr', flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
@@ -243,7 +253,7 @@ const styles = StyleSheet.create({
   wordButton: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 56 }, wordContent: { flex: 1, minWidth: 0 },
   wordTitleRow: { direction: 'ltr', flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', columnGap: 10 },
   wordNe: { color: ink, fontWeight: '600' }, wordRoman: { color: muted },
-  wordPlay: { width: 36, height: 36, borderRadius: 18, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center' },
+  audioLink: { color: '#075978', textDecorationLine: 'underline' },
   button: { minHeight: 48, paddingHorizontal: 14, paddingVertical: 12, borderRadius: 14, backgroundColor: '#e6eee7', alignItems: 'center', justifyContent: 'center' },
   buttonText: { color: ink, fontWeight: '600', textAlign: 'center' }, primary: { backgroundColor: teal }, white: { color: '#fff' },
   disabled: { opacity: .35 }, pressed: { opacity: .78 },

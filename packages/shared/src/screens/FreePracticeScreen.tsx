@@ -89,7 +89,13 @@ export default function FreePracticeScreen() {
     </>}
     {mode === 4 && !solved && <>
       {showPuzzleIntro && <Text testID="free-puzzle-intro" style={[styles.body, ss(15, 25)]}>{trCopy('c_1fbaecc5935d', `見本の基本語順で組み立てよう。使わない選択肢が${extras}つあります。`, `Build the model’s basic word order. ${extras} extra choices are not needed.`, {p0: extras})}</Text>}
-      <PuzzleBoard tokens={question.puzzleTokens} order={order} limit={question.answerWords.length} onChange={setOrder} onDragging={setDragging} disabled={saving}/>
+      <PuzzleBoard tokens={question.puzzleTokens} order={order} limit={question.answerWords.length}
+        onChange={next => {
+          setOrder(next);
+          if (matchesPuzzle(question.puzzleTokens, next, question.answerWords, alternative?.ne)) {
+            setAudioRequest(n => n + 1);
+          }
+        }} onDragging={setDragging} disabled={saving}/>
       {order.length === question.answerWords.length && <Text accessibilityRole="alert" style={[styles.feedback, ss(16, 26)]}>{wrongTokens ? (trCopy('c_acc2ff69718b', '語句を入れ替えてみよう。', 'Try replacing a word.')) : (trCopy('c_a3ff844d17f5', '語順を確かめよう。', 'Try a different order.'))}</Text>}
     </>}
     {solved ? <>
