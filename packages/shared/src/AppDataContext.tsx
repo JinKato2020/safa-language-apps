@@ -54,6 +54,7 @@ export type JpReadingEntry = {
 export type JpReading = Record<string, JpReadingEntry>;  // キー = 日本語文そのまま
 
 export type AppData = {
+  studyScreens?: import('./studyScreenSettings').NepaliScreenContent;
   /** App A opts into bidirectional four-choice vocabulary practice. */
   vocabularyQuiz?: boolean;
   similarSounds?: {

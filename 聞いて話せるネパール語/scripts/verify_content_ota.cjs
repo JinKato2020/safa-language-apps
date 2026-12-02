@@ -15,7 +15,14 @@ getInfoAsync:async(u,o)=>{infoReads++;return disk.has(u)?{exists:true,size:disk.
 deleteAsync:async u=>{disk.delete(u);},
 createDownloadResumable:(url,uri)=>({pauseAsync:async()=>{},downloadAsync:async()=>{if(offline||!remote.has(url))throw Error('network');downloads.push(url);disk.set(uri,Buffer.from(remote.get(url)));return{status:200};}})};
 const storage={getItem:async k=>kv.get(k)??null,setItem:async(k,v)=>{if(failSet)throw Error('pointer write failed');kv.set(k,v);}};
-const models=compile(DIR+'src/content/otaModel.ts',require),compose=compile(DIR+'src/pack/compose.ts',require),appData=compile(DIR+'src/appData.ts',require);
+const screenDefaults=JSON.parse(source('packages/shared/src/nepaliScreenContent.json'));
+const settings=compile('packages/shared/src/studyScreenSettings.ts',()=>screenDefaults);
+settings.validateStudyScreens(screenDefaults);
+if(process.argv[2]==='--screen-config'){
+  settings.validateStudyScreens(JSON.parse(fs.readFileSync(process.argv[3],'utf8')).studyScreens);
+  process.exit(0);
+}
+const models=compile(DIR+'src/content/otaModel.ts',n=>n.endsWith('/studyScreenSettings')?settings:require(n)),compose=compile(DIR+'src/pack/compose.ts',require),appData=compile(DIR+'src/appData.ts',require);
 const actualCore=JSON.parse(source(DIR+'data/ota-baseline/core.json'));
 const soundLesson=JSON.parse(source(DIR+'data/similar-sounds.json'));
 actualCore.similarSounds=soundLesson;
@@ -168,5 +175,20 @@ offline=true;assert.equal((await upgraded.cachedContent('ja')).data.similarSound
 revisedSounds.groups[0].pairs[0].first='missing';manifest.core=file({...core,similarSounds:revisedSounds});manifest.version=10;publish();
 await assert.rejects(upgraded.syncContent('ja'),/Invalid similar sounds pair/);
 assert.equal((await upgraded.cachedContent('ja')).version,9);
+const screens=structuredClone(screenDefaults);
+screens.cards.reverse();screens.cards[1].visible=false;screens.cards[0].target='GrammarLibrary';
+screens.locales.ja.library.listCaption='練習するテーマ';
+manifest.core=file({...core,studyScreens:screens});manifest.version=11;publish();
+const received=await upgraded.syncContent('ja');
+assert.equal(received.data.studyScreens.cards[0].target,'GrammarLibrary');
+assert.equal(received.data.studyScreens.locales.ja.library.listCaption,'練習するテーマ');
+offline=true;assert.equal((await upgraded.cachedContent('ja')).data.studyScreens.cards[1].visible,false);offline=false;
+for(const breakConfig of [x=>x.cards[0].target='Nonexistent',x=>x.cards.push(x.cards[0]),x=>delete x.locales.ar,
+  x=>x.heroImage={sha256:'bad',uri:'https://example.test/img.jpg'},x=>x.cards.forEach(card=>card.visible=false)]){
+  const invalid=structuredClone(screens);breakConfig(invalid);
+  manifest.core=file({...core,studyScreens:invalid});manifest.version++;publish();
+  await assert.rejects(upgraded.syncContent('ja'),/Invalid Nepali home or lesson/);
+  assert.equal((await upgraded.cachedContent('ja')).version,11);
+}
 console.log('PASS real OTA: offline baseline, legacy caches, content-only lesson replacement, immutable audio reuse and corrupt update rejection.');
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -55,8 +55,19 @@ def inventory(output):
         result[name]={'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'size':p.stat().st_size}
     return result
 
+def screen_content(output):
+    config = read(APP.parent/'packages/shared/src/nepaliScreenContent.json')
+    image = config['heroImage']
+    if image is not None:
+        sources = (APP/'expo-app/assets/hero').iterdir()
+        matches = {hashlib.sha256(p.read_bytes()).hexdigest(): p for p in sources
+                   if p.is_file() and p.suffix.lower() in {'.jpg', '.jpeg', '.png', '.webp'}}
+        stage_media(output, image, matches)
+    return config
+
 def prepare_media(output):
     output.mkdir(parents=True,exist_ok=True)
+    screen_content(output)
     stage_media(output,read(APP/'expo-app/data/grammar-guide-audio.json'))
     for lang in ['ja','en','ko','ar']:stage_media(output,read(APP/f'expo-app/data/overlays/{lang}.json'))
     files=inventory(output);write(output/'_assets.json',{'appId':'nepali','files':files})
@@ -115,6 +126,7 @@ def build(output,version,archives=None,audio_updates=None):
         raw=(json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n').encode();sha=hashlib.sha256(raw).hexdigest();name=f'content-{sha}.json';(output/name).write_bytes(raw)
         return {'sha256':sha,'bytes':len(raw),'url':BASE+name}
     core=read(APP/'expo-app/data/ota-baseline/core.json');core.pop('curriculumRevision',None)
+    core['studyScreens']=screen_content(output)
     core['similarSounds']=read(APP/'expo-app/data/similar-sounds.json')
     core['grammarGuideAudio']=read(APP/'expo-app/data/grammar-guide-audio.json')
     stage_media(output,core['grammarGuideAudio'])

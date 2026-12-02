@@ -7,6 +7,8 @@ const compile=s=>ts.transpileModule(s,{compilerOptions:{module:ts.ModuleKind.Com
 const modules={};for(const[p,file]of[['react','react.production.js'],['react/jsx-runtime','react-jsx-runtime.production.js'],['react-dom','react-dom.production.js'],['react-dom/client','react-dom-client.production.js'],['scheduler','scheduler.production.js']])modules[p]=fs.readFileSync(path.join(path.dirname(require.resolve(p.split('/')[0]+'/package.json')),'cjs',file),'utf8');
 for(const name of ['textDirection','nepaliDictionary','SettingsContext','letterPresentation','vocabularyQuiz','PuzzleBoard','puzzleDrag','practicePool','freePractice','guidedPractice','LearningSound','learning','learningCopy','LearningContext','LearningLaunch','StudyHeader','themeLabels','theme','l1','transliterate','grammarReading','grammarPresentation'])modules[name]=compile(source(`packages/shared/src/${name}.${['SettingsContext','PuzzleBoard','LearningContext','LearningLaunch','LearningSound','StudyHeader'].includes(name)?'tsx':'ts'}`));
 for(const name of ['SimilarSoundsScreen','NepaliDictionaryScreen','VocabularyQuizScreen','SettingsScreen','VocabCategoryScreen','VocabDirectionScreen','FlashcardScreen','FreePracticeScreen','GuidedPracticeScreen','ExampleStudyScreen','LearningHomeScreen','LettersSoundsScreen','PracticeScreen','GrammarGuideScreen','GrammarLibraryScreen','ThemeScreen'])modules[name]=compile(source(`packages/shared/src/screens/${name}.tsx`));
+modules.studyScreenSettings=compile(source('packages/shared/src/studyScreenSettings.ts'));
+modules['nepaliScreenContent.json']='module.exports='+source('packages/shared/src/nepaliScreenContent.json');
 modules.entitlement=compile(source('packages/shared/src/entitlement.tsx'));
 modules.compose=compile(source('聞いて話せるネパール語/expo-app/src/pack/compose.ts'));
 const quizAudio=Object.fromEntries([...source('聞いて話せるネパール語/expo-app/src/pack/quizAudio.ts').matchAll(/^\s*(".*"): require\(/gm)].map((match,i)=>[JSON.parse(match[1]),i+1]));
@@ -44,7 +46,8 @@ if(homeNotices){
     strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));
   }
 }
-if(tabDesigns||studyModes||grammarClarity||guideAudio)for(const lang of ['ko','ar']){
+const screenConfig=process.argv.includes('--screen-content');
+if(tabDesigns||studyModes||grammarClarity||guideAudio||screenConfig)for(const lang of ['ko','ar']){
   overlays[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/data/overlays/${lang}.json`));
   strings[lang]=JSON.parse(source(`聞いて話せるネパール語/expo-app/src/i18n/${lang}.json`));
 }
@@ -98,7 +101,8 @@ cache['@react-native-async-storage/async-storage']={exports:{getItem:async k=>lo
 window.focusEnds=new Set();const nav={setParams:params=>{window.route={...window.route,params:{...window.route.params,...params}};window.redraw();},isFocused:()=>true,canGoBack:()=>window.stack.length>0,navigate:(name,params)=>{window.events.push(['navigate',name,params]);window.stack.push(window.route);window.route={name,params};window.redraw();},replace:(name,params)=>{window.events.push(['replace',name,params]);window.route={name,params};window.redraw();},goBack:()=>{window.route=window.stack.pop()??{name:'HomeTab'};window.redraw();},setOptions:options=>{const next={...window.screenOptions,...options};if(JSON.stringify(next)===JSON.stringify(window.screenOptions))return;window.screenOptions=next;window.redraw?.();}};
 cache['@react-navigation/native']={exports:{useNavigation:()=>nav,useRoute:()=>window.route,useFocusEffect:cb=>React.useEffect(()=>{const end=cb();window.focusEnds.add(end);return()=>{window.focusEnds.delete(end);end?.();};},[cb])}};
 cache.heroImages={exports:{useHeroImage:()=>1,ModeHero:()=>h('img',{src:${JSON.stringify('file:///'+path.join(ROOT,'聞いて話せるネパール語/expo-app/assets/hero/grammar.jpg').replaceAll('\\','/'))},style:{width:'100%',aspectRatio:'3/1',objectFit:'contain',borderRadius:16}})}};
-cache.grammarGuide={exports:{useGrammarGuide:()=>window.data.GRAMMAR_GUIDE,useGrammarGuideImageResolver:()=>async()=>null}};
+const resolveGuideImage=async image=>window.testGuideImage?.(image)??null;
+cache.grammarGuide={exports:{useGrammarGuide:()=>window.data.GRAMMAR_GUIDE,useGrammarGuideImageResolver:()=>resolveGuideImage}};
 const root=require('react-dom/client').createRoot(document.getElementById('root')),Provider=require('LearningContext').LearningProvider,SettingsProvider=require('SettingsContext').SettingsProvider;let generation=0;
 const AudioProvider=require('LearningSound').LearningAudioProvider,resolveAudio=async a=>({uri:a.url});
 // Listening UI adapter records requests; native playback is verified separately.
@@ -152,6 +156,56 @@ fs.writeFileSync(path.join(work,'index.js'),code);fs.writeFileSync(path.join(wor
       window.navigate('Practice',require('learning').practiceParams(item,session));
     });
     await page.goto('file:///'+path.join(work,'index.html').replaceAll('\\','/'));
+    if(screenConfig){
+      const defaults=JSON.parse(source('packages/shared/src/nepaliScreenContent.json'));
+      const by=id=>page.getByTestId(id);
+      for(const lang of Object.keys(defaults.locales)){
+        await page.evaluate(lang=>window.boot(lang,true,{name:'HomeTab'}),lang);
+        const copy=defaults.locales[lang], grid=by('home-content-grid');
+        await by('home-letters').waitFor();
+        assert.equal(await grid.getByRole('button').count(),6);
+        await by('home-grammar-lessons').click();
+        await by('grammar-lesson-1').waitFor();
+        assert.equal(await page.locator('[data-testid^="grammar-lesson-"]').count(),36);
+        assert.equal(await page.getByText(copy.library.description,{exact:true}).count(),1);
+        const custom=structuredClone(defaults);
+        custom.cards.reverse();custom.cards.find(c=>c.id==='vocabulary').visible=false;
+        custom.cards[0].target='GrammarLibrary';custom.locales[lang].cardLabels.sounds='★ '+copy.cardLabels.sounds;
+        Object.assign(custom.locales[lang].library,{listCaption:'◆ '+copy.library.navTitle,lessonCaption:'●',tags:[],eyebrow:'',description:'',heading:''});
+        await page.evaluate(async({lang,custom})=>{
+          await window.boot(lang,true,{name:'HomeTab'});window.data={...window.data,studyScreens:custom};window.redraw();
+        },{lang,custom});
+        await by('home-similar-sounds').getByText('★ '+copy.cardLabels.sounds,{exact:true}).waitFor();
+        assert.equal(await grid.getByRole('button').count(),5);
+        assert.equal(await grid.getByRole('button').first().getAttribute('data-testid'),'home-similar-sounds');
+        assert.equal(await by('home-vocabulary').count(),0);
+        await by('home-similar-sounds').click();
+        await by('grammar-lesson-1').waitFor();
+        assert.equal(await page.getByText('◆ '+copy.library.navTitle,{exact:true}).count(),1);
+        assert.equal(await page.getByText('●',{exact:true}).count(),36);
+        assert.equal(await page.getByText(copy.library.description,{exact:true}).count(),0);
+      }
+      await page.evaluate(async defaults=>{
+        await window.boot('ja',true,{name:'HomeTab'});
+        window.testGuideImage=()=>new Promise(resolve=>{window.completeHero=resolve;});
+        window.data.studyScreens={...defaults,heroImage:{width:1200,height:400,sha256:'a'.repeat(64)}};
+        window.redraw();
+      },defaults);
+      const hero=by('home-hero-image').locator('img');
+      await page.waitForFunction(()=>typeof window.completeHero==='function');
+      assert((await hero.getAttribute('src')).includes('grammar.jpg'),'Bundled photo during download');
+      await page.evaluate(()=>window.completeHero({uri:'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'}));
+      await page.waitForFunction(()=>document.querySelector('[data-testid="home-hero-image"] img').src.startsWith('data:image'));
+      await page.evaluate(()=>{
+        window.testGuideImage=()=>Promise.reject(Error('offline'));
+        window.data.studyScreens={...window.data.studyScreens,heroImage:{...window.data.studyScreens.heroImage,sha256:'b'.repeat(64)}};
+        window.redraw();
+      });
+      await page.waitForFunction(()=>document.querySelector('[data-testid="home-hero-image"] img').src.includes('grammar.jpg'));
+      await by('home-letters').click();
+      assert.equal(await page.evaluate(()=>window.route.name),'LettersSounds','Home remains usable offline');
+      assert.deepEqual(errors,[]);console.log('PASS OTA home and grammar library: four languages, old-pack fallback, ordering, visibility, retargeting and optional captions.');return;
+    }
     if(studyModes){
       const assetModule={exports:{}};
       const folder=path.resolve(__dirname,'../expo-app/src/pack');

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "heroImage": null,
+  "cards": [
+    {
+      "id": "letters",
+      "target": "LettersSounds",
+      "visible": true
+    },
+    {
+      "id": "grammar",
+      "target": "GrammarLibrary",
+      "visible": true
+    },
+    {
+      "id": "vocabulary",
+      "target": "VocabCategory",
+      "visible": true
+    },
+    {
+      "id": "dictionary",
+      "target": "NepaliDictionary",
+      "visible": true
+    },
+    {
+      "id": "culture",
+      "target": "CultureBreak",
+      "visible": true
+    },
+    {
+      "id": "sounds",
+      "target": "SimilarSounds",
+      "visible": true
+    }
+  ],
+  "locales": {
+    "ja": {
+      "headline": "Small steps build great",
+      "accent": "strength.",
+      "cardLabels": {
+        "letters": "文字と音",
+        "grammar": "文法教材",
+        "vocabulary": "単語",
+        "dictionary": "ネパール語辞書",
+        "culture": "ひと休み",
+        "sounds": "似た発音"
+      },
+      "soundBadge": "新機能",
+      "library": {
+        "navTitle": "文法教材",
+        "eyebrow": "GRAMMAR · STEP BY STEP",
+        "heading": "文のしくみを、\nひとつずつ。",
+        "description": "ルールを読み、活用や語彙を確かめ、少しずつ練習。",
+        "tags": [
+          "基本ルール",
+          "活用・語彙",
+          "練習問題"
+        ],
+        "listCaption": "",
+        "lessonCaption": "",
+        "emptyText": "コンテンツ更新後に教材を表示します。"
+      }
+    },
+    "en": {
+      "headline": "Small steps build great",
+      "accent": "strength.",
+      "cardLabels": {
+        "letters": "Letters & sounds",
+        "grammar": "Grammar",
+        "vocabulary": "Words",
+        "dictionary": "Dictionary",
+        "culture": "Take a break",
+        "sounds": "Similar sounds"
+      },
+      "soundBadge": "New",
+      "library": {
+        "navTitle": "Grammar lessons",
+        "eyebrow": "GRAMMAR · STEP BY STEP",
+        "heading": "Understand how\nNepali works.",
+        "description": "Read the rules, explore forms and words, then practise in small steps.",
+        "tags": [
+          "Core rules",
+          "Forms & words",
+          "Practice"
+        ],
+        "listCaption": "",
+        "lessonCaption": "",
+        "emptyText": "Lessons will appear after the content update."
+      }
+    },
+    "ko": {
+      "headline": "Small steps build great",
+      "accent": "strength.",
+      "cardLabels": {
+        "letters": "문자와 소리",
+        "grammar": "문법",
+        "vocabulary": "단어",
+        "dictionary": "사전",
+        "culture": "잠깐 쉬어가기",
+        "sounds": "비슷한 발음"
+      },
+      "soundBadge": "새 기능",
+      "library": {
+        "navTitle": "문법 학습",
+        "eyebrow": "GRAMMAR · STEP BY STEP",
+        "heading": "네팔어의 원리를,\n하나씩 이해해요.",
+        "description": "규칙을 읽고 활용형과 어휘를 익힌 뒤, 조금씩 연습해 보세요.",
+        "tags": [
+          "기본 규칙",
+          "활용·어휘",
+          "연습 문제"
+        ],
+        "listCaption": "",
+        "lessonCaption": "",
+        "emptyText": "콘텐츠가 업데이트되면 학습 자료가 표시돼요."
+      }
+    },
+    "ar": {
+      "headline": "Small steps build great",
+      "accent": "strength.",
+      "cardLabels": {
+        "letters": "الحروف والأصوات",
+        "grammar": "القواعد",
+        "vocabulary": "الكلمات",
+        "dictionary": "القاموس",
+        "culture": "استراحة",
+        "sounds": "أصوات متشابهة"
+      },
+      "soundBadge": "جديد",
+      "library": {
+        "navTitle": "دروس القواعد",
+        "eyebrow": "GRAMMAR · STEP BY STEP",
+        "heading": "افهم كيف تُبنى\nالجملة النيبالية.",
+        "description": "اقرأ القواعد وتعرّف على الصيغ والمفردات، ثم تدرّب خطوة بخطوة.",
+        "tags": [
+          "القواعد الأساسية",
+          "الصيغ والمفردات",
+          "التدريبات"
+        ],
+        "listCaption": "",
+        "lessonCaption": "",
+        "emptyText": "ستظهر الدروس بعد تحديث المحتوى."
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import { sha256 } from '@noble/hashes/sha256';
 import { bytesToHex } from '@noble/hashes/utils';
+import { validateStudyScreens } from '../../../../packages/shared/src/studyScreenSettings';
 
 export type ContentFile = { sha256: string; bytes: number; url: string };
 export type AudioFile = { sha256: string; md5: string; bytes: number };
@@ -23,6 +24,7 @@ export function textFiles(m: ContentManifest, lang: string): ContentFile[] {
   const l=m.languages[lang]; return [m.core,l.overlay,...Object.values(l.guides)];
 }
 export function validateContent(core: any, overlay: any, lang: string) {
+  if (core.studyScreens !== undefined) validateStudyScreens(core.studyScreens);
   if (overlay.l1 !== lang || !Array.isArray(core.themes) || !core.themes.length || !Array.isArray(core.grammarThemes)) throw new Error('Invalid content language/structure');
   for (const [ne,l1] of [['examplesNe','examplesL1'],['grammarNe','grammarL1'],['wordsNe','wordsL1']]) {
     if (!core[ne] || !overlay[l1]) throw new Error('Missing content section');

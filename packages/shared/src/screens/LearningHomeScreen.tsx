@@ -1,5 +1,5 @@
-import { type ReactNode } from 'react';
-import { Image, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { type ReactNode, useEffect, useState } from 'react';
+import { Image, Pressable, ScrollView, StyleSheet, View, type ImageSourcePropType, useWindowDimensions } from 'react-native';
 import Svg, { Path, Rect, Circle } from 'react-native-svg';
 import { useNavigation } from '@react-navigation/native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -8,18 +8,35 @@ import { Text } from '../Text';
 import { useI18n } from '../i18n';
 import { useAppData } from '../AppDataContext';
 import { useLearning } from '../LearningContext';
-import { useGrammarGuide } from '../grammarGuide';
-import { readingCopy } from '../grammarReading';
+import { useGrammarGuide, useGrammarGuideImageResolver } from '../grammarGuide';
+import { homeCardTestIds, studyScreenContent } from '../studyScreenSettings';
 import { useSettings } from '../SettingsContext';
 import { TabMastheadFrame, tabCardRadius, tabPalette } from '../tabAppearance';
 
 export default function LearningHomeScreen({ accessory }: { accessory?: ReactNode }) {
-  const nav = useNavigation<any>(), { lang, t, copy: trCopy } = useI18n(), { top } = useSafeAreaInsets();
-  const data = useAppData(), learning = useLearning(), hero = useHeroImage('grammar');
+  const nav = useNavigation<any>(), { lang, copy: trCopy } = useI18n(), { top } = useSafeAreaInsets();
+  const data = useAppData(), learning = useLearning(), bundledHero = useHeroImage('grammar');
+  const { screen, copy } = studyScreenContent(data.studyScreens, lang);
+  const image = screen.heroImage, resolveImage = useGrammarGuideImageResolver();
+  const [loaded, setLoaded] = useState<{ hash: string; source: ImageSourcePropType } | null>(null);
+  useEffect(() => {
+    if (!image) return;
+    let active = true;
+    resolveImage(image).then(source => {
+      if (active && source) setLoaded({ hash: image.sha256, source });
+    }).catch(() => {});
+    return () => { active = false; };
+  }, [image, resolveImage]);
+  const usingCustom = !!image && loaded?.hash === image.sha256;
+  const hero = usingCustom ? loaded.source : bundledHero;
   const { tabDesign } = useSettings();
   const palette = tabPalette('home', tabDesign);
   const guides = useGrammarGuide(), guideCount = data.GRAMMAR_THEMES.filter(theme => guides?.[String(theme.id)]?.length).length;
   const hasCulture = Object.values(guides ?? {}).some(blocks => blocks.some(block => block.lessonSupplement?.kind === 'culture'));
+  const cards = screen.cards.filter(({ visible, target }) => visible
+    && (target !== 'GrammarLibrary' || guideCount > 0)
+    && (target !== 'NepaliDictionary' || !!data.NEPALI_DICTIONARY?.entries.length)
+    && (target !== 'CultureBreak' || hasCulture));
   const { width, height } = useWindowDimensions();
   const shortScreen = height < 640;
   const room = Math.max(0, Math.min(1, (height - 640) / 180));
@@ -32,22 +49,22 @@ export default function LearningHomeScreen({ accessory }: { accessory?: ReactNod
   const gridGap = shortScreen ? 6 : Math.round(8 + room * 6);
   const rowStyle = [styles.tileRow, { gap: gridGap, minHeight: shortScreen ? 44 : Math.round(52 + room * 40) }];
   const displaySize = width < 360 ? 21 : 25;
-  const ratio = hero == null ? 3 : (() => { const asset = Image.resolveAssetSource(hero); return asset.width / asset.height; })();
+  const ratio = usingCustom ? image.width / image.height : hero == null ? 3 : (() => { const asset = Image.resolveAssetSource(hero); return asset.width / asset.height; })();
 
   const heroBody = <>
       {hero != null && <View testID="home-hero-image" style={[styles.heroArt, {
         minHeight: Math.min((Math.min(width, 760) - pageInset * 2) / ratio, shortScreen ? 64 : 136),
       }]}>
-        <Image source={hero} resizeMode="cover" style={styles.heroImage} accessibilityIgnoresInvertColors />
+        <Image source={hero} onError={usingCustom ? () => setLoaded(null) : undefined} resizeMode="cover" style={styles.heroImage} accessibilityIgnoresInvertColors />
       </View>}
 
       <View style={[styles.heroBody, shortScreen && styles.shortHeroBody, room > 0 && {
         paddingHorizontal: Math.round(12 + room * 7), paddingVertical: Math.round(12 + room * 10),
       }]}>
-        <Text testID="home-motto" accessibilityRole="header" style={[styles.headline, { fontSize: displaySize, lineHeight: displaySize + 6, color: palette.mastInk }]}>
-          Small steps build great <Text style={[styles.strength, { color: palette.mastAccent }]}>strength.</Text>
-        </Text>
-        {accessory}
+        {(copy.headline || copy.accent) ? <Text testID="home-motto" accessibilityRole="header" style={[styles.headline, { fontSize: displaySize, lineHeight: displaySize + 6, color: palette.mastInk }]}>
+          {copy.headline}{copy.headline && copy.accent ? ' ' : ''}{copy.accent ? <Text style={[styles.strength, { color: palette.mastAccent }]}>{copy.accent}</Text> : null}
+        </Text> : null}
+        {accessory && <View style={styles.accessory}>{accessory}</View>}
       </View>
   </>;
 
@@ -57,18 +74,15 @@ export default function LearningHomeScreen({ accessory }: { accessory?: ReactNod
     <TabMastheadFrame palette={palette} compact expand={hero != null} testID="home-masthead">{heroBody}</TabMastheadFrame>
 
     <View testID="home-content-grid" style={{ gap: gridGap }}>
-      <View style={rowStyle}>
-        <HomeTile id="home-letters" title={trCopy('c_2f46b1d4291b', '文字と音', 'Letters & sounds')} kind="letters" onPress={() => nav.navigate('LettersSounds')} />
-        {guideCount > 0 && <HomeTile id="home-grammar-lessons" title={trCopy('c_c12a73a72dcb', '文法教材', 'Grammar')} kind="grammar" onPress={() => nav.navigate('GrammarLibrary')} />}
-      </View>
-      <View style={rowStyle}>
-        <HomeTile id="home-vocabulary" title={trCopy('c_d282e858f43a', '単語', 'Words')} kind="vocabulary" onPress={() => nav.navigate('VocabCategory')} />
-        {!!data.NEPALI_DICTIONARY?.entries.length && <HomeTile id="home-dictionary" title={trCopy('c_df9dedb2fa8a', 'ネパール語辞書', 'Dictionary')} kind="dictionary" onPress={() => nav.navigate('NepaliDictionary')} />}
-      </View>
-      <View style={rowStyle}>
-        {hasCulture && <HomeTile id="home-culture-break" title={lang === 'ja' ? 'ひと休み' : readingCopy(lang).breaks} kind="culture" onPress={() => nav.navigate('CultureBreak')} />}
-        <HomeTile id="home-similar-sounds" title={t('similarSounds.title')} badge={t('similarSounds.newBadge')} kind="sounds" onPress={() => nav.navigate('SimilarSounds')} />
-      </View>
+      {cards.filter((_, index) => index % 2 === 0).map((first, row) => (
+        <View key={first.id} style={rowStyle}>
+          {cards.slice(row * 2, row * 2 + 2).map(card => (
+            <HomeTile key={card.id} id={homeCardTestIds[card.id]} title={copy.cardLabels[card.id]}
+              kind={card.id} badge={card.id === 'sounds' ? copy.soundBadge : undefined}
+              onPress={() => nav.navigate(card.target)} />
+          ))}
+        </View>
+      ))}
     </View>
     {learning?.error && <Pressable accessibilityRole="button" onPress={learning.retry} style={[styles.error, { backgroundColor: palette.surface, borderColor: palette.line }]}><Text style={[styles.errorText, { color: palette.danger }]}>{trCopy('c_70a7891dec6e', '学習記録を読み込み・保存できませんでした。タップして再試行。', 'Could not load or save progress. Tap to retry.')}</Text></Pressable>}
   </ScrollView>;
@@ -116,6 +130,7 @@ const styles = StyleSheet.create({
   heroArt: { width: '100%', flexGrow: 1, position: 'relative', overflow: 'hidden' },
   heroImage: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' },
   heroBody: { padding: 12, flexDirection: 'row', direction: 'ltr', alignItems: 'flex-end', gap: 10 },
+  accessory: { marginLeft: 'auto' },
   shortHeroBody: { paddingVertical: 8 },
   headline: { flex: 1, minWidth: 0, fontWeight: '600', letterSpacing: -.5 },
   strength: { fontWeight: '800' },

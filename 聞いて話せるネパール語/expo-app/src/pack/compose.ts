@@ -12,6 +12,7 @@ import type {
 export interface NeCore {
   grammarGuideAudio?: AppData['grammarGuideAudio'];
   similarSounds?: AppData['similarSounds'];
+  studyScreens?: AppData['studyScreens'];
   themes: ThemeMeta[];
   levels: LevelMeta[];
   wordCategories: WordCategoryMeta[];
@@ -107,6 +108,7 @@ export function composePack(core: NeCore, overlay: L1Overlay, opts: ComposeOptio
   return {
     vocabularyQuiz: true,
     similarSounds: core.similarSounds,
+    studyScreens: core.studyScreens,
     puzzleAlternatives: opts.puzzleAlternatives,
     NEPALI_DICTIONARY: overlay.nepaliDictionary,
     LEARNING_PATH: overlay.learningPathV3 ?? overlay.learningPathV2 ?? overlay.learningPath,

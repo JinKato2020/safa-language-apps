@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),ts=require('typescript'),assert=require('assert/strict'),crypto=require('crypto');
 const root=path.resolve(__dirname,'../..'),app=path.resolve(__dirname,'..');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
-function load(p){const m={exports:{}};new Function('require','module','exports',ts.transpileModule(fs.readFileSync(p,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText)(name=>name.startsWith('.')?load(path.resolve(path.dirname(p),name+'.ts')):require(name),m,m.exports);return m.exports;}
+function load(p){const m={exports:{}};new Function('require','module','exports',ts.transpileModule(fs.readFileSync(p,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText)(name=>name.endsWith('.json')?{default:read(path.resolve(path.dirname(p),name))}:name.startsWith('.')?load(path.resolve(path.dirname(p),name+'.ts')):require(name),m,m.exports);return m.exports;}
 const search=load(path.join(root,'packages/shared/src/nepaliDictionary.ts'));
 const model=load(path.join(app,'expo-app/src/content/otaModel.ts'));
 const dictionary=read(path.join(app,'文法教材/nepali_dictionary.json')),core=read(path.join(app,'expo-app/data/ota-baseline/core.json'));

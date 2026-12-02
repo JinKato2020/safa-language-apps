@@ -1,4 +1,4 @@
-import argparse,hashlib,json,zipfile
+import argparse,hashlib,json,zipfile,subprocess
 from pathlib import Path
 from build_content_ota import BASE, inventory, assert_asset_name
 
@@ -62,6 +62,9 @@ def verify(folder):
         assert len(data)==entry['bytes'] and hashlib.sha256(data).hexdigest()==entry['sha256'],p
         value=json.loads(data);media(value);return value
     core=payload(m['core']);stats={}
+    if 'studyScreens' in core:
+        subprocess.run(['node', str(Path(__file__).with_name('verify_content_ota.cjs')), '--screen-config',
+                        str(local(m['core']))], check=True)
     for lang,l in m['languages'].items():
         archive(l['audio'])
         o=payload(l['overlay']);guides={k:payload(v)for k,v in l['guides'].items()}
