@@ -33,7 +33,7 @@
 ### 1. App A セットアップ（既に運用中のアプリの開発継続）
 
 ```bash
-cd "C:\Users\jwpsa\Documents\desktop\claude\聞いて話せるシリーズ\聞いて話せるネパール語"
+cd "C:\AI\nepal\聞いて話せるネパール語"
 npm install                  # ルート (scripts 用)
 cd expo-app
 npm install                  # RN アプリ用
@@ -47,7 +47,7 @@ npx expo start
 ### 2. App B セットアップ（新規アプリの開発）
 
 ```bash
-cd "C:\Users\jwpsa\Documents\desktop\claude\聞いて話せるシリーズ\聞いて話せる日本語"
+cd "C:\AI\nepal\聞いて話せる日本語"
 npm install
 cd expo-app
 npm install
@@ -300,7 +300,7 @@ TTS 生成、Excel 加工、データ書き出しなどのスクリプト群。
 - 聞いて話せるネパール語 (App A, 公開済み)
 - 聞いて話せる日本語 (App B, 開発中)
 
-C:\Users\jwpsa\Documents\desktop\claude\聞いて話せるシリーズ\
+C:\AI\nepal\
 の SETUP.md と README.md を読んでください。
 
 次のタスク:

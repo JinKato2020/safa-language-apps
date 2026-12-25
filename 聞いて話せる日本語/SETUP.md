@@ -51,7 +51,7 @@
 ### 1. 依存関係インストール
 
 ```bash
-cd "C:\Users\jwpsa\Documents\desktop\claude\聞いて話せる日本語"
+cd "C:\AI\nepal\聞いて話せる日本語"
 npm install                      # ルートのスクリプト用
 cd expo-app
 npm install                      # アプリ本体用
