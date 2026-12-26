@@ -6,6 +6,11 @@ import re
 from collections import defaultdict
 from pathlib import Path
 from localize_korean import validate_overrides, destination_translation
+from generate_guide_sentence_audio import key as audio_key, sentences
+from nepali_lesson_placement import align_practice
+from nepali_rule_clarifications import clarify
+from package_beginner_grammar_update import markdown
+from verify_grammar_clarity import check_course
 
 APP = Path(__file__).resolve().parents[1]
 WORK = APP / '文法教材'
@@ -55,7 +60,8 @@ def main(partial=False, require_lessons=False, require_practice=False, require_d
         if destination['key'] in cache['items']:
             fields[field]['complete'] += 1
             translated = destination_translation(cache, destination, 'ar')
-            if expected is not None:
+            # The independent Arabic guide no longer shares English paragraph indices.
+            if expected is not None and field != 'grammarGuide':
                 parent = expected
                 for component in destination['path'][:-1]:
                     parent = parent[component]
@@ -105,8 +111,23 @@ def main(partial=False, require_lessons=False, require_practice=False, require_d
         expected['overlay']['l1'] = 'ar'
         for key in ['learningPath', 'learningPathV2', 'posterLessons']:
             expected['overlay'].pop(key, None)
+        del expected['overlay']['grammarGuide']
+        align_practice(expected['overlay'], 'ar')
         actual = {'overlay': read(APP / 'expo-app/data/overlays/ar.json'), 'ui': ui}
-        assert expected == actual, 'Release overlay differs from reviewed Arabic or changes Nepali/audio structure'
+        overlay = actual['overlay']
+        guide = overlay['grammarGuide']
+        master = (APP / '文法教材/grammar_guide_v2_ar.md').read_text(encoding='utf-8')
+        assert master == markdown(guide, overlay['grammarThemeNames'], 'ar'), 'Arabic manuscript mismatch'
+        assert set(guide) == {str(n) for n in range(1, 37)}
+        check_course(guide, overlay['learningPathV3'], 'ar')
+        for topic, blocks in guide.items():
+            assert blocks == clarify(blocks, int(topic), 'ar'), topic
+        spoken = audio_key(' '.join(value for blocks in guide.values() for block in blocks
+                                   for value in [block.get('text', ''), *(v for row in block.get('rows', []) for v in row)]))
+        missing_audio = [s for s in sentences() if audio_key(s) not in spoken]
+        assert not missing_audio, missing_audio
+        remaining = {k: v for k, v in overlay.items() if k != 'grammarGuide'}
+        assert expected == {'overlay': remaining, 'ui': ui}, 'Release overlay differs from reviewed Arabic or changes Nepali/audio structure'
         corrections = read(WORK / 'conversation_source_corrections_20261111.json')
         core = read(APP / 'expo-app/data/ota-baseline/core.json')
         examples = read(APP / 'expo-app/data/examples.json')

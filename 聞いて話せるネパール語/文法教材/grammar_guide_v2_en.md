@@ -2,9 +2,8 @@
 
 ## Theme 1｜हो: A is B (identity / equation)
 
-**Pattern and choice**
-Identity noun + हो
-**म + विद्यार्थी + हुँ** (I + student + am → I am a student)
+**Who or what is it?**
+Introduce yourself and identify things. Listen for the form of “be” at the end.
 
 ### ① Start with one example
 
@@ -16,16 +15,13 @@ I am a student.
 
 ### ② Nepali grammar rules
 
-### 1. Identity noun + हो
+### 1. Put the name or job before the verb
 
-**म + विद्यार्थी + हुँ** (I + student + am → I am a student) identifies the speaker as a student.
- Use the हो family with an identity noun.
- No article is needed before an occupation.
- Replacing विद्यार्थी with शिक्षक leaves हुँ unchanged with म.
+Read the example in three parts. **म** means “I”, **विद्यार्थी** means “student” and **हुँ** means “am” here. The order is “I – student – am”. There’s no separate word for “a” in this sentence.
 
-### 2. Personal forms
+### 2. Match the last word to the person
 
-With “student”, use **हुँ** for I and **हौं** for we. The respectful **हुनुहुन्छ** stays the same for one person or several, regardless of gender.
+Start with **म विद्यार्थी हुँ।** (I’m a student.) Change म to हामी (we) and you get **हामी विद्यार्थी हौं।** (We’re students.) For a respectful “you”, say **तपाईं विद्यार्थी हुनुहुन्छ।**
 
 | Subject | Identity form |
 | --- | --- |
@@ -37,9 +33,9 @@ With “student”, use **हुँ** for I and **हौं** for we. The respec
 | उहाँहरू / uhā̃harū<br>they (respectful) | **हुनुहुन्छ** / hunuhuncha |
 | यो / yo<br>this | **हो** / ho |
 
-### 3. Negation with होइन
+### 3. Say what someone or something isn’t
 
-With म (I), use **होइनँ** at the end. म विद्यार्थी होइनँ। (ma vidyārthī hoinã) means “I am not a student.”
+Replace the whole ending. **म विद्यार्थी होइनँ।** means “I’m not a student.” For “this”, change **यो किताब हो।** (This is a book.) to **यो किताब होइन।** (This isn’t a book.) Notice the nasal ending ँ in होइनँ with म.
 
 | Subject | Negative identity form |
 | --- | --- |
@@ -51,15 +47,15 @@ With म (I), use **होइनँ** at the end. म विद्यार्�
 | उहाँहरू / uhā̃harū<br>they (respectful) | **हुनुहुन्न** / hunuhunna |
 | यो / yo<br>this | **होइन** / hoina |
 
-### 4. Position of के and answers
+### 4. Ask “Is it …?” or “What is it?”
 
-Initial के in **के यो किताब हो?** (is this a book) introduces a yes/no question.
- In **यो के हो?** (what is this), के asks what.
- Answer the first with हो/होइन; answer the second with an identity such as यो किताब हो (this is a book).
+**के यो किताब हो?** (Is this a book?) You’re checking a guess. Answer **हो।** (Yes) or **होइन।** (No).
 
-### 5. Choosing हो or छ
+**यो के हो?** (What is this?) Here के fills the gap where the answer goes. Replace it with किताब to answer.
 
-“What is this?” takes **हो** when the answer is “a good book”. “What is this book like?” takes **छ** when the answer is “good”, even for a lasting quality.
+### 5. Choose between two meanings of “is”
+
+In “This is a good book”, **a good book** names the thing. Use **हो**. In “This book is good”, **good** describes it. Use **छ**. Read each pair across.
 
 | हो · What or who? | छ · Description, location, existence |
 | --- | --- |
@@ -67,6 +63,11 @@ Initial के in **के यो किताब हो?** (is this a book) int
 | यो मेरो घर **हो**।<br>yo mero ghar ho<br>This is my house. | मेरो घर यहाँ **छ**।<br>mero ghar yahā̃ cha<br>My house is here. |
 | यो चिया **हो**।<br>yo ciyā ho<br>This is tea. | चिया तातो **छ**।<br>ciyā tāto cha<br>The tea is hot. |
 | यो पानी **हो**।<br>yo pānī ho<br>This is water. | यहाँ पानी **छ**।<br>yahā̃ pānī cha<br>There is water here. |
+
+**Check** Which ending completes “This book is good” — यो किताब राम्रो ___?
+**Answer** **छ**. राम्रो tells us what the book is like.
+
+Practice focus: For identity, pair म with हुँ, हामी with हौं and respectful तपाईं or उहाँ with हुनुहुन्छ.
 
 ### हुनु: three sets and matching forms
 
@@ -113,20 +114,11 @@ yahī bāṭo ho, haina?
 
 This is the right road, isn’t it?
 
-Practice focus: For identity: म → हुँ, हामी → हौं, तपाईं/उहाँ → हुनुहुन्छ.
-
-
-Use उहाँ for he/she and उहाँहरू for they as the basic forms.
-
-Note the nasal first-person negatives होइनँ/छैनँ.
-
-Identity statements use the होइन family for negatives, not the छैन family.
 
 ## Theme 2｜छ: existence and location
 
-**Pattern and choice**
-Location + छ
-**म घरमा छु** (I am at home) / **किताब घरमा छ** (the book is at home)
+**Where is it?**
+Locate a person, point out what’s there and say what you have.
 
 ### ① Start with one example
 
@@ -138,17 +130,20 @@ I am at home.
 
 ### ② Nepali grammar rules
 
-### 1. Choose छ or छन् for what exists
+### 1. Start with a place
 
-A location takes **मा**. Put the location first to introduce what is there, or the thing first to say where it is.
-Use **छ for a singular thing**, **छन् for plural things**. For people, use छु with म, छौं with हामी, and हुनुहुन्छ for respectful subjects.
+English puts “at” before “home”. Nepali attaches **मा** after घर (home). In **म घरमा छु।** the ending छु goes with म. For “we” use छौं, and for respectful “you” use हुनुहुन्छ.
+
+**किताब घरमा छ।** means “The book is at home.” To introduce something new, start with the place. Count the books to choose छ or छन्.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | टेबलमा किताब छ।<br>ṭebalmā kitāb cha | There is a book on the table. |
 | टेबलमा दुई किताब छन्।<br>ṭebalmā duī kitāb chan | There are two books on the table. The number already marks plurality; हरू is not required here. |
 
-### 2. Here, there and over there
+### 2. Point to a place
+
+Ask **किताब कहाँ छ?** (Where’s the book?) Replace कहाँ with **यहाँ** to say it’s here.
 
 | Meaning | Nepali | When to use it |
 | --- | --- | --- |
@@ -156,9 +151,11 @@ Use **छ for a singular thing**, **छन् for plural things**. For people, u
 | There | त्यहाँ | Refer to a place near the listener or one already mentioned. It can also be far away. |
 | Over there | उहाँ | Point to a distant place. You can also say उ त्यहाँ while pointing. |
 
-Ask “where?” with **कहाँ**. Use these place words on their own. Add **मा** to a place noun: घरमा means “at home”; टेबलमा means “on the table”. When **उहाँ** refers to a person, it means respectful “he” or “she” (theme 7).
+The “there” in “There’s a book here” just introduces the book. Add **त्यहाँ** only if you mean the place “there”. In a sentence about a person, उहाँ can also mean a respectful “he” or “she”.
 
-### 3. Four ways to talk about the same pen
+### 3. Say “I have” with “with me”
+
+Think of **मसँग कलम छ।** as “With me there’s a pen.” The pen is what’s present, so the ending is **छ**, even though the English sentence starts with “I”.
 
 | What you want to say | Example and meaning |
 | --- | --- |
@@ -167,9 +164,11 @@ Ask “where?” with **कहाँ**. Use these place words on their own. Add 
 | Possession | मसँग कलम **छ**।<br>I have a pen. |
 | Location | टेबलमा कलम **छ**।<br>There is a pen on the table. |
 
-**मसँग** means “with me”. The pen is what is present, so the verb is **छ** (see theme 5 for सँग). To answer “Where is the pen?”, put the pen first: **कलम टेबलमा छ।** means “The pen is on the table.”
+If someone is looking for a particular pen, put it first. **कलम टेबलमा छ।** means “The pen is on the table.”
 
-### 4. छ and छैन: saying what is present or absent
+### 4. Say what’s missing
+
+For one missing thing, change **छ** to **छैन**. For several, change **छन्** to **छैनन्**.
 
 | Use | Affirmative | Negative |
 | --- | --- | --- |
@@ -177,21 +176,12 @@ Ask “where?” with **कहाँ**. Use these place words on their own. Add 
 | Possession | मसँग कलम **छ**।<br>I have a pen. | मसँग कलम **छैन**।<br>I don’t have a pen. |
 | Location | टेबलमा कलम **छ**।<br>There is a pen on the table. | टेबलमा कलम **छैन**।<br>There is no pen on the table. |
 
-For one pen, use **छ → छैन**. For plural things, use **छन् → छैनन्**. To deny what something is, change हो to होइन: **यो कलम होइन।** means “This is not a pen.”
+If you’re holding a pencil and correcting a guess, say **यो कलम होइन।** (This isn’t a pen.) You’re identifying the object.
 
-### हुनु: three sets and matching forms
+**Check** How do you say “I don’t have a pen”?
+**Answer** **मसँग कलम छैन।** The pen is missing, so use छैन.
 
-| Form and reading | Information supplied | Corresponding lesson |
-| --- | --- | --- |
-| हो / ho | Identity/classification: name, occupation, category | Topic 1 |
-| छ / cha | Existence/location or a quality/condition | Topic 2: existence/location; topic 3: qualities/conditions |
-| हुन्छ / huncha | Regular/conditional states, occurrences and outcomes | Topic 4; also permission in 21 and prohibition in 19 |
-
-| Compare with the same subject | Meaning | Why this set? |
-| --- | --- | --- |
-| म विद्यार्थी हुँ।<br>ma vidyārthī hũ | I am a student. | Identity, so the हो set: topic 1 |
-| म घरमा छु।<br>ma gharmā chu | I am at home. | Location, so the छ set: topic 2 |
-| म बिहान घरमा हुन्छु।<br>ma bihān gharmā hunchu | I am usually at home in the morning. | A regular time setting, so the हुन्छ set: topic 4 |
+Practice focus: Find the person whose location you’re giving. Use छु for म, छौं for हामी and हुनुहुन्छ for तपाईं or उहाँ.
 
 ### छ set: six basic person groups, positive and negative
 
@@ -224,18 +214,11 @@ pasal kata cha?
 
 Where is the shop?
 
-Practice focus: For location now: म → छु, हामी → छौं; respectful तपाईं/उहाँ → हुनुहुन्छ.
-
-
-Use उहाँ for he/she and उहाँहरू for they as the basic forms.
-
-Note the nasal first-person negatives होइनँ/छैनँ.
 
 ## Theme 3｜छ: is ~ (adjective / state)
 
-**Pattern and choice**
-Adjective + छ
-**पानी चिसो छ** (the water is cold)
+**What’s it like?**
+Describe a quality or say how someone feels right now.
 
 ### ① Start with one example
 
@@ -247,17 +230,15 @@ This flower is beautiful.
 
 ### ② Nepali grammar rules
 
-### 1. Adjective + छ
+### 1. Put the description before छ
 
-In **पानी चिसो छ** (the water is cold), चिसो describes coldness.
- A basic current description is **subject + adjective + छ-family verb**.
- Inflecting adjectives such as राम्रो and ठूलो also follow the agreement patterns in topic 23.
+In **यो फूल सुन्दर छ।**, सुन्दर (beautiful) tells us what the flower is like. A describing word like this is called an **adjective**. Try the same order with **पानी चिसो छ।** (The water is cold.)
 
-**आज मौसम राम्रो छ।** means “The weather is good today.” राम्रो means “good”. The sentence describes the weather as it is now.
+**आज मौसम राम्रो छ।** means “The weather is good today.” आज sets the time and राम्रो describes the weather.
 
-### 2. With I, use छु
+### 2. Change the person, keep व्यस्त
 
-व्यस्त stays the same. The ending tells you who is busy.
+Say “I’m busy”, then “We’re busy”. Listen for the change from **छु** to **छौं**. With उहाँ, the ending expresses respect even for one person.
 
 | Example | Meaning |
 | --- | --- |
@@ -265,31 +246,33 @@ In **पानी चिसो छ** (the water is cold), चिसो describes
 | हामी व्यस्त **छौं**। | We are busy. |
 | उहाँ व्यस्त **हुनुहुन्छ**। | They are busy. (one person, respectfully) |
 
-### 3. मलाई + sensation + लाग्नु: who feels it?
+### 3. Describe feelings, readiness and taste
 
-**मलाई (malāī) means “to me”**: लाई marks the person experiencing the sensation.
-Use **मलाई/हामीलाई/तपाईंलाई/उहाँलाई + sensation + लाग्छ**. Changing that person does not change लाग्छ to लाग्छु or लाग्नुहुन्छ in this construction.
-**म खुसी छु** (ma khusī chu, I am happy) is a different construction with म as the subject.
+**खुसी** means “happy”, **तयार** means “ready” and **पिरो** means “spicy”. Find the description in each sentence, then check the ending.
 
-| Form and reading | Meaning and use |
+| Nepali | Meaning |
 | --- | --- |
-| मलाई जाडो लाग्छ।<br>malāī jāḍo lāgcha | I feel cold. जाडो = cold. |
-| मलाई भोक लाग्यो।<br>malāī bhok lāgyo | I am hungry / I got hungry. भोक = hunger. This can announce hunger felt now. |
-| मलाई निद्रा लागेको छ।<br>malāī nidrā lāgeko cha | I am feeling sleepy. निद्रा = sleep/sleepiness. |
+| म अहिले खुसी छु। | I am happy now. |
+| उहाँ तयार हुनुहुन्छ। | They are ready (respectful, one person). |
+| यो खाना पिरो छैन। | This food is not spicy. |
 
-**लाग्छ → लाग्यो → लागेको छ** help distinguish a general feeling, a feeling that arose, and a resulting feeling now. Although लाग्यो is past in form, it can announce a present sensation such as becoming hungry.
-Negatives: **लाग्दैन (lāgdaina), लागेन (lāgena), लागेको छैन (lāgeko chaina)**.
+To say “I’m not busy”, change छु to **छैनँ** in **म व्यस्त छैनँ।** For one thing, as in the food example, use **छैन**.
 
-### छ set: six basic person groups, positive and negative
+**Check** How would you change “I’m busy” to “We’re busy”?
+**Answer** **हामी व्यस्त छौं।** Both the pronoun and the ending change.
 
-| Person and reading | Positive and reading | Negative and reading |
+Practice focus: Keep the description and match the ending to the person. म takes छु, हामी takes छौं and तपाईं or उहाँ takes हुनुहुन्छ.
+
+### Who is busy? Positive and negative forms
+
+| Subject | Busy | Not busy |
 | --- | --- | --- |
-| I<br>म / ma | छु / chu | छैनँ / chainã |
-| we<br>हामी / hāmī | छौं / chaũ | छैनौं / chainaũ |
-| you<br>तपाईं / tapāĩ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| you plural<br>तपाईंहरू / tapāĩharū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| he/she<br>उहाँ / uhā̃ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| they<br>उहाँहरू / uhā̃harū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
+| I<br>म / ma | व्यस्त **छु**<br>vyasta chu | व्यस्त **छैनँ**<br>vyasta chainã |
+| we<br>हामी / hāmī | व्यस्त **छौं**<br>vyasta chaũ | व्यस्त **छैनौं**<br>vyasta chainaũ |
+| you<br>तपाईं / tapāĩ | व्यस्त **हुनुहुन्छ**<br>vyasta hunuhuncha | व्यस्त **हुनुहुन्न**<br>vyasta hunuhunna |
+| you plural<br>तपाईंहरू / tapāĩharū | व्यस्त **हुनुहुन्छ**<br>vyasta hunuhuncha | व्यस्त **हुनुहुन्न**<br>vyasta hunuhunna |
+| he/she<br>उहाँ / uhā̃ | व्यस्त **हुनुहुन्छ**<br>vyasta hunuhuncha | व्यस्त **हुनुहुन्न**<br>vyasta hunuhunna |
+| they<br>उहाँहरू / uhā̃harū | व्यस्त **हुनुहुन्छ**<br>vyasta hunuhuncha | व्यस्त **हुनुहुन्न**<br>vyasta hunuhunna |
 
 ### A moment in Nepal｜Rain, clear skies and the seasons of Nepal
 
@@ -317,15 +300,11 @@ sancai chu.
 
 I am well.
 
-Practice focus: An adjective + the छ family describes a current state: I → छु, we → छौं, respectful subjects → हुनुहुन्छ.
-
-
-With a person as subject, choose the appropriate form of **छ**.
 
 ## Theme 4｜हुन्छ: becomes / generally is (habitual, change)
 
-**Pattern and choice**
-**आज चिसो छ** means “It’s cold today.” **जाडोमा चिसो हुन्छ** means “It gets cold in winter.” Use the second pattern for something that happens regularly.
+**Today or usually?**
+Distinguish what’s true now from what usually happens. Then describe a change.
 
 ### ① Start with one example
 
@@ -333,37 +312,42 @@ With a person as subject, choose the appropriate form of **छ**.
 
 jāḍomā ciso huncha
 
-It gets cold in winter.
+It’s cold in winter.
 
 ### ② Nepali grammar rules
 
-### 1. राम्रो छ and राम्रो हुन्छ: now, usually, or after a change
+### 1. Compare today with a typical winter
+
+English uses “is” in both “It’s cold today” and “It’s cold in winter”. In Nepali, **छ** describes today and **हुन्छ** describes the seasonal pattern. You can leave out the English weather word “it”.
 
 | Situation | Example and meaning |
 | --- | --- |
-| Now | आज यहाँको मौसम राम्रो छ।<br>The weather here is good today. |
-| A seasonal pattern | वसन्तमा यहाँको मौसम राम्रो हुन्छ।<br>The weather here is usually good in spring. |
-| A change for the better | अभ्यासले उच्चारण अझ राम्रो हुन्छ।<br>With practice, pronunciation gets better. |
+| Step outside and describe today | आज चिसो छ।<br>It’s cold today. **छ** describes today’s conditions. |
+| Explain winter weather to a visitor | जाडोमा चिसो हुन्छ।<br>It’s cold in winter. **हुन्छ** describes what usually happens in that season. |
+| Describe the season, then today | यहाँ जाडोमा चिसो हुन्छ। तर आज त्यति चिसो छैन।<br>It’s cold here in winter, but it’s not that cold today. **छैन** negates the description of today. |
 
-Both examples use **राम्रो हुन्छ**. वसन्तमा (“in spring”) points to a seasonal pattern. In the pronunciation example, अझ (“even more”) signals improvement.
+**आज यहाँको मौसम राम्रो छ।** (The weather here is nice today.)
+**वसन्तमा यहाँको मौसम राम्रो हुन्छ।** (The weather here is usually nice in spring.)
 
-### 2. Habitual location
+### 2. Say where you usually are
 
-Compare **म अहिले घरमा छु** (I am at home now) with **म बिहान घरमा हुन्छु** (I am usually at home in the morning). अहिले anchors now; बिहान can supply a recurring morning setting.
- I takes **हुन्छु**, we **हुन्छौं**, rather than invariant हुन्छ.
+**म अहिले घरमा छु।** (I’m at home now.)
+**म बिहान घरमा हुन्छु।** (I’m usually at home in the morning.)
 
-### 3. हुँदैन versus छैन
+Both sentences have घरमा. The change from **छु** to **हुन्छु** turns a report about now into a routine.
 
-Choose the negative ending according to whether you mean right now or as a rule.
+### 3. Make the same distinction in negatives
+
+Use **छैन** for what’s absent now and **हुँदैन** for what doesn’t usually happen. हल्ला means “noise”.
 
 | Example | Meaning |
 | --- | --- |
 | अहिले यहाँ हल्ला **छैन**। | It isn't noisy here now. |
 | बिहान यहाँ हल्ला **हुँदैन**। | It isn't usually noisy here in the morning. |
 
-### 4. भयो versus थियो
+### 4. Distinguish “was” from “got”
 
-थियो describes an earlier state. भयो marks a change. Compare the same water in both sentences. For a change of profession you can use बन्नु.
+**थियो** describes a past state. **भयो** can tell you that something changed. For becoming a doctor, the example uses बन्नु (to become).
 
 | Example | Meaning |
 | --- | --- |
@@ -371,9 +355,17 @@ Choose the negative ending according to whether you mean right now or as a rule.
 | पानी चिसो **भयो**। | The water got cold. |
 | उहाँ डाक्टर **बन्नुभयो**। | They became a doctor. (respectful) |
 
-### 5. When does an event start?
+**अभ्यासले उच्चारण अझ राम्रो हुन्छ।** (Pronunciation gets better with practice.) Here अझ राम्रो means “even better”, so हुन्छ describes a result.
 
-**काम कहिले शुरू हुन्छ?** means “When does work start?” **सुरु हुन्छ** means “starts”. Replace कहिले (“when”) with a time: **काम नौ बजे सुरु हुन्छ।** means “Work starts at nine.” सुरु is also written शुरू.
+### 5. Ask when an event happens
+
+**काम कहिले शुरू हुन्छ?** (When does work start?)
+**काम नौ बजे सुरु हुन्छ।** (Work starts at nine.) Replace कहिले with the time. शुरू and सुरु are spellings of the same word here.
+
+**Check** It’s usually quiet here in the morning. Which ending fits बिहान यहाँ हल्ला ___?
+**Answer** **हुँदैन**. You’re describing a regular pattern.
+
+Practice focus: For a regular pattern use हुन्छ. If it doesn’t usually happen, choose हुँदैन.
 
 ### हुन्छ set: six basic person groups, positive and negative
 
@@ -403,15 +395,11 @@ Okay; agreed.
 
 All right; okay.
 
-Practice focus: Use हुन्छ for recurring or general conditions; its negative is हुँदैन. Distinguish these from a state just now.
-
-
-Being cold now and getting cold in winter take different perspectives. भयो is one form used for a change that has happened.
 
 ## Theme 5｜Postpositions: place, participants and relationships
 
-**Pattern and choice**
-Add **मा** to **घर** (house) to get **घरमा** (at home). Look after the noun to see where, with whom, from where or how far someone goes.
+**Where, from where or with whom?**
+English puts “from” before “home”. Nepali puts बाट after घर. Learn to read the noun and its ending together.
 
 ### ① Start with one example
 
@@ -430,9 +418,9 @@ I live in a house.
 | घर**बाट**<br>gharbāṭa | from home |
 | बजार**सम्म**<br>bajārsamma | as far as the market |
 
-### 1. देखि and बाट: shared source meanings
+### 1. Choose a starting point
 
-देखि often marks the start of a span; बाट often identifies where something comes from. Both can mark a starting place.
+These markers are called postpositions because they follow the noun. Learn **देखि** with the start of a period or route, and **बाट** with the place someone comes from.
 
 | Example | Meaning |
 | --- | --- |
@@ -440,24 +428,27 @@ I live in a house.
 | म घर**देखि** विद्यालय**सम्म** हिँड्छु। | I walk from home to school. |
 | म नेपाल**बाट** आएँ। | I came from Nepal. |
 
-### 2. Choose by time or means
+Notice **बिहानदेखि** (since morning). English uses “I’ve been” for a stay that continues now. Nepali can use **छु** with the starting time.
 
-**बिहानदेखि काम गर्दै छु** (I have been working since morning) describes working since morning. **भोलिदेखि** starts tomorrow, so देखि need not mean continuation up to now. बाट also occurs with temporal starts; learn देखि as the basic starting-point pattern. **बसबाट जान्छु** (I go by bus) means go by bus.
- Replacing बाट with देखि does not preserve the transport meaning.
+### 2. Give a starting time or a range
 
-### 3. मा versus लाई: location or participant
+**भोलिदेखि** means “from tomorrow”. Add **सम्म** to show where or when a stretch ends. **नौ बजेदेखि पाँच बजेसम्म** means “from nine to five”. You may also hear बाट for the start of a route.
 
-**विद्यालयमा** marks a location; **शिक्षकलाई** marks a recipient or object. लाई can mark a specific personal object, but is not obligatory on every object: basic **किताब पढ्छु** (I read a book) has none.
- In **मलाई जाडो लाग्छ** (I feel cold), लाई marks the experiencer.
+### 3. Mark a place, a recipient or a feeling
 
-### 4. सँग versus को in possession
+Use **मा** for location, as in घरमा. For “I give a book to a friend”, say **म साथीलाई किताब दिन्छु।** The friend receives it, so add **लाई**. The book needs no marker here, just as in **किताब पढ्छु।** (I read a book.)
 
-**मसँग किताब छ** (I have a book) asserts possession/availability; **यो मेरो किताब हो** (this is my book) identifies ownership. सँग also marks company in **साथीसँग जान्छु** (I go with a friend).
- Select **को/की/का** by the following noun/construction, not the owner's gender: compare **मेरो छोरा** (my son) / **मेरी छोरी** (my daughter) / **मेरा साथीहरू** (my friends).
+**मलाई जाडो लाग्छ।** means “I feel cold.” In this expression, लाई marks the person who feels it. Learn **मलाई** as a unit.
 
-### 5. ले versus बाट: instrument and transport
+### 4. Two meanings of “with”
 
-ले can mark a tool, बाट a means of transport, and मा a location inside a vehicle. With a past transitive verb, ले can also mark the person acting.
+**मसँग किताब छ।** (I have a book.) The book is with me. To identify it as mine, say **यो मेरो किताब हो।** (This is my book.)
+
+**साथीसँग जान्छु।** (I go with a friend.) Here **सँग** tells you who comes along.
+
+### 5. A tool, a way to travel or a place?
+
+English uses “with” for a friend and a pen. A pen is a tool, so use **ले**. For a bus, decide whether you’re describing how you travel or where you are.
 
 | Example | Meaning |
 | --- | --- |
@@ -465,11 +456,16 @@ I live in a house.
 | म बस**बाट** जान्छु। | I go by bus. |
 | म बस**मा** छु। | I'm on the bus. |
 
-### 6. सम्म, तिर and attachment order
+### 6. Read the ending of the whole group
 
-**पाँच बजेसम्म** (until/by five o'clock, depending on the verb) means until five; **पाँच बजेतिर** (around five o'clock) around five. **घरमा** locates at home; **घरतिर** points towards home.
- Plural precedes the marker: **साथी + हरू + सँग**.
- Learn pronoun combinations **मलाई, मैले, मसँग, मेरो**, rather than mechanically stacking markers.
+**पाँच बजेसम्म** means “until five”. For an approximate time, say **पाँच बजेतिर** (around five). With a plural, add the marker last, as in साथी + हरू + सँग → **साथीहरूसँग** (with friends).
+
+For possession, look ahead to the noun. Compare **रामको किताब** (Ram’s book), **रामकी बहिनी** (Ram’s younger sister) and **रामका साथीहरू** (Ram’s friends). The owner stays the same.
+
+**Check** You’re calling from inside a bus. How do you say “I’m on the bus”?
+**Answer** **म बसमा छु।** You’re giving your location. बसबाट describes how you travel.
+
+Practice focus: Look for the starting point (बाट), end point (सम्म), companion (सँग) or location (मा).
 
 ### देखि/बाट: choose by construction
 
@@ -487,9 +483,6 @@ AI-generated scene illustration
 Terraces follow a hillside towards a cluster of homes. **Terraced fields make sloping land usable for farming**; the paths between them also lead to schools, shops and homes.
 
 Crops vary with altitude, water and season across the mountains, middle hills and southern Tarai plains. Mountain journeys connect many jobs too: guiding, lodging, cooking, carrying supplies and transport. Imagine the everyday lives within a landscape, as well as the view.
-
-Practice focus: बाट marks a source of movement, सम्म an endpoint, and मा a location. Attach each after the noun.
-Use सँग for an accompanying person, unlike endpoint सम्म or source बाट.
 
 
 ### Core forms
@@ -549,27 +542,14 @@ Use सँग for an accompanying person, unlike endpoint सम्म or source
 | विरुद्ध・विपरीत<br>viruddha / viparīt | against, contrary to; context determines use | नियमविरुद्ध / niyamviruddha |
 | मार्फत<br>mārphat | through, via; compare agent vs intermediary in 32 | साथीमार्फत / sāthīmārphat |
 
-मसँग कलम (a pen with me, part of a possession pattern) **छ** literally places a pen with me and means I have a pen.
+### Whose? To whom? Who did it?
 
-The possessor being I does not change **छ** to छु.
-
-In साथीसँग जान्छु (I go with a friend), सँग instead marks company.
-
-को/की/का agree with the following noun. मेरो, हाम्रो and तपाईंको mean my, our and your.
-
-Pronouns can change before case markers: म→मलाई/मैले, उहाँ→उहाँलाई/उहाँले, उहाँहरू→उहाँहरूलाई/उहाँहरूले.
-
-Distinguish म, मेरो, मलाई and मैले by their roles.
+Compare **मेरो** (my), **हाम्रो** (our) and **तपाईंको** (your). For “to me” use **मलाई**. For “I” in “I wrote the letter”, use **मैले**. See lesson 7 for the pronoun table and lesson 11 for ले.
 
 ## Theme 6｜Question words and how to ask
 
-**Five question words to start with**
-Choose what you want to ask and put the question word where the answer would go.
-**को**  ko  ·  who
-**के**  ke  ·  what
-**कहाँ**  kahā̃  ·  where
-**कहिले**  kahile  ·  when
-**कति**  kati  ·  how many, how much
+**Ask for the missing information**
+Decide what kind of answer you want and put the question word where the answer would go.
 
 ### ① Start with one example
 
@@ -581,15 +561,15 @@ What is this?
 
 ### ② Nepali grammar rules
 
-### 1. Question words stay in their role
+### 1. Turn a statement into a question
 
-Compare **उहाँ घरमा हुनुहुन्छ** (he/she is at home, respectful) → **उहाँ कहाँ हुनुहुन्छ** (where is he/she, respectful)?.
- A question word need not move to the front.
- In **कहाँबाट आउनुभयो?** (where did you come from, respectful), retain बाट; an answer such as नेपालबाट preserves the source relationship.
+**यो किताब हो।** (This is a book.) Replace किताब with **के** and you have **यो के हो?** (What is this?) The verb stays at the end.
 
-### 2. को, कसले, कसलाई and कसको
+For a place, use **कहाँ** (where). कहाँ replaces the whole place expression घरमा (at home). For “from where”, keep बाट. Answer **कहाँबाट आउनुभयो?** (Where did you come from?) with **नेपालबाट** (from Nepal).
 
-Choose the form of “who” by its role in the sentence. The possessive कसको also has the forms कसकी and कसका according to the noun that follows.
+### 2. Choose the right form of “who”
+
+English uses “who” in both “Who’s here?” and “Who cooked?” In the second question **कसले** asks who did the cooking. Use **कसलाई** for the person called and **कसको** for the owner of the book.
 
 | Example | Meaning |
 | --- | --- |
@@ -598,29 +578,35 @@ Choose the form of “who” by its role in the sentence. The possessive कस�
 | तपाईं **कसलाई** फोन गर्नुहुन्छ? | Whom do you call? |
 | यो **कसको** किताब हो? | Whose book is this? |
 
-### 3. कुन versus कस्तो versus कसरी
+### 3. Ask for a choice, a description or a method
 
-**कुन किताब?** (which book) selects which book; **कस्तो किताब?** (what kind of book) asks its type/quality. **कसरी जानुहुन्छ?** (how do you go, respectful) asks how someone goes. कस्तो has forms **कस्ती/कस्ता**; कुन does not have this gender/number alternation.
+**कुन किताब?** (Which book?) asks you to pick one. **कस्तो किताब?** (What kind of book?) asks you to describe it. You may see कस्ती or कस्ता depending on the noun.
 
-### 4. कति and कहिले: number, time, duration and cost
+**कसरी जानुहुन्छ?** (How do you get there?) asks about a method. Try answering **बसबाट** (by bus).
 
-**कति बजे?** (what time) asks clock time, **कति दिन?** (how many days) a number of days, **कहिले?** when. **कहिलेदेखि?/कहिलेसम्म?** ask starting/end points.
- Use **कति जना?** (how many people) for people and **कति वटा?** (how many items) for countable items.
+### 4. Distinguish time, duration and cost
 
-Ask about time or cost with **कति + a time or money word + लाग्छ?** In the answer, give a number and its unit.
+**कहिले** asks “when?” Use **कति बजे** for “at what time?” and **कति दिन** for “how many days?” To count people use **कति जना**, and for items use **कति वटा**.
+
+For a trip, **लाग्छ** can mean “takes” or “costs”. Listen for समय (time) or पैसा (money).
 
 | Question | Answer |
 | --- | --- |
 | कति समय लाग्छ?<br>How long does it take? | एक घण्टा लाग्छ।<br>It takes one hour. |
 | कति पैसा लाग्छ?<br>How much does it cost? | एक सय रुपैयाँ लाग्छ।<br>It costs one hundred rupees. |
 
-For time already spent, ask **कति समय लाग्यो?** (“How long did it take?”). Answer **एक घण्टा लाग्यो।** (“It took one hour.”).
+After the trip, use **लाग्यो**. **कति समय लाग्यो?** (How long did it take?) — **एक घण्टा लाग्यो।** (It took an hour.)
 
-### 5. Answering के and किन
+### 5. Ask “what”, “why” or a yes/no question
 
-**के खानुहुन्छ?** (what do you eat, respectful) requests a food; **किन खानुहुन्न?** (why do you not eat, respectful) requests a reason.
- Initial के in **के तपाईं खानुहुन्छ?** (do you eat, a yes/no question) instead introduces a yes/no question.
- Question formation retains the appropriate respectful verb.
+At a meal, **के खानुहुन्छ?** can ask “What would you like to eat?” To check whether someone will eat, try **के तपाईं खानुहुन्छ?** (Will you eat?) Context matters when के comes first.
+
+**किन खानुहुन्न?** (Why aren’t you eating?) asks for a reason. There’s no need to insert a separate word for English “do” or “does”.
+
+**Check** The answer is “tomorrow”. Would you ask with कहिले, कहाँ or किन?
+**Answer** **कहिले**. You want a time. कहाँ asks for a place and किन asks for a reason.
+
+Practice focus: Choose कहिले for a time, कहाँ for a place and किन for a reason.
 
 ### Heard in conversation｜तपाईंलाई नि? to return a question
 
@@ -639,8 +625,6 @@ I am well.
 tapāĩlāī ni?
 
 And you?
-
-Practice focus: Choose कहिले for time, कहाँ for place, and किन for a reason.
 
 
 ### Basic question words
@@ -661,8 +645,6 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 | कत्तिको・कति + adjective<br>kattiko / kati + adjective | to what extent |
 | कुनचाहिँ・कुन-कुन<br>kuncāhĩ / kun-kun | which one in particular, which ones |
 
-कस्तो asks for a quality and कुन a selection; they are not interchangeable.
-
 ### Questions with postpositions
 
 | Form and reading | Information requested |
@@ -679,8 +661,6 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 | कहाँबाट・कहाँसम्म・कहाँतिर<br>kahā̃bāṭa / kahā̃samma / kahā̃tira | from where, up to where, towards where |
 | कहिलेदेखि・कहिलेसम्म<br>kahiledekhi / kahilesamma | since when, until when |
 
-कसलाई, कसले and कसको are case forms related to who; कोसँग means with whom.
-
 ### Numbers, time and frequency
 
 | Form and reading | Information requested |
@@ -692,8 +672,6 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 | कति दिन・कति वर्ष<br>kati din / kati varṣa | how many days/years; also age |
 | कति पटक<br>kati paṭak | how many times |
 | कति टाढा<br>kati ṭāḍhā | how far away |
-
-कति जना (how many people) counts people, कति वटा (how many items) objects, कति बजे (what time) asks clock time, and कति पटक (how many times) counts occasions.
 
 ### को
 
@@ -872,6 +850,8 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 
 ### कति बजे (what time)・कति बज्यो (what time is it)
 
+Ask **अहिले कति बज्यो?** for the time now and **कति बजे जानुहुन्छ?** for the time someone will leave.
+
 | Role | Nepali and reading | Meaning |
 | --- | --- | --- |
 | Question | अहिले कति बज्यो?<br>ahile kati bajyo? | What time is it now? |
@@ -885,6 +865,8 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 | Answer | म एक घण्टा बस्छु।<br>ma ek ghaṇṭā baschu | I will stay for one hour. |
 
 ### कति दिन (how many days)・कति वर्ष (how many years; how old)
+
+To ask someone’s age, say **तपाईंको उमेर कति वर्ष भयो?** (How old are you?)
 
 | Role | Nepali and reading | Meaning |
 | --- | --- | --- |
@@ -912,18 +894,10 @@ Practice focus: Choose कहिले for time, कहाँ for place, and क
 | Question | तपाईं कुनचाहिँ लिनुहुन्छ?<br>tapāĩ kuncāhĩ linuhuncha? | Which one will you take? |
 | Answer | म यो लिन्छु।<br>ma yo linchu | I will take this one. |
 
-Compare कति बज्यो (what time is it)? (what time now) with कति बजे जानुहुन्छ (at what time do you go, respectful)? (at what time will you go).
-
-Age can be asked as तपाईंको उमेर कति वर्ष भयो (how old are you)?
-
-Forms such as भयो/आउनुभयो are past forms; see topic 11.
-
-At the beginning of a sentence, के can mark a yes/no question rather than ask what an object is.
-
 ## Theme 7｜Pronouns, familiarity, respect and verb agreement
 
-**Pattern and choice**
-To speak about someone respectfully, pair the pronoun with a respectful verb. **उहाँ** means “he” or “she” with respect, and **गर्नुहुन्छ** is the matching form of “does”.
+**Talking to someone or about them?**
+Choose a pronoun for the relationship, then match the verb to it.
 
 ### ① Start with one example
 
@@ -935,14 +909,13 @@ That person works.
 
 ### ② Nepali grammar rules
 
-### 1. Six basic person groups
+### 1. Talk to a teacher, then about the teacher
 
-Use **म, हामी, तपाईं, तपाईंहरू, उहाँ, उहाँहरू** as the basic set.
- Respectful तपाईं/उहाँ take **हुनुहुन्छ/गर्नुहुन्छ**; adding plural हरू does not change these honorific endings.
+Speaking to your teacher, say **तपाईं यहाँ काम गर्नुहुन्छ।** (You work here.) Speaking about the same teacher, say **उहाँ यहाँ काम गर्नुहुन्छ।** (They work here.) In both, काम गर्नु means “to work” and the ending shows respect.
 
-### 2. उ/ऊ versus उनी
+### 2. Refer to one person in three ways
 
-All three sentences can refer to one person. As the level of respect changes, both the pronoun and the ending change. उ is also written ऊ.
+Each row can refer to the same person. **ऊ** (also written उ), **उनी** and **उहाँ** differ in familiarity and respect. They don’t specify “he” or “she”.
 
 | Example | Meaning |
 | --- | --- |
@@ -950,21 +923,24 @@ All three sentences can refer to one person. As the level of respect changes, bo
 | **उनी** यहाँ **छन्**। | They're here. (some respect) |
 | **उहाँ** यहाँ **हुनुहुन्छ**। | That person is here. (respectful) |
 
-### 3. उनीहरू versus उहाँहरू
+Notice **उनी … छन्**. Although छन् can mark a plural, here it goes with one person. English singular “they” doesn’t tell you which level to choose.
 
-**उनीहरू** is plural and commonly takes **छन्/गर्छन्**.
- Respectful plural **उहाँहरू** takes **हुनुहुन्छ/गर्नुहुन्छ**.
- Translation as they does not encode which Nepali respect grade is intended.
+### 3. Talk about a group
 
-### 4. तँ, तिमी and तपाईं
+Add **हरू** to make the group explicit. **उनीहरू यहाँ छन्।** and **उहाँहरू यहाँ हुनुहुन्छ।** both mean “They’re here.” The second shows greater respect.
 
-Compare **तँ गर्छस्** (you do it, intimate/low respect) / **तिमी गर्छौ** (you do it, familiar) / **तपाईं गर्नुहुन्छ** (you do it, respectful). तँ is restricted to very close relationships and can offend; तिमी is familiar.
- Plural **तिमीहरू** still takes गर्छौ, not third-person गर्छन्.
+### 4. Choose a form of “you”
 
-### 5. Pronouns with case markers
+Use **तपाईं** with someone you’ve just met. With a friend you might say **तिमी यहाँ छौ।** (You’re here.) **तँ** can sound very intimate or rude. Wait until you know how people address one another.
 
-Learn **म→मैले/मलाई/मेरो**, **उ/ऊ→उसले/उसलाई/उसको**, **उनी→उनले/उनलाई/उनको**, and respectful **उहाँले/उहाँलाई/उहाँको**.
- Case-marked pronouns are not always formed by attaching a marker to the citation form unchanged.
+### 5. Follow the pronoun through a sentence
+
+Compare **म** (I), **मलाई** (to me), **मेरो** (my) and **मैले** (I, as in “I read the book yesterday”). Lesson 11 explains ले. With उहाँ the base stays visible in उहाँलाई, उहाँको and उहाँले.
+
+**Check** You’re talking about two teachers respectfully. Complete उहाँहरू यहाँ ___.
+**Answer** **हुनुहुन्छ**. हरू shows there’s more than one teacher. The verb still shows respect.
+
+Practice focus: Match the pronoun first. ऊ takes छ, उनी takes छन्, तिमी takes छौ and उहाँ takes हुनुहुन्छ.
 
 ### A moment in Nepal｜Dai and didi: warmth with a sense of respect
 
@@ -992,10 +968,8 @@ hajur?
 
 Pardon?
 
-Practice focus: Match respect level: ऊ → छ, उनी → छन्, तिमी → छौ, उहाँ → हुनुहुन्छ. Here उनी refers to one person.
 
-
-### उ, उनी and उहाँ distinguish respect, not male versus female
+### Familiar and respectful pronouns
 
 | Pronoun and reading | Register | Examples with **हो**/छ/action |
 | --- | --- | --- |
@@ -1006,9 +980,9 @@ Practice focus: Match respect level: ऊ → छ, उनी → छन्, त�
 | तिमी / timī | Familiar, not simply for social inferiors | हौ / hau; छौ / chau; गर्छौ / garchau |
 | तपाईं / tapāĩ | Respectful you | हुनुहुन्छ / hunuhuncha; गर्नुहुन्छ / garnuhuncha |
 
-Explicitly feminine verbs include छिन्, गर्छिन् and गइन्.
+You may hear feminine verb forms such as छिन् (is), गर्छिन् (does) and गइन् (went). The pronoun उनी by itself doesn’t specify gender.
 
-This does not make उनी a female-only pronoun. उनीहरू refers to they; उहाँहरू is respectful plural. तपाईंहरू is respectful plural you and retains respectful verb agreement.
+### To whom? Whose? Who did it?
 
 | Base | To/object | Possessive/agent |
 | --- | --- | --- |
@@ -1017,17 +991,17 @@ This does not make उनी a female-only pronoun. उनीहरू refers to
 | उनीहरू / unīharū | उनीहरूलाई / unīharūlāī | उनीहरूको / unīharūko; उनीहरूले / unīharūle |
 | म / ma | मलाई / malāī | मेरो / mero; मैले / maile |
 | हामी / hāmī | हामीलाई / hāmīlāī | हाम्रो / hāmro; हामीले / hāmīle |
+| तपाईं / tapāĩ | तपाईंलाई / tapāĩlāī | तपाईंको / tapāĩko; तपाईंले / tapāĩle |
+| उहाँ / uhā̃ | उहाँलाई / uhā̃lāī | उहाँको / uhā̃ko; उहाँले / uhā̃le |
 
-उ and ऊ here represent spellings of the same low-respect third-person pronoun. आफू refers back as self; आफ्नो means own.
+### Self and one’s own
 
-तँ is appropriate only in particular relationships.
-
-When unsure, use तपाईं and match it with a respectful verb form.
+**आफू** means “oneself”. Use **आफ्नो** for “one’s own”, as in **आफ्नो किताब** (one’s own book).
 
 ## Theme 8｜Action verbs: present (do ~)
 
-**Pattern and choice**
-**पढ्नु** means “to read”. When you say “I read”, use **पढ्छु**. Compare the dictionary form with the form you use for your own actions.
+**Talk about a routine**
+Use the last word to tell who reads, works or studies.
 
 ### ① Start with one example
 
@@ -1039,10 +1013,9 @@ I work.
 
 ### ② Nepali grammar rules
 
-### 1. Build the present form from the dictionary form
+### 1. Find the part of the verb that stays
 
-The **stem is the base to which endings attach**. Remove final नु from the dictionary form and compare the resulting complete forms below.
-A consonant-final stem is written with ्. Vowels and nasalization can change, so one spelling rule does not cover every verb.
+The dictionary lists **गर्नु** (to do). Remove नु to find the stem **गर्**, the part that takes an ending. Add छु to get **गर्छु** (I do). With काम (work), **म काम गर्छु।** means “I work”.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1051,24 +1024,35 @@ A consonant-final stem is written with ्. Vowels and nasalization can change, 
 | खानु → खान्छु／जानु → जान्छु<br>khānu → khānchu / jānu → jānchu | I eat / I go. Learn these vowel-stem forms as complete patterns. |
 | आउनु → आउँछु<br>āunu → āũchu | I come. ँ marks nasalization. |
 
-### 2. I, we and respectful forms
+Learn **खान्छु** (I eat), **जान्छु** (I go) and **पिउँछु** (I drink) as whole forms. Copying the spelling of गर्छु onto every verb won’t work.
 
-Compare **म पढ्छु** (I read/study) / **हामी पढ्छौं** (we read/study) / **तपाईं पढ्नुहुन्छ** (you read, respectful) / **उहाँहरू पढ्नुहुन्छ** (they read, respectful).
- Respectful forms contain **-नुहुन्छ**; do not append हुन्छ to a complete पढ्छु.
+### 2. Change “I” to “we” or “you”
 
-### 3. Objects and लाई
+**म पढ्छु।** (I read.)
+**हामी पढ्छौं।** (We read.)
+**तपाईं पढ्नुहुन्छ।** (You read.)
 
-**म किताब पढ्छु** (I read a book) has basic subject–object–verb order.
- An indefinite thing need not take लाई; a particular person as object can, as in **उहाँलाई भेट्छु** (I meet him/her, respectful object).
+English “read” looks the same in all three. In Nepali, listen for **छु**, **छौं** or the respectful **नुहुन्छ**. पढ्नु can also mean “to study”.
 
-### 4. Habitual versus progressive
+### 3. Put the object before the verb
 
-For the same activity, use the simple present for a habit and -दै with a form of छ for an action in progress.
+Build “I read a book” in the order “I – book – read”. **म किताब पढ्छु।** The book comes before पढ्छु.
+
+When meeting a person, use **लाई**. In **उहाँलाई भेट्छु।** (I meet them.), उहाँलाई is the person you meet. The ending छु tells you “I” even without म.
+
+### 4. A routine or an action in progress?
+
+Compare **हरेक दिन** (every day) with **अहिले** (now). The first sentence describes a habit. The second catches someone in the middle of reading.
 
 | Example | Meaning |
 | --- | --- |
 | म हरेक दिन किताब **पढ्छु**। | I read a book every day. |
 | म अहिले किताब **पढ्दै छु**। | I'm reading a book right now. |
+
+**Check** You read together every day. How do you change म किताब पढ्छु। to “We read a book”?
+**Answer** **हामी किताब पढ्छौं।** Change म to हामी and पढ्छु to पढ्छौं. किताब stays in the middle.
+
+Practice focus: Find who does the action. Compare पढ्छु for म, पढ्छौं for हामी and पढ्नुहुन्छ for तपाईं or उहाँ.
 
 ### A moment in Nepal｜Dal bhat: a meal that changes with each mouthful
 
@@ -1078,10 +1062,8 @@ Rice, lentil soup and colourful accompaniments arrive on a metal plate. **Dal is
 
 Combining a little at a time changes each mouthful. Eating with the right hand remains a living practice, alongside the use of spoons in different homes and settings. Ingredients vary by household, region and season: there is always another plate to discover.
 
-Practice focus: Present actions and routines agree with the subject: म → -छु, हामी → -छौं, respectful subjects → -नुहुन्छ.
 
-
-### A reference table for comparing personal forms
+### Who works?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1094,8 +1076,8 @@ Practice focus: Present actions and routines agree with the subject: म → -�
 
 ## Theme 9｜Present negative (don't ~)
 
-**Pattern and choice**
-**गर्छु** (I do) becomes **गर्दिनँ** (I don’t do). Compare **पढ्छु** (I read) with **पढ्दिनँ** (I don’t read) and look at the ending.
+**Say what you don’t do**
+Change the action word at the end to talk about a negative habit or plan.
 
 ### ① Start with one example
 
@@ -1103,60 +1085,60 @@ Practice focus: Present actions and routines agree with the subject: म → -�
 
 ma āja kām gardinã
 
-I do not work today.
+I’m not working today.
 
 ### ② Nepali grammar rules
 
-### 1. Ordinary negative stems
+### 1. Replace the ending
 
-Compare **गर्छु→गर्दिनँ / पढ्छु→पढ्दिनँ**, and with we **गर्दैनौं/पढ्दैनौं**.
- Habitual action negatives are not made by appending होइन or छैन to a complete affirmative verb.
+English adds “don’t” before “read”. Nepali changes **पढ्छु** to **पढ्दिनँ**. Say **म किताब पढ्दिनँ।** (I don’t read books.)
 
-### 2. Negatives with nasalization
+With हामी, change **पढ्छौं** to **पढ्दैनौं**. Compare **गर्छु → गर्दिनँ** (I do → I don’t do) and **गर्छौं → गर्दैनौं** (we do → we don’t do).
 
-Learn the nasalized shapes **खान्छु→खाँदिनँ / जान्छु→जाँदिनँ / आउँछु→आउँदिनँ**.
- Final nasalization in **गर्दिनँ** belongs to the first-person form, distinct from ordinary third-person गर्दैन.
+### 2. Listen for nasal vowels
 
-### 3. Respectful -नुहुन्न
+Say each pair aloud. **खान्छु → खाँदिनँ** (I eat → I don’t eat), **जान्छु → जाँदिनँ** (I go → I don’t go). The mark ँ tells you to let some air through your nose.
 
-Use **तपाईं गर्नुहुन्न** (you do not do it, respectful) / **उहाँ पढ्नुहुन्न** (he/she does not read, respectful) / **उहाँहरू जानुहुन्न** (they do not go, respectful).
- Respectful affirmative -नुहुन्छ contrasts with negative **-नुहुन्न**.
- Translating उहाँ as she does not license a lower-grade feminine verb.
+With “we”, use **खाँदैनौं** and **जाँदैनौं**. For “drink”, compare **पिउँदिनँ** (I don’t drink) and **पिउँदैनौं** (we don’t drink).
 
-### 4. गर्दिनँ versus गरिनँ: two different negatives
+### 3. Keep the respectful form
 
-Compare the **द in the present negative** with the past forms. First-person past negatives include -इनँ and -एनँ variants; the examples in this course also use गरिनँ.
+Change **पढ्नुहुन्छ** to **पढ्नुहुन्न**. **उहाँ किताब पढ्नुहुन्न।** means “They don’t read books” about one person you’re referring to respectfully. With तपाईं the same verb means “you don’t read”.
 
-| Form and reading | Meaning and use |
+### 4. A plan for today or a weekly routine?
+
+**आज** means “today” and **आइतबार** means “Sunday”. English can use “I’m not working” for today’s plan. In Nepali the simple negative is enough here.
+
+| Nepali | Meaning |
 | --- | --- |
-| म काम गर्दिनँ।<br>ma kām gardinã | I do not / will not work: present, habitual or intended non-action. |
-| मैले काम गरिनँ।／मैले काम गरेनँ।<br>maile kām garinã / maile kām garenã | I did not work: two first-person past negative forms. |
+| म आज काम गर्दिनँ। | I am not working today. |
+| हामी आइतबार स्कूल जाँदैनौं। | We do not go to school on Sundays. |
 
-### 5. कहिल्यै with negation
+### 5. Say “never”
 
-**म कहिल्यै चुरोट खाँदिनँ** (I never smoke) gives a never statement. कहिल्यै combines with a negative for never and can mean ever in a question; the word alone does not supply the entire negative meaning.
+**म कहिल्यै चुरोट खाँदिनँ।** (I never smoke.) The expression चुरोट खानु means “to smoke cigarettes”. Keep the negative ending with कहिल्यै to get the meaning “never”.
 
-Practice focus: Match a present negative to its subject: the -दिनँ family with म, -दैनौं with हामी, and -नुहुन्न for respect. Vowel-stem verbs also change within the stem.
+**Check** Which completes “We don’t read” — हामी पढ्दिनँ or हामी पढ्दैनौं?
+**Answer** **हामी पढ्दैनौं।** The ending agrees with हामी.
+
+Practice focus: Check the person before choosing a negative. Compare पढ्दिनँ (I), पढ्दैनौं (we) and पढ्नुहुन्न (respectful).
 
 
-### A reference table for comparing personal forms
+### Who isn’t working today?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
-| I | म आज काम गर्दिनँ।<br>ma āja kām gardinã | I do not work today. |
-| we | हामी आज काम गर्दैनौं।<br>hāmī āja kām gardainaũ | We do not work today. |
-| you | तपाईं आज काम गर्नुहुन्न।<br>tapāĩ āja kām garnuhunna | You do not work today. |
-| you plural | तपाईंहरू आज काम गर्नुहुन्न।<br>tapāĩharū āja kām garnuhunna | You do not work today. |
-| he/she | उहाँ आज काम गर्नुहुन्न।<br>uhā̃ āja kām garnuhunna | She does not work today. |
-| they | उहाँहरू आज काम गर्नुहुन्न।<br>uhā̃harū āja kām garnuhunna | They do not work today. |
-
-An action negative is different from छैन for nonexistence.
+| I | म आज काम गर्दिनँ।<br>ma āja kām gardinã | I am not working today. |
+| we | हामी आज काम गर्दैनौं।<br>hāmī āja kām gardainaũ | We are not working today. |
+| you | तपाईं आज काम गर्नुहुन्न।<br>tapāĩ āja kām garnuhunna | You are not working today. |
+| you plural | तपाईंहरू आज काम गर्नुहुन्न।<br>tapāĩharū āja kām garnuhunna | You are not working today. |
+| he/she | उहाँ आज काम गर्नुहुन्न।<br>uhā̃ āja kām garnuhunna | She is not working today. |
+| they | उहाँहरू आज काम गर्नुहुन्न।<br>uhā̃harū āja kām garnuhunna | They are not working today. |
 
 ## Theme 10｜Present progressive (~ing)
 
-**Pattern and choice**
-The -दै form and auxiliary
-**पढ्दै छु** (I am reading) / **गर्दै छु** (I am doing it) / **खाँदै छु** (I am eating) / **जाँदै छु** (I am going)
+**What’s happening right now?**
+Describe an action in progress, then say who’s doing it.
 
 ### ① Start with one example
 
@@ -1168,22 +1150,23 @@ I am working now.
 
 ### ② Nepali grammar rules
 
-### 1. The -दै form and auxiliary
+### 1. Build “I’m working”
 
-Compare **पढ्दै छु** (I am reading) / **गर्दै छु** (I am doing it) / **खाँदै छु** (I am eating) / **जाँदै छु** (I am going).
- A progressive combines the action form with a **छ-family auxiliary**.
- Spelling and nasalization depend on the stem; learn actual shapes such as पढ्दै and खाँदै.
+English puts “am” before “working”. Nepali puts the form of छ last. In **म अहिले काम गर्दैछु।**, अहिले means “now”, गर्दै shows the action in progress and छु goes with म.
 
-### 2. Agreement on the auxiliary
+You’ll see **गर्दै छु** written together as **गर्दैछु** too. Learn the action forms **गर्दै** (doing), **पढ्दै** (reading) and **खाँदै** (eating).
 
-**म पढ्दै छु** (I am reading) / **हामी पढ्दै छौं** (we are reading) / **उहाँ पढ्दै हुनुहुन्छ** (he/she is reading, respectful) share पढ्दै.
- The final auxiliary marks person/respect.
- Do not invent a progressive by mixing pieces of a finite present form.
+### 2. Keep पढ्दै and change the last word
 
-### 3. Separate the parts of -रहेको
+**म पढ्दै छु।** (I’m reading.)
+**हामी पढ्दै छौं।** (We’re reading.)
+**उहाँ पढ्दै हुनुहुन्छ।** (They’re reading, said respectfully about one person.)
 
-**गरि + रहेको + छु → गरिरहेको छु** (gari + raheko + chu → gariraheko chu, I am doing it).
-Separate the action, the ongoing form, and the personal auxiliary. Like **-दै + a छ form**, this can express an action in progress.
+Start with म even when you’re reading a book. **म किताब पढ्दै छु।** (I’m reading a book.) The action is still in progress.
+
+### 3. Recognize another way to say “I’m reading”
+
+You’ll also hear **पढिरहेको छु**. Look just before छु or छौं in these examples. That part can show gender or number.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1191,17 +1174,19 @@ Separate the action, the ongoing form, and the personal auxiliary. Like **-द�
 | म पढिरहेकी छु।<br>ma paḍhirahekī chu | I am reading, with feminine agreement for the speaker. |
 | हामी पढिरहेका छौं।<br>hāmī paḍhirahekā chaũ | We are reading: a plural example. |
 
-Usage varies, including whether feminine agreement is expressed in conversation. Recognize **रहेको/रहेकी/रहेका**, and also match छु/छौं to the subject.
+Usage varies. For your first conversations, try **पढ्दै छु**. You can use it regardless of your gender.
 
-### 4. Negative and past progressive
+### 4. Say the action isn’t happening now
 
-**पढ्दै छैनँ** (I am not reading) denies reading in progress; **पढ्दै थिएँ** (I was reading) locates it in the past.
- The auxiliary carries polarity/time while पढ्दै remains. **पढ्दिनँ** is instead a habitual/intentional negative.
+**म अहिले पढ्दै छैनँ।** (I’m not reading now.) Change छु to **छैनँ** and keep पढ्दै. For a habit, say **म बिहान पढ्दिनँ।** (I don’t read in the morning.)
 
-Practice focus: An ongoing action uses -दै/-तै plus the छ family, with the auxiliary agreeing with the subject.
+**Check** Finish “We’re reading now” — हामी अहिले पढ्दै ___.
+**Answer** **छौं**. पढ्दै tells you the action is in progress and छौं goes with हामी.
+
+Practice focus: The action in progress is given. Finish with छु for म, छौं for हामी or हुनुहुन्छ for तपाईं or उहाँ.
 
 
-### A reference table for comparing personal forms
+### Who’s working now?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1212,13 +1197,10 @@ Practice focus: An ongoing action uses -दै/-तै plus the छ family, with
 | he/she | उहाँ अहिले काम गर्दैहुनुहुन्छ।<br>uhā̃ ahile kām gardaihunuhuncha | She is working now. |
 | they | उहाँहरू अहिले काम गर्दैहुनुहुन्छ।<br>uhā̃harū ahile kām gardaihunuhuncha | They are working now. |
 
-Do not add ले merely because the action verb is transitive.
-
 ## Theme 11｜The ergative ले & the past (did ~)
 
-**Pattern and choice**
-Transitive past and ले
-**म पढ्छु** (I read/study)→**मैले पढेँ** (I read/studied, past)
+**What did you do yesterday?**
+English keeps “I” in “I worked” and “I went”. In Nepali, check which action you’re describing before you choose मैले or म.
 
 ### ① Start with one example
 
@@ -1230,38 +1212,48 @@ I worked yesterday.
 
 ### ② Nepali grammar rules
 
-### 1. Transitive past and ले
+### 1. Mark the person who did the work
 
-Compare **म पढ्छु** (I read/study)→**मैले पढेँ** (I read/studied, past).
- Completed transitive clauses mark the agent with ले; म becomes **मैले**.
- Other forms include **तपाईंले, उहाँले, हामीले**. ले does not mark the object in this construction.
+Compare **म काम गर्छु।** (I work.) and **मैले हिजो काम गरेँ।** (I worked yesterday.) हिजो tells you when. Both the first and last words change.
 
-### 2. Not every past needs ले
+**म हरेक दिन किताब पढ्छु।** (I read a book every day.)
+**मैले हिजो किताब पढेँ।** (I read a book yesterday.)
+English spells both verbs “read”, but the past sounds like “red”. In Nepali, listen for **पढ्छु → पढेँ**.
 
-**म गएँ** (I went) / **उहाँ आउनुभयो** (he/she came, respectful) use intransitive go/come.
- Contrast the object-taking **मैले किताब पढेँ** (I read the book, past).
- Past time by itself does not require changing every म to मैले.
+What did I read? किताब (a book) is the object. A verb that takes an object is called **transitive**. In this past pattern, **ले** marks who did it. This is the **ergative** marker. With म, the form is **मैले**. काम गर्नु follows this pattern too.
 
-### 3. Past stems and respect
+### 2. Say who went or came
 
-Learn **गर्नु→गरेँ / जानु→गएँ / आउनु→आएँ** and respectful **गर्नुभयो/जानुभयो/आउनुभयो**.
- Both उहाँ and उहाँहरू retain the honorific form rather than switching to गरिन् or गरे on the basis of translation.
+**म गएँ।** (I went.)
+**उहाँ आउनुभयो।** (They came.)
 
-### 4. Agreement and construction
+Going and coming describe movement. There’s no object receiving the action, so keep म or उहाँ. In **म घर गएँ।** (I went home.), घर is the destination.
 
-A ले-marked agent does not force one invariant ending.
- Compare first-person **मैले गरेँ** (I did it) and respectful **उहाँले गर्नुभयो** (he/she did it, respectful).
- Other third-person constructions can show agreement related to the object.
- Use the six basic person-group examples as the starting pattern.
+### 3. Recognize the past form
 
-### 5. Went or was there? गएँ and थिएँ
+Learn **जानु → गएँ** (to go → I went) as a pair, much like English “go → went”. Compare **आएँ** (I came) and **गरेँ** (I did).
 
-गएँ describes going home. थिएँ locates you there in the past. Add मा to घर for the location.
+For respectful speech, add **भयो** to the dictionary form. **जानु → जानुभयो** (went), **गर्नु → गर्नुभयो** (did).
+
+### 4. Who did something? Who felt something?
+
+To answer “Who read the book yesterday?”, choose the reader. **मैले** means “I”, **हामीले** means “we”, **तपाईंले** means “you” and **उहाँले** refers to someone respectfully. For example, **उहाँले हिजो किताब पढ्नुभयो।** (They read a book yesterday.)
+
+**मलाई भोक लाग्यो।** means “I got hungry.” भोक means “hunger”. This expression marks the person who felt it with **लाई**, just like the expression for feeling cold in lesson 5.
+
+### 5. Went home or was at home?
+
+Look for **मा** in the second example. It places you at home. Then listen for **गएँ** (went) or **थिएँ** (was).
 
 | Example | Meaning |
 | --- | --- |
 | म घर **गएँ**। | I went home. |
 | म घर**मा थिएँ**। | I was at home. |
+
+**Check** Tell a friend about yesterday. “I read a book. I went home.” Fill in both gaps. ___ किताब पढेँ। ___ घर गएँ।
+**Answer** **मैले** किताब पढेँ। **म** घर गएँ। Reading takes an object here. Going describes movement.
+
+Practice focus: Choose who performed the action. Use मैले for I, हामीले for we, तपाईंले for respectful you and उहाँले for the person you’re speaking about respectfully.
 
 ### A moment in Nepal｜Another helping, and the etiquette of sharing
 
@@ -1283,10 +1275,8 @@ khānā khānubhayo?
 
 Have you eaten?
 
-Practice focus: Completed transitive actions mark the agent with ले: म → मैले, हामी → हामीले, तपाईं → तपाईंले, उहाँ → उहाँले.
 
-
-### A reference table for comparing personal forms
+### Who worked yesterday?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1297,7 +1287,7 @@ Practice focus: Completed transitive actions mark the agent with ले: म →
 | he/she | उहाँले हिजो काम गर्नुभयो।<br>uhā̃le hijo kām garnubhayo | She worked yesterday. |
 | they | उहाँहरूले हिजो काम गर्नुभयो।<br>uhā̃harūle hijo kām garnubhayo | They worked yesterday. |
 
-### Past existence uses the थियो family
+### Who was at the market?
 
 | Person | Past form and reading | Meaning |
 | --- | --- | --- |
@@ -1310,8 +1300,8 @@ Practice focus: Completed transitive actions mark the agent with ले: म →
 
 ## Theme 12｜Past negative (didn't ~)
 
-**Pattern and choice**
-**म काम गर्दिनँ** means “I don’t work.” For yesterday, say **मैले हिजो काम गरिनँ** (I didn’t work yesterday). Compare the endings **गर्दिनँ** and **गरिनँ**.
+**Say what didn’t happen**
+Keep the sentence about yesterday and change the final verb to its negative form.
 
 ### ① Start with one example
 
@@ -1323,10 +1313,12 @@ I did not work yesterday.
 
 ### ② Nepali grammar rules
 
-### 1. Form the first-person past negative
+### 1. Hear the difference between “don’t” and “didn’t”
 
-**गरेँ → गरिनँ/गरेनँ** contrasts “I did” with “I did not”. Both गरिनँ, used in the examples, and गरेनँ occur as first-person past negatives.
-**गर्दिनँ** is present “I do not”. Notice the द.
+**म काम गर्दिनँ।** (I don’t work.)
+**मैले काम गरिनँ।** (I didn’t work.)
+
+Listen for the द sound in the present **गर्दिनँ**. In the past, **मैले काम गरिनँ।** and **मैले काम गरेनँ।** both mean “I didn’t work.” Start with गरिनँ for practice.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1334,27 +1326,36 @@ I did not work yesterday.
 | आएँ → आएनँ<br>āẽ → āenã | I came → I did not come. |
 | पढेँ → पढिनँ／पढेनँ<br>paḍhẽ → paḍhinã / paḍhenã | I read → I did not read. |
 
-### 2. Respectful past -नुभएन
+For “I didn’t read”, practise **पढिनँ**. The same pattern gives **लेखिनँ** (I didn’t write). For eating and drinking, learn **खाइनँ** and **पिइनँ**.
 
-Compare **गर्नुभयो→गर्नुभएन / जानुभयो→जानुभएन** with respectful subjects. **गर्नुहुन्न** is present negative; **गर्नुभएन** past negative.
- The हुन्न/भएन contrast changes the time reference.
+### 2. Say it respectfully
 
-### 3. ले in a denied event
+**उहाँले काम गर्नुभयो।** (They worked.)
+**उहाँले काम गर्नुभएन।** (They didn’t work.)
 
-A denied transitive event can retain **मैले**, as in **मैले किताब पढिनँ** (I did not read the book)**/पढेनँ**.
- Intransitive **म गएनँ** (I did not go) instead has म.
- Negation does not automatically remove every agent marker.
+Change **भयो** to **भएन**. Listen for the difference between **गर्नुहुन्न** (don’t do) and **गर्नुभएन** (didn’t do).
 
-### 4. थिएन versus गरेन
+### 3. Keep track of the reader
 
-**पानी थिएन** (there was no water) denies past existence; **पानी पिएनँ** (I did not drink water) denies drinking.
- Past absence with I uses **म थिइनँ** (I was not there); a respectful past-state negative can use **हुनुहुन्थेन**.
- These are not action negatives.
+**मैले किताब पढिनँ।** (I didn’t read the book.)
+**हामीले किताब पढेनौं।** (We didn’t read the book.)
+**तपाईंले किताब पढ्नुभएन।** (You didn’t read the book.)
 
-Practice focus: Compare past negatives: the first-person -इनँ family, plural -एनौं, and respectful -नुभएन.
+English “didn’t read” stays the same. Nepali changes the verb with the reader. Keep ले in all three. For “I didn’t go”, start with म just as you did for “I went” — **म गएनँ।**
+
+### 4. No water or no drink?
+
+**पानी थिएन।** (There was no water.) Change थियो to **थिएन** when something was absent.
+
+**पानी पिएनँ।** (I didn’t drink water.) This tells us what you didn’t do. There may have been a full glass on the table.
+
+**Check** How do you say “We didn’t read the book yesterday”? Complete हामीले हिजो किताब ___.
+**Answer** **पढेनौं**. Keep हामीले and use the past negative for “we”.
+
+Practice focus: Match the past negative to the person doing the action. Compare पढिनँ (I), पढेनौं (we) and पढ्नुभएन (respectful).
 
 
-### A reference table for comparing personal forms
+### Who didn’t work yesterday?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1365,7 +1366,7 @@ Practice focus: Compare past negatives: the first-person -इनँ family, plur
 | he/she | उहाँले हिजो काम गर्नुभएन।<br>uhā̃le hijo kām garnubhaena | She did not work yesterday. |
 | they | उहाँहरूले हिजो काम गर्नुभएन।<br>uhā̃harūle hijo kām garnubhaena | They did not work yesterday. |
 
-### Past existence uses the थियो family
+### Who wasn’t at the market?
 
 | Person | Past form and reading | Meaning |
 | --- | --- | --- |
@@ -1376,12 +1377,10 @@ Practice focus: Compare past negatives: the first-person -इनँ family, plur
 | he/she | उहाँ अस्ति बजारमा हुनुहुन्नथ्यो।<br>uhā̃ asti bajārmā hunuhunnathyo | She was not at the market the day before yesterday. |
 | they | उहाँहरू अस्ति बजारमा हुनुहुन्नथ्यो।<br>uhā̃harū asti bajārmā hunuhunnathyo | They were not at the market the day before yesterday. |
 
-The agent keeps ले in a negative completed transitive sentence.
-
 ## Theme 13｜Future (will ~)
 
-**Pattern and choice**
-Start with **पढ्नु** (to read). **पढ्नेछु** means “I will read”. Look for **-नेछु** when the speaker says what they will do.
+**Talk about tomorrow**
+Tell someone your plan and recognize two ways to express the future.
 
 ### ① Start with one example
 
@@ -1393,33 +1392,41 @@ I will read a book tomorrow.
 
 ### ② Nepali grammar rules
 
-### 1. Build the future form in -नेछ
+### 1. Put “will” at the end
 
-**गर्नु → गर् + ने + छु → गर्नेछु** (garnu → gar + ne + chu → garnechu) gives “I will do”.
-Plain forms combine -ने with a personal ending. Respectful forms use the different sequence **-नुहुनेछ**.
+English puts “will” before “read”. Nepali builds the future into the verb. In **म भोलि किताब पढ्नेछु।**, भोलि means “tomorrow” and **पढ्नेछु** means “I will read”. Start with पढ् and add ने + छु.
+
+Try the same change with गर्नु (do). Look at what replaces छु for “we”. The respectful form keeps the full dictionary form before हुनेछ.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | म गर्नेछु।<br>ma garnechu | I will do it. |
 | हामी गर्नेछौं।<br>hāmī garnechaũ | We will do it. |
-| उहाँ गर्नुहुनेछ।<br>uhā̃ garnuhunecha | That person will do it: respectful. |
+| उहाँ गर्नुहुनेछ।<br>uhā̃ garnuhunecha | They’ll do it. This is the respectful form for one person. |
 
-The Forms & words tab also compares everyday plans expressed with **भोलि + the present form**. Future time does not always require -नेछ.
+### 2. Change “will” to “won’t”
 
-### 2. Negative future
+**म जानेछु।** (I’ll go.) → **म जानेछैनँ।** (I won’t go.)
+**हामी जानेछैनौं।** (We won’t go.)
+**उहाँ जानुहुनेछैन।** (They won’t go, said respectfully.)
 
-Use **म जानेछैनँ** (I will not go) / **हामी जानेछैनौं** (we will not go) / **उहाँ जानुहुनेछैन** (he/she will not go, respectful).
- Compare present respectful negative **जानुहुन्न** with explicit future **जानुहुनेछैन**.
+Listen for **नेछैन** in the future. Compare **उहाँ जानुहुन्न।** (They don’t go.)
 
-### 3. जान्छु versus जानेछु
+### 3. Make a plan in conversation
 
-Both **भोलि जान्छु** (I will go tomorrow, a present-form plan) and **भोलि जानेछु** (I will go tomorrow, future form) can express tomorrow's action.
- The present is common for conversational plans; the future makes future reference explicit.
- A translated intention does not mandate only one tense form.
+**भोलि जान्छु।** (I’m going tomorrow.)
+**भोलि जानेछु।** (I’ll go tomorrow.)
 
-### 4. Distinguish -ने from -नेछ
+Both can describe a plan. भोलि makes the time clear, so the simple present works in conversation. English “I’m going tomorrow” doesn’t mean you’ve already set off.
 
-**जाने बस** (the bus that goes) is a bus that goes; **बस जानेछ** (the bus will go) is a future clause. -ने alone is not necessarily a complete future predicate: check whether it modifies a following noun.
+### 4. Listen past जाने
+
+**जाने बस** means “the bus that goes”. जाने describes the noun that follows. **बस जानेछ।** means “The bus will go.” Here the ending छ completes the future verb.
+
+**Check** How would you change “I will read” to “We will read”?
+**Answer** **हामी पढ्नेछौं।** Keep पढ्ने and change छु to छौं.
+
+Practice focus: For “will read”, choose पढ्नेछु for I, पढ्नेछौं for we and पढ्नुहुनेछ for a respectful subject.
 
 ### Heard in conversation｜पछि भेटौंला when parting
 
@@ -1432,8 +1439,6 @@ Both **भोलि जान्छु** (I will go tomorrow, a present-form pla
 pachi bheṭaũlā.
 
 See you later.
-
-Practice focus: Future forms agree with the subject: -नेछु for I, -नेछौं for we, -नुहुनेछ for respectful subjects.
 
 
 ### Everyday plans: भोलि + the present form
@@ -1449,9 +1454,8 @@ Practice focus: Future forms agree with the subject: -नेछु for I, -न�
 
 ## Theme 14｜Habitual past (used to ~)
 
-**Pattern and choice**
-गर्थें versus गरेँ
-**म पहिले यहाँ बस्थें** (I used to live here)
+**Describe a former routine**
+Use “used to” as a clue when you’re talking about a pattern in the past.
 
 ### ① Start with one example
 
@@ -1463,40 +1467,48 @@ I used to work here.
 
 ### ② Nepali grammar rules
 
-### 1. गर्थें versus गरेँ
+### 1. A regular job or one day’s work?
 
-Use different endings for a past habit and a single event, even with the same job and place.
+English “I worked here” could describe years or just one day. Look for **पहिले** (formerly) and **हिजो** (yesterday). Compare both the first and last words.
 
 | Example | Meaning |
 | --- | --- |
 | म पहिले यहाँ काम **गर्थें**। | I used to work here. |
 | मैले हिजो यहाँ काम **गरेँ**। | I worked here yesterday. |
 
-### 2. Stem and person
+For the routine, start with **म** and end with **गर्थें**. For the single completed action, use **मैले … गरेँ** as in lesson 11.
 
-Compare first-person **गर्थें**, we **गर्थ्यौं**, and respectful **गर्नुहुन्थ्यो**.
- Nasalization can also be written as in गर्थेँ.
- The ending -थ्यो is not invariant across all persons.
+### 2. Say who used to stay at home
 
-### 3. Negative habitual past
+**म पहिले घरमा बस्थें।** (I used to stay at home.) Start with the stem बस् from बस्नु and add थें.
 
-Compare **म गर्दिनथें** (I did not use to do it) / **हामी गर्दैनथ्यौं** (we did not use to do it) and respectful **गर्नुहुन्थेन**.
- Simple past **गरेनँ** denies a completed event, unlike a former habitual negative.
+For “we” use **हामी … बस्थ्यौं**. For respectful “you” use **तपाईं … बस्नुहुन्थ्यो**. With गर्नु, compare गर्थें, गर्थ्यौं and गर्नुहुन्थ्यो. You may also see गर्थें written गर्थेँ.
 
-### 4. Habitual versus past progressive
+### 3. Say what you didn’t use to do
 
-**पढ्थें** describes former reading habits; **पढ्दै थिएँ** (I was reading) describes reading in progress at a past point.
- Backgrounds such as **पहिले/****सानो छँदा** (when young/a child) support habitual readings, but the predicate still matters.
+**म पहिले यहाँ काम गर्दिनथें।** (I didn’t use to work here.) For “we”, use **गर्दैनथ्यौं**. For respectful “you”, use **गर्नुहुन्थेन**.
 
-### 5. Habitual versus थियो
+**मैले हिजो काम गरिनँ।** (I didn’t work yesterday.) This only tells us about yesterday.
 
-**यहाँ विद्यालय थियो** (there was a school here) describes a past state of existence. **उहाँ यहाँ आउनुहुन्थ्यो** (he/she used to come here, respectful) describes repeated visits.
- A past-state translation does not by itself select habitual action morphology.
+### 4. Was it a habit or was it happening then?
 
-Practice focus: Use the past habitual for former routines: बस्नु becomes बस्थें with म, बस्थ्यौं with हामी, and बस्नुहुन्थ्यो for respect.
+**म पहिले हरेक रात पढ्थें।** (I used to read every night.)
+**म त्यस बेला पढ्दै थिएँ।** (I was reading at that moment.)
+
+Imagine one evening when the phone rang. To say what you were doing when it rang, choose **पढ्दै थिएँ**.
+
+### 5. A past fact or a repeated visit?
+
+**यहाँ विद्यालय थियो।** (There used to be a school here.) This tells us what was there, so use **थियो**.
+**उहाँ यहाँ आउनुहुन्थ्यो।** (They used to come here.) The visits happened repeatedly.
+
+**Check** You and your family used to stay here. Complete हामी पहिले यहाँ ___.
+**Answer** **बस्थ्यौं**. The stay was a routine and the subject is “we”.
+
+Practice focus: For a former routine use बस्थें with म, बस्थ्यौं with हामी and बस्नुहुन्थ्यो with तपाईं or उहाँ.
 
 
-### A reference table for comparing personal forms
+### Who used to work here?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1507,13 +1519,10 @@ Practice focus: Use the past habitual for former routines: बस्नु becom
 | he/she | उहाँ पहिले यहाँ काम गर्नुहुन्थ्यो।<br>uhā̃ pahile yahā̃ kām garnuhunthyo | She used to work here. |
 | they | उहाँहरू पहिले यहाँ काम गर्नुहुन्थ्यो।<br>uhā̃harū pahile yahā̃ kām garnuhunthyo | They used to work here. |
 
-Do not automatically copy the ले marking of a single completed transitive event into a habitual past pattern.
-
 ## Theme 15｜Present perfect / experience (have done ~)
 
-**Pattern and choice**
-The -एको + छ pattern
-**गरेको छु** (I have done it) / **पढेको छु** (I have read it) / **गएको छु** (I have gone; I have been there)
+**Connect the past to now**
+Tell someone what you’ve already done or what you’ve experienced.
 
 ### ① Start with one example
 
@@ -1525,51 +1534,57 @@ I have done this work.
 
 ### ② Nepali grammar rules
 
-### 1. The -एको + छ pattern
+### 1. Report a result that matters now
 
-**गरेको छु** (I have done it) / **पढेको छु** (I have read it) / **गएको छु** (I have gone; I have been there) connect a completed action with a present result or experience.
- Compare simple completed **गरेँ** with the compound **गरेको छु** (I have done it).
+**मैले यो काम गरेँ।** (I did this work.)
+**मैले यो काम गरेको छु।** (I’ve done this work.)
 
-### 2. Respectful -नुभएको
+Use the second sentence when someone wants to know whether the work is done. English puts “have” first. Nepali puts the helping verb **छु** after **गरेको**, the form that shows completion. There’s no possession here.
 
-Compare **उहाँले पढ्नुभएको छ** (he/she has read it, respectful) / **उहाँ जानुभएको छ** (he/she has gone; has been there, respectful).
- Respect is marked in **-नुभएको**; the basic respectful perfect here ends in छ.
- This is not formed by inserting the finite present जानुहुन्छ.
+### 2. Speak about someone respectfully
 
-### 3. Agent marking
+**उहाँले किताब पढ्नुभएको छ।** (They’ve read the book.) Keep **पढ्नु**, add **भएको**, then finish with **छ**.
 
-**मैले किताब पढेको छु** (I have read the book) has a transitive agent; **म नेपाल गएको छु** (I have been to/gone to Nepal) has an intransitive subject.
- Compound completion preserves the distinction in subject marking.
+Compare **उहाँ जानुभएको छ।** (They’ve gone.) Respect is already marked in जानुभएको. The final word is छ.
 
-### 4. Experience and frequency
+### 3. Choose the first word by the action
 
-**पहिले, ****एक पटक** (once), **धेरै पटक** (many times) can specify experience/frequency. **नेपाल गएको छु** (I have been to/gone to Nepal) can express experience or a present-relevant result; it does not invariably assert that the speaker is currently in Nepal.
+**मैले यो काम गरेको छु।** (I’ve done this work.) Use मैले for the person who did the work.
+**म नेपाल गएको छु।** (I’ve been to Nepal.) For going, start with म.
+**मलाई निद्रा लागेको छ।** (I’m sleepy.) The feeling is expressed with मलाई. Natural English here uses “am”.
 
-### 5. Not yet and never
+### 4. Count your visits
 
-अझै with a negative means “not yet”; कहिल्यै with a negative means “never”. In both sentences the negative ending is a form of छैन.
+To say how often you’ve been somewhere, add **एक पटक** (once) or **दुई पटक** (twice). **म दुई पटक नेपाल गएको छु।** means “I’ve been to Nepal twice.” Context tells you whether गएको describes a journey or an experience.
+
+### 5. Distinguish “not yet” from “never”
+
+Imagine a film you plan to see. **अझै** with a negative means “not yet”. To cover your whole experience up to now, use **कहिल्यै** with a negative.
 
 | Example | Meaning |
 | --- | --- |
 | मैले यो फिल्म **अझै** हेरेको छैनँ। | I haven't seen this film yet. |
 | मैले यो फिल्म **कहिल्यै** हेरेको छैनँ। | I've never seen this film. |
 
-### 6. -एको, -एकी, -एका: what do they agree with?
+### 6. Check the last two words separately
 
-Start with **intransitive actions such as going and coming**. Gender and number can appear on the participle as well as on the final छु/छौं auxiliary.
+The completed form, called a participle, can vary with gender or number. Compare the two forms for “I” and look at the word that stays the same.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| म गएको छु।／म गएकी छु।<br>ma gaeko chu / ma gaekī chu | I have been/gone: basic and feminine forms. |
-| हामी गएका छौं।<br>hāmī gaekā chaũ | We have been/gone: a plural example. |
-| उहाँ जानुभएको छ।<br>uhā̃ jānubhaeko cha | That person has been/gone. Respect is expressed in नुभएको. |
+| म गएको छु।／म गएकी छु।<br>ma gaeko chu / ma gaekī chu | I’ve been there. The second example uses the feminine form. |
+| हामी गएका छौं।<br>hāmī gaekā chaũ | We’ve been there. Look for गएका before छौं. |
+| उहाँ जानुभएको छ।<br>uhā̃ jānubhaeko cha | They’ve gone. नुभएको shows respect for the person. |
 
-**With a ले-marked transitive agent, do not change the participle solely by counting people.** Agreement also involves the object/construction: compare **हामीले काम गरेको छौं** (hāmīle kām gareko chaũ, we have done the work).
+With a ले subject you may also see **हामीले काम गरेको छौं।** (We’ve done the work.) In the exercises, **पढेको छु** and **पढेकी छु** both mean “I’ve read”. The participle is given. The final छु stays the same for both speakers.
 
-Practice focus: for intransitive perfects, compare basic -एको, feminine -एकी and plural -एका, plus the final छ auxiliary. Respectful forms use -नुभएको. With ले-marked transitive agents, participle agreement also involves the object/construction; do not change it just by counting subjects.
+**Check** Complete “We’ve read the book” — हामीले किताब पढेका ___.
+**Answer** **छौं** goes with “we”. Compare **उहाँले किताब पढ्नुभएको छ।** for a respectful subject.
+
+Practice focus: The completed form is given. Choose छु for I, छौं for we and छ after respectful नुभएको.
 
 
-### A reference table for comparing personal forms
+### Who has done the work?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1582,9 +1597,8 @@ Practice focus: for intransitive perfects, compare basic -एको, feminine -�
 
 ## Theme 16｜Past perfect (had done ~)
 
-**Pattern and choice**
--एको + a past auxiliary
-**गरेको थिएँ** (I had done it) / **पढेको थिएँ** (I had read it) / **गएको थिएँ** (I had gone)
+**Look back from a past moment**
+Say what had already happened by the time something else happened.
 
 ### ① Start with one example
 
@@ -1596,30 +1610,33 @@ I had done this work.
 
 ### ② Nepali grammar rules
 
-### 1. -एको + a past auxiliary
+### 1. Move the reference point into the past
 
-**गरेको थिएँ** (I had done it) / **पढेको थिएँ** (I had read it) / **गएको थिएँ** (I had gone) describe prior completion relative to a past point.
- Compare present-relevant **गरेको छु** (I have done it) with past auxiliary **थिएँ**.
+Compare **मैले यो काम गरेको छु।** (I’ve done this work.) and **मैले यो काम गरेको थिएँ।** (I had done this work.)
 
-### 2. Marking the past reference point
+English changes “have” to “had”. Nepali keeps **गरेको** and changes the final **छु** to **थिएँ**.
 
-In **उहाँ आउँदा मैले काम सकेको थिएँ** (I had finished the work when he/she arrived), the work was finished before the arrival. **आउँदा** supplies the reference time; **सकेको थिएँ** (I had finished) gives prior completion.
- The morphology, not word order alone, expresses this relationship.
+### 2. Which event happened first?
 
-### 3. Personal and respectful forms
+**उहाँ आउँदा मैले काम सकेको थिएँ।** (When they arrived, I had finished the work.)
 
-Compare **म गएको थिएँ** (I had gone) / **हामी गएका थियौं** (we had gone) / **उहाँ जानुभएको थियो** (he/she had gone, respectful).
- Ordinary participles can also show agreement, as in एका.
- Learn respectful -**नुभएको थियो** (had done, part of a respectful perfect form), not invariant गएको थियो (had gone, basic third-person form) for every subject.
+The arrival comes first in the sentence. The work was finished first in real life. **आउँदा** sets the time and **सकेको थिएँ** looks back from it.
 
-### 4. Negative past auxiliaries
+### 3. Match the ending to the person
 
-**मैले काम सकेको थिइनँ** (I had not finished the work) denies completion by the past point; **सक्नुभएको थिएन** (had not finished, respectful) is respectful.
- A simple negative such as **सकिनँ** presents a different finite-event construction.
+English “had” stays the same for everyone. In Nepali compare **म गएको थिएँ** (I had gone), **हामी गएका थियौं** (we had gone) and **उहाँ जानुभएको थियो** (they had gone, respectfully).
 
-### 5. Compare progressive and habitual past
+In **उहाँले किताब पढ्नुभएको थियो।** (They had read the book.), the respectful part is already in पढ्नुभएको. Finish with **थियो**.
 
-Picture a moment in the past. Was the reading in progress, already complete, or a habit at that time?
+### 4. Say what hadn’t happened yet
+
+**मैले काम सकेको थिइनँ।** (I hadn’t finished the work.) Change **थिएँ** to **थिइनँ**. With “we”, use **थिएनौं**. After respectful नुभएको, use **थिएन**.
+
+For “by yesterday evening”, look for **हिजो बेलुकासम्म**. In the exercises, both **पढेको थिएँ** and **पढेकी थिएँ** mean “I had read”.
+
+### 5. Was reading, had read or used to read?
+
+Picture a book. Were you in the middle of it at that moment, had you finished it already, or was reading your nightly routine?
 
 | Example | Meaning |
 | --- | --- |
@@ -1627,10 +1644,13 @@ Picture a moment in the past. Was the reading in progress, already complete, or 
 | मैले त्यो किताब पहिले नै **पढेको थिएँ**। | I had already read that book. |
 | म पहिले हरेक रात किताब **पढ्थें**। | I used to read a book every night. |
 
-Practice focus: For completion before a past reference time, use a perfect form + the थियो family: I → थिएँ, we → थियौं, respectful -नुभएको → थियो.
+**Check** Which completes “We had read the book by yesterday evening” — हामीले हिजो बेलुकासम्म किताब पढेका ___?
+**Answer** **थियौं**. The past reference point calls for a past ending, and the readers are “we”.
+
+Practice focus: Look back from yesterday evening. Use थिएँ for I, थियौं for we and थियो after respectful नुभएको.
 
 
-### A reference table for comparing personal forms
+### Who had done the work?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1643,8 +1663,8 @@ Practice focus: For completion before a past reference time, use a perfect form 
 
 ## Theme 17｜Requests & commands (three politeness levels)
 
-**Pattern and choice**
-**बस्नु** means “to sit”. **बस्नुहोस्** means “please sit”. Use this ending to make a polite request.
+**Make a polite request**
+Ask someone to sit down, come over or do something for you.
 
 ### ① Start with one example
 
@@ -1656,27 +1676,26 @@ Please sit here.
 
 ### ② Nepali grammar rules
 
-### 1. Respectful requests in -नुहोस्
+### 1. Turn a dictionary form into a request
 
-Compare **बस्नु→बस्नुहोस् / गर्नु→गर्नुहोस् / हेर्नु→हेर्नुहोस्**.
- Respectful present **गर्नुहुन्छ** states an action; **गर्नुहोस्** requests it.
- These endings are not interchangeable.
+Start with **बस्नु** (sit) and add **होस्**. **यहाँ बस्नुहोस्।** means “Please sit here.” The ending makes the request polite even without a separate word for “please”.
 
-### 2. Common request verbs
+Compare **गर्नुहुन्छ** (you do) with **गर्नुहोस्** (please do). The first describes the listener. The second asks them to act.
 
-**दिनुहोस्** requests giving; **लिनुहोस्** taking; **आउनुहोस्** coming.
- Add a place/item: **यहाँ आउनुहोस्** (please come here) / **यो लिनुहोस्** (please take this).
- A separate word equivalent to please is not obligatory in every polite request.
+### 2. Choose the action you want
 
-### 3. -दिनु for an action done for someone
+**यहाँ आउनुहोस्।** (Please come here.)
+**यो लिनुहोस्।** (Please take this.)
 
-**लेखिदिनुहोस्/गरिदिनुहोस्** request an action for someone.
- Compare **लेख्नुहोस्** with **लेखि + दिनुहोस्**; the latter adds a benefactive sense. दिनु need not refer to giving a physical object.
+When handing someone a cup, use लिनुहोस्. When asking them to hand something to you, use **दिनुहोस्** (please give).
 
-### 4. Three levels of request: compare the whole ending
+### 3. Ask someone to do you a favour
 
-For “do”, compare these three forms. **Choose by your relationship; गर्नुहोस् is the beginner default with someone you do not know.**
-The lowest and familiar forms differ in their final vowel; notice the final ् in writing.
+**लेख्नुहोस्।** means “Please write.” **लेखिदिनुहोस्।** means “Please write it for me.” Here दिनु adds the idea of doing something for someone. You can use **गरिदिनुहोस्** for “Please do it for me.”
+
+### 4. Choose the level of familiarity
+
+English “do it” can sound friendly or abrupt depending on tone. In Nepali the form of the verb also matters. Start with the respectful form when you’re unsure.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1684,7 +1703,12 @@ The lowest and familiar forms differ in their final vowel; notice the final ् 
 | गर / gara | With तिमी: a familiar “do”. |
 | गर्नुहोस् / garnuhos | With तपाईं: respectful “please do”. |
 
-Final न in **गर न** (gara na, do it, please) adds an urging/requesting tone. Negative **नगर** (nagara, do not do it) places न before the verb.
+You’ll hear shorter forms in conversation. **एक कप चिया दिनुस् न।** means “Could I have a cup of tea, please?” The final न softens the request.
+
+**Check** You’re politely asking someone to open a door. Which form of खोल्नु do you need?
+**Answer** **खोल्नुहोस्**. Keep खोल्नु and add होस्.
+
+Practice focus: For a polite request, keep the dictionary form and add होस्. खोल्नु becomes खोल्नुहोस्.
 
 ### Heard in conversation｜Shortened polite दिनुस्
 
@@ -1698,14 +1722,11 @@ ek kap ciyā dinus na.
 
 A cup of tea, please.
 
-Practice focus: A polite request uses -नुहोस्. Distinguish it from descriptive -नुहुन्छ and first-person -छु.
-
 
 ## Theme 18｜Hortative / volitional (let's ~ / shall I ~)
 
-**Pattern and choice**
-First-person offers
-**म गरूँ** (shall I do it, an offer)? / **म जाऊँ** (shall I go, an offer)? / **म ल्याऊँ** (shall I bring it, an offer)?
+**Offer to help or suggest a plan**
+Decide whether you mean “Shall I?” or “Let’s”.
 
 ### ① Start with one example
 
@@ -1717,9 +1738,9 @@ May I sit here?
 
 ### ② Nepali grammar rules
 
-### 1. First-person offers
+### 1. Offer to act yourself
 
-To offer to do something yourself, use म with the offer form and a questioning tone.
+**म यहाँ बसूँ?** (May I sit here?) asks permission. In an offer, the same kind of ending can mean “Shall I …?” Look at who will perform each action.
 
 | Example | Meaning |
 | --- | --- |
@@ -1727,25 +1748,33 @@ To offer to do something yourself, use म with the offer form and a questioning
 | म पानी **ल्याऊँ**? | Shall I bring some water? |
 | म पहिले **बोलूँ**? | Shall I speak first? |
 
-### 2. -औं for shared suggestions
+### 2. Include the listener
 
-**गरौं / जाऔं / बसौं / खाऔं** propose shared action.
- Compare singular offer **जाऊँ** with plural suggestion **जाऔं**, rather than assuming the same ending for both.
+**म जाऊँ?** (Shall I go?)
+**ल, जाऔं।** (OK, let’s go.)
 
-### 3. Not an honorific request
+For a shared suggestion, listen for **औं**. Try **पढौं** (let’s read), **खाऔं** (let’s eat) and **पिऔं** (let’s drink). Compare **हामी पढ्छौं।** (We read.) The extra छ changes a suggestion into a statement here.
 
-**यहाँ बसौं** (let us sit here) proposes sitting here together; **यहाँ बस्नुहोस्** (please sit here) asks the listener to sit.
- This changes participants, not merely the degree of politeness.
+### 3. Who will sit down?
 
-### 4. न + suggestion versus request
+**यहाँ बसौं।** (Let’s sit here.) includes the speaker.
+**यहाँ बस्नुहोस्।** (Please sit here.) invites the other person to sit.
 
-**नजाऔं** means let's not go; **नजानुहोस्** asks someone not to go.
- Prefix न negates these proposal/request forms, while the following morphology identifies the participants.
+### 4. Suggest leaving something out
 
-### 5. Compare a future statement
+**आज नजाऔं।** (Let’s not go today.)
+**आज नजानुहोस्।** (Please don’t go today.)
 
-**म जानेछु** (I will go) states future action; **म जाऊँ?** (shall I go, an offer) offers it for consideration.
- Likewise **हामी जानेछौं** (we will go) states a plan, whereas **हामी जाऔं** (let us go) proposes one.
+Both start the verb with न. The ending tells you whether the speaker is included.
+
+### 5. A plan or an open question?
+
+**म जानेछु।** (I’ll go.) announces a decision. **म जाऊँ?** (Shall I go?) invites an answer. For a group, compare **हामी जानेछौं।** (We’ll go.) with **हामी जाऔं।** (Let’s go.)
+
+**Check** You want to study together. Choose पढौं or पढ्नुहोस्.
+**Answer** **पढौं** includes you. पढ्नुहोस् asks the listener to study.
+
+Practice focus: Include yourself in the invitation. Compare पढौं (let’s read), पढ्छौं (we read) and पढ्नुहोस् (please read).
 
 ### Heard in conversation｜ल as “Well then” or “Let’s”
 
@@ -1759,15 +1788,19 @@ la, jāaũ.
 
 Well then, let’s go.
 
-Practice focus: Use -औं for “let us”. Distinguish it from habitual “we” forms in -छौं and requests in -नुहोस्.
 
+### Who will open the door?
 
-A suggestion not to do something places न before the verb.
+| Nepali | Meaning |
+| --- | --- |
+| म ढोका खोलूँ? | Shall I open the door? |
+| ढोका खोलौं। | Let’s open the door. |
+| ढोका खोल्नुहोस्। | Please open the door. |
 
 ## Theme 19｜Prohibition (must not ~ / don't ~)
 
-**Pattern and choice**
-Put **न** before **हेर्नुहोस्** (please look) to make **नहेर्नुहोस्** (please don’t look).
+**Ask someone to stop**
+Make a negative request and recognize a rule on a sign.
 
 ### ① Start with one example
 
@@ -1779,33 +1812,38 @@ Please do not look down.
 
 ### ② Nepali grammar rules
 
-### 1. न + request form
+### 1. Put न before the action
 
-Prefix **न** to a request form: **नगर्नुहोस्, नजानुहोस्, नखानुहोस्**.
- Do not form a negative request by appending छैन to the affirmative imperative.
+Start with **हेर्नुहोस्** (please look). Add न at the front to get **नहेर्नुहोस्** (please don’t look). In **तल नहेर्नुहोस्।**, तल means “down”.
 
-### 2. Statement versus negative request
+Try **गर्नुहोस् → नगर्नुहोस्** (please don’t do it) and **खानुहोस् → नखानुहोस्** (please don’t eat). English “don’t” becomes part of the verb here.
 
-When describing what someone doesn't do, the negative is in the verb ending. To ask someone not to do something, put न at the beginning of the verb.
+### 2. Reporting a choice or making a request?
+
+Read the two endings aloud. **जानुहुन्न** tells you what someone doesn’t do. **नजानुहोस्** asks someone not to go.
 
 | Example | Meaning |
 | --- | --- |
 | उहाँ आज बाहिर **जानुहुन्न**। | They aren't going out today. (respectful) |
 | आज बाहिर **नजानुहोस्**। | Please don't go out today. |
 
-### 3. Negative न versus softening न
+### 3. Listen for the position of न
 
-**नबस्नुहोस्** means please do not sit.
- Sentence-final न in **बस्नुहोस् न** (please do sit down) softens or urges a request and is not negation.
- Position changes the function of न.
+**नजानुहोस्।** (Please don’t go.)
+**जानुहोस् न।** (Go ahead, please.)
 
-### 4. Prohibition as a rule: -नु हुँदैन
+At the front of the verb, न makes a negative request. As a separate word after the request, न can soften it. Moving it changes what you’re asking for.
 
-**Dictionary-form verb + हुँदैन (hũdaina)** states that an action is not allowed.
-**यहाँ धूम्रपान गर्नु हुँदैन।**
-yahā̃ dhūmrapān garnu hũdaina.
-Smoking is not allowed here.
-**नगर्नुहोस्** (nagarnuhos, please do not do it) directly addresses someone. **गर्नु हुँदैन** (garnu hũdaina) describes a prohibited action. In conversation, हुँदैन can shorten to **हुन्न** (hunna).
+### 4. Explain a rule
+
+**यहाँ धूम्रपान गर्नु हुँदैन।** (Smoking isn’t allowed here.) Use the dictionary form followed by **हुँदैन** to describe a prohibition.
+
+To address someone directly, say **यहाँ धूम्रपान नगर्नुहोस्।** (Please don’t smoke here.)
+
+**Check** A sign says “Please don’t open”. How do you change खोल्नुहोस्?
+**Answer** **नखोल्नुहोस्**. Put न before the whole request.
+
+Practice focus: Keep the polite ending and put न at the front. Even निभाउनुहोस् starts with an extra न in ननिभाउनुहोस्.
 
 ### Heard in conversation｜Initial न versus final न
 
@@ -1825,16 +1863,19 @@ jānuhos na.
 
 Please do go.
 
-Practice focus: A polite prohibition adds न before the request form: न…नुहोस्. Adding न reverses the meaning.
 
+### Three ways to talk about taking photos
 
-Keep a negative request separate from a prohibition with हुँदैन.
+| Nepali | Meaning |
+| --- | --- |
+| फोटो नखिच्नुहोस्। | Please don’t take photos. |
+| यहाँ फोटो खिच्नु हुँदैन। | Photography is forbidden here. |
+| फोटो खिच्नुहोस् न। | Go ahead and take a photo. |
 
 ## Theme 20｜Ability (can ~)
 
-**Pattern and choice**
-Infinitive -न + सक्नु
-**पढ्न सक्छु** (I can read) / **गर्न सक्छु** (I can do it) / **जान सक्छु** (I can go)
+**Say what you can do**
+English “can” has several meanings. Start with ability, then compare it with permission.
 
 ### ① Start with one example
 
@@ -1846,9 +1887,11 @@ I can speak Nepali.
 
 ### ② Nepali grammar rules
 
-### 1. Use the -न form before सक्नु
+### 1. Put the action before “can”
 
-Put **the action first, then the ability form for the person**. For the first verb, remove the final ु from the dictionary form to make the **-न form**. सक्नु (saknu) expresses ability.
+**म नेपाली बोल्छु।** (I speak Nepali.) → **म नेपाली बोल्न सक्छु।** (I can speak Nepali.)
+
+English puts “can” first. Nepali puts **सक्नु** after the action. Change the dictionary ending **नु** to **न**, as in बोल्नु → बोल्न. Then choose the form of सक्नु.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1856,15 +1899,16 @@ Put **the action first, then the ability form for the person**. For the first ve
 | बोल्नु → बोल्न सक्छु<br>bolnu → bolna sakchu | speak → I can speak. |
 | गर्नु → गर्न सक्छु<br>garnu → garna sakchu | do → I can do it. |
 
-### 2. Conjugate सक्नु
+### 2. Change the person who can do it
 
-Compare **म गर्न सक्छु** (I can do it) / **हामी गर्न सक्छौं** (we can do it) / **उहाँ गर्न सक्नुहुन्छ** (he/she can do it, respectful).
- Keep गर्न while conjugating the final सक्नु for person/respect; do not combine two finite presents such as गर्छु सक्छु (incorrect combination; use गर्न सक्छु for ability).
+**तपाईं नेपाली बोल्न सक्नुहुन्छ?** (Can you speak Nepali?)
+**उहाँहरू नेपाली बोल्न सक्नुहुन्छ।** (They can speak Nepali.)
 
-### 3. सक्छ is not universal: negatives and past forms
+English “can” stays the same for everyone. In Nepali, keep बोल्न and choose **सक्छु** for “I”, **सक्छौं** for “we” or **सक्नुहुन्छ** for respect.
 
-**सक्छ (sakcha)** is a plain third-person form, not a form for every subject. Use **सक्छु** for I, **सक्छौं** for we, and **सक्नुहुन्छ** for respectful subjects.
-Keep the first verb in its -न form when changing सक्नु for negation or tense.
+### 3. Could you do it this time?
+
+For a present limitation, use **सक्दिनँ**. For the outcome of a particular attempt, listen for **सकेँ** (managed to) or **सकिनँ** (couldn’t). Notice मैले in the two past examples.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1872,15 +1916,16 @@ Keep the first verb in its -न form when changing सक्नु for negation 
 | मैले पढ्न सकेँ।<br>maile paḍhna sakẽ | I was able to read / managed to read. |
 | मैले पढ्न सकिनँ।<br>maile paḍhna sakinã | I could not read. |
 
-Respectful forms: **सक्नुहुन्न/सक्नुभयो/सक्नुभएन** (saknuhunna / saknubhayo / saknubhaena). With a completed transitive action such as reading, म also becomes the agent form मैले.
+### 4. Know how or be able to?
 
-### 4. Ability versus learned know-how
+**नेपाली बोल्न सक्छु।** (I can speak Nepali.)
+**नेपाली बोल्न जान्छु।** (I know how to speak Nepali.)
 
-**नेपाली बोल्न सक्छु** (I can speak Nepali) expresses ability; **नेपाली बोल्न जान्छु** (I know how to speak Nepali) emphasizes learned know-how. जान्नु means know and जानु go; the same-looking finite जान्छु must be interpreted in its construction.
+The second sentence emphasizes a learned skill. Here जान्छु comes from **जान्नु** (know). In **घर जान्छु।** (I go home.), the same spelling comes from **जानु** (go).
 
-### 5. One action, four meanings: going
+### 5. What do you mean by “Can I go?”
 
-**Being able does not automatically mean being allowed.** Similar action forms can be followed by expressions with different functions.
+At the doctor’s office you might ask whether you’re physically able to go. At a meeting you might want permission to leave. Look for the word after जान or जानु to identify the meaning.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1889,23 +1934,22 @@ Respectful forms: **सक्नुहुन्न/सक्नुभयो/स�
 | जान मिल्छ?<br>jāna milcha? | May I go? Permission or whether it is acceptable. |
 | मलाई जान मन छ।<br>malāī jāna man cha | I want to go: desire. |
 
-**हुन सक्छ** (huna sakcha, may be) expresses possibility; see the construction in theme 31.
+### 6. Did you finish or manage to do it?
 
-### 6. सक्नु also means “finish”
-
-Compare **an action in -न + सक्नु, “be able”**, with **an object directly followed by सक्नु, “finish”**. सक्यो or सकेँ alone does not determine the meaning.
+With a noun such as काम, सकेँ can mean “finished”. With an action such as गर्न before it, सकेँ means “managed to”.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | मैले काम सकेँ।<br>maile kām sakẽ | I finished the work. काम is the direct object. |
 | मैले काम गर्न सकेँ।<br>maile kām garna sakẽ | I managed to do the work. गर्न supplies the action “do”. |
 
-**काम सकेको थिएँ** (kām sakeko thiẽ, had finished the work) in theme 16 uses the “finish” meaning.
+**Check** How would you say “We can read”?
+**Answer** **हामी पढ्न सक्छौं।** Keep the action पढ्न and choose सक्छौं for “we”.
 
-Practice focus: Ability uses a verb’s -न form + सक्नु. Match the auxiliary: सक्छु, सक्छौं, or respectful सक्नुहुन्छ.
+Practice focus: Keep the short action form. Match सक्छु to म, सक्छौं to हामी and सक्नुहुन्छ to तपाईं or उहाँ.
 
 
-### A reference table for comparing personal forms
+### Who can speak Nepali?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -1916,12 +1960,10 @@ Practice focus: Ability uses a verb’s -न form + सक्नु. Match the a
 | he/she | उहाँ नेपाली बोल्न सक्नुहुन्छ।<br>uhā̃ nepālī bolna saknuhuncha | She can speak Nepali. |
 | they | उहाँहरू नेपाली बोल्न सक्नुहुन्छ।<br>uhā̃harū nepālī bolna saknuhuncha | They can speak Nepali. |
 
-Negate सक्नु to say cannot.
-
 ## Theme 21｜Obligation & permission (must ~ / may ~)
 
-**Pattern and choice**
-**जानु** means “to go”. Add **पर्छ** to say **जानु पर्छ** (must go). **जानु पर्दैन** means “don’t have to go”.
+**Ask what’s required or allowed**
+Tell the difference between an obligation, a choice and a prohibition.
 
 ### ① Start with one example
 
@@ -1933,31 +1975,31 @@ I have to go to the office tomorrow.
 
 ### ② Nepali grammar rules
 
-### 1. पर्छ for necessity: keep -नु before it
+### 1. Say what someone has to do
 
-**पर्नु (parnu) → पर्छ (parcha)**. With a dictionary-form verb it expresses necessity.
-Use **the responsible person + लाई/ले + an action in -नु + पर्छ**. Start with the मलाई pattern used here. Changing मलाई to हामीलाई or उहाँलाई does not change पर्छ in this necessity construction.
+In **मैले भोलि अफिस जानु पर्छ।**, the last two words mean “have to go”. Start with the dictionary form **जानु** and add **पर्छ**. Here मैले identifies the person with the obligation, even though the trip is tomorrow.
+
+You can also mark that person with लाई. Watch what happens to पर्छ when the person changes.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | मलाई पढ्नु पर्छ।<br>malāī paḍhnu parcha | I need to study. पढ्नु keeps its dictionary form. |
-| उहाँलाई पढ्नु पर्छ।<br>uhā̃lāī paḍhnu parcha | That person needs to study. पर्छ stays the same despite the respectful experiencer. |
+| उहाँलाई पढ्नु पर्छ।<br>uhā̃lāī paḍhnu parcha | They need to study. उहाँलाई shows respect and पर्छ stays the same. |
 
-Compare **पढ्न सक्छु** (can read) with **पढ्नु पर्छ** (need to read): necessity keeps final ु. The joined spelling पढ्नुपर्छ is also used.
+For your own sentences, start with **पढ्नु पर्छ** (have to read), also written **पढ्नुपर्छ**. The shorter **पढ्न पर्छ** in the exercises carries the same meaning.
 
-### 2. पर्दैन versus हुँदैन
+### 2. “Don’t have to” or “mustn’t”?
 
-पर्दैन leaves the choice open: it's unnecessary. हुँदैन in a rule takes the choice away: it's forbidden.
+Your host says you’re free to leave. Use **पर्दैन** for “you don’t have to stay”. A guard tells you the building is closed. Use **हुँदैन** for “you mustn’t stay”.
 
 | Example | Meaning |
 | --- | --- |
 | आज यहाँ बस्नु **पर्दैन**। | You don't need to stay here today. |
 | आज यहाँ बस्नु **हुँदैन**। | You mustn't stay here today. |
 
-### 3. Permission हुन्छ versus respectful -नुहुन्छ
+### 3. Ask permission to sit
 
-One basic permission question uses **an action in -न + हुन्छ?**. Dictionary-form -नु + हुन्छ also occurs.
-The similar-looking **-नुहुन्छ** is a respectful present ending describing an action.
+Point to an empty chair and ask **यहाँ बस्न हुन्छ?** (May I sit here?) The first two questions ask permission. The third example tells you where someone lives.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1965,11 +2007,11 @@ The similar-looking **-नुहुन्छ** is a respectful present ending de
 | यहाँ बस्नु हुन्छ?<br>yahā̃ basnu huncha? | May I sit here? The permission construction with -नु. |
 | उहाँ यहाँ बस्नुहुन्छ।<br>uhā̃ yahā̃ basnuhuncha | That person lives here: respectful present. |
 
-For prohibition, learn **बस्नु हुँदैन** (basnu hũdaina, sitting is not allowed). Use the people and context as well as spacing to interpret the construction.
+In **उहाँ यहाँ बस्नुहुन्छ।**, बस्नुहुन्छ is one respectful verb. Listen for the person and the situation as well as the ending.
 
-### 4. पर्छ → पर्यो: a need arose
+### 4. Did you have to go?
 
-**पर्यो (paryo)** is a past form of पर्नु; you may also see the rendering **पर्‍यो**. Learn it as a member of the **पर्छ family**, not as a separate verb.
+**पर्यो** puts the need in the past. Compare a single occasion with a former routine.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1978,17 +2020,16 @@ For prohibition, learn **बस्नु हुँदैन** (basnu hũdaina, s
 | मलाई जानु परेन।<br>malāī jānu parena | I did not have to go: that occasion did not require it. |
 | मलाई जानु पर्दैनथ्यो।<br>malāī jānu pardainathyo | I did not need to go then: a past situation or habitual requirement. |
 
-**जानु परेन** says there was no need; it does not itself say whether the person went. **म गएनँ** (ma gaenã) reports “I did not go”.
+**जानु परेन** means “didn’t have to go”. It leaves open whether you went. **म गएनँ।** means “I didn’t go”.
 
-### 5. चाहिन्छ versus पर्छ
+### 5. Do you need a thing or an action?
 
-**मलाई पानी चाहिन्छ** (I need water) expresses need for water; **मलाई जानु पर्छ** (I need to go) need to perform an action. चाहिन्छ commonly takes a needed item/quantity; पर्छ combines with verbal -नु for obligation.
- Both can have मलाई as experiencer.
+**मलाई पानी चाहिन्छ।** (I need water.) Put the thing before चाहिन्छ.
+**मलाई पानी पिउनु पर्छ।** (I need to drink water.) Put the action before पर्छ.
 
-### 6. पाइन्छ and मिल्छ: asking what is allowed
+### 6. Ask about rules or practical arrangements
 
-**An action in -न + पाइन्छ/मिल्छ** can ask about permission. पाइन्छ concerns what is allowed or available; मिल्छ can concern acceptability, suitability or feasibility.
-These impersonal forms do not become first-person merely because I am asking.
+For “Is it allowed?”, try **पाइन्छ?** For “Would that work?”, try **मिल्छ?** Both can ask permission. Use the short action form ending in न.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -1996,17 +2037,24 @@ These impersonal forms do not become first-person merely because I am asking.
 | यहाँ बस्न मिल्छ?<br>yahā̃ basna milcha? | Is it OK to sit here? Asking whether it is acceptable. |
 | बस्न पाइँदैन／बस्न मिल्दैन<br>basna pāĩdaina / basna mildaina | Sitting is not allowed / not acceptable or feasible, depending on context. |
 
-Distinguish these from ability **सक्छु**. With a thing, पाइन्छ can mean availability: **यहाँ चिया पाइन्छ** (yahā̃ ciyā pāincha, tea is available here).
+**यहाँ फोटो खिच्न पाइन्छ।** (You may take photos here.) → **यहाँ फोटो खिच्न पाइँदैन।** (You may not take photos here.)
 
-### 7. Read पर्छ together with what precedes it
+With a thing instead of an action, **यहाँ चिया पाइन्छ।** means “You can get tea here.”
 
-**पर्छ does not always mean “must”.** Distinguish necessity, weather, price and liking by the preceding expression.
+### 7. Read what comes before पर्छ
+
+**पानी पर्छ।** (It rains.) → **पानी पर्यो।** (It rained.) Here पानी and पर्छ form a weather expression. Read the next two rows for prices and preferences.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | पानी पर्छ → पानी पर्यो<br>pānī parcha → pānī paryo | It rains → it rained. पानी refers to rain in this combination. |
 | यो कति पर्छ?<br>yo kati parcha? | How much does this cost? Asking a price. |
 | मलाई चिया मन पर्छ।<br>malāī ciyā man parcha | I like tea. Treat मन पर्छ as a unit. |
+
+**Check** The library allows you to stay, but you’re free to leave. Which means “You don’t have to stay” — बस्नु पर्दैन or बस्नु हुँदैन?
+**Answer** **बस्नु पर्दैन** leaves you a choice. बस्नु हुँदैन forbids staying.
+
+Practice focus: Choose पर्छ for a requirement, पाइन्छ for permission and पाइँदैन for a prohibition. पढ्न पर्छ here means the same as पढ्नु पर्छ.
 
 ### Heard in conversation｜पाइन्छ? for availability
 
@@ -2050,27 +2098,20 @@ ahile basna mildaina.
 
 Sitting here is not possible/allowed right now.
 
-Practice focus: After -न, पाइन्छ means allowed, पाइँदैन means not allowed, and पर्छ means must. These differ from ability with सक्नु.
 
+### Reading in the library
 
-In this obligation pattern, पर्छ does not change for the subject's person.
-
-### Four ways to talk about going
-
-Use **जानु** before **पर्छ** for necessity. Use **जान** before **मिल्छ?** to ask permission.
-
-| Form and reading | Meaning and use |
+| Nepali | Meaning |
 | --- | --- |
-| म जान सक्छु।<br>ma jāna sakchu | I can go: ability or practical possibility. |
-| जानु पर्छ।<br>jānu parcha | Going is necessary. Keep the dictionary form जानु before पर्छ. |
-| जान मिल्छ?<br>jāna milcha? | May I go? Permission or whether it is acceptable. |
-| मलाई जान मन छ।<br>malāī jāna man cha | I want to go: desire. |
+| यहाँ पढ्नु पर्छ। | You have to read here. |
+| यहाँ पढ्नु पर्दैन। | You don’t have to read here. |
+| यहाँ पढ्न पाइन्छ। | You’re allowed to read here. |
+| यहाँ पढ्न पाइँदैन। | You aren’t allowed to read here. |
 
 ## Theme 22｜Desire (want to ~)
 
-**Pattern and choice**
--न + चाहनु
-**म जान चाहन्छु** (I want to go) / **उहाँ जान चाहनुहुन्छ** (he/she wants to go, respectful)
+**Say what you’d like to do**
+Choose between a goal, a passing wish and a general preference.
 
 ### ① Start with one example
 
@@ -2082,15 +2123,16 @@ I want to go to Nepal.
 
 ### ② Nepali grammar rules
 
-### 1. -न + चाहनु
+### 1. State a goal with चाहन्छु
 
-Use **म जान चाहन्छु** (I want to go) / **उहाँ जान चाहनुहुन्छ** (he/she wants to go, respectful).
- The desired action is a -न infinitive; चाहनु agrees with the subject who wants it.
- Do not mix patterns as मलाई जान चाहन्छु (incorrect construction; use म जान चाहन्छु for wanting to go).
+**म नेपाल जान चाहन्छु।** (I want to go to Nepal.) English puts “want” before “to go”. Nepali puts **जान** before **चाहन्छु**.
 
-### 2. मन छ, मन लाग्छ and मन लाग्यो
+**म जान चाहन्छु।** (I want to go.) → **उहाँ जान चाहनुहुन्छ।** (They want to go.)
+**तपाईं नेपाल जान चाहनुहुन्छ?** (Do you want to go to Nepal?) Here the ending agrees with the person who wants to go.
 
-**Experiencer + लाई + action in -न + मन…**. मन (man) means mind/feeling. Use मलाई here, unlike subject म with चाहन्छु.
+### 2. Describe how you feel
+
+For “I feel like going”, start with **मलाई** and put **मन** after जान. Use मन छ for a wish, मन लाग्छ for feeling inclined and मन लाग्यो when the urge came over you.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -2099,12 +2141,11 @@ Use **म जान चाहन्छु** (I want to go) / **उहाँ ज�
 | मलाई जान मन लाग्यो।<br>malāī jāna man lāgyo | I felt like going / came to want to go. |
 | मलाई जान मन छैन।<br>malāī jāna man chaina | I do not want to go. I have no desire to go now. |
 
-Also compare **मन लाग्दैन** (man lāgdaina, do not feel like it) and **मन लागेन** (man lāgena, did not feel like it). Changing the experiencer to उहाँलाई leaves छ/लाग्छ unchanged in this construction.
+Change the person at the beginning. **हामीलाई जान मन छ।** means “We’d like to go.” The ending मन छ stays the same.
 
-### 3. मन पर्छ for liking, मन छ for wanting
+### 3. “I’d like tea” or “I like tea”?
 
-**मन पर्नु (man parnu) means to like or find pleasing**, whether the object is a thing or an activity.
-As a beginner, use **मन छ/मन लाग्छ for wanting or feeling like an action**, and **मन पर्छ for liking**.
+If someone offers you tea now, listen for **मन छ**. To describe what you enjoy in general, use **मन पर्छ**. After tasting this particular tea, use **मन पर्यो**.
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -2112,13 +2153,18 @@ As a beginner, use **मन छ/मन लाग्छ for wanting or feeling li
 | मलाई चिया पिउन मन छ।<br>malāī ciyā piuna man cha | I want to drink tea: a present desire. |
 | मलाई यो चिया मन पर्यो।<br>malāī yo ciyā man paryo | I liked this tea: a reaction after trying it. |
 
-Negatives: **मन पर्दैन/मन परेन** (man pardaina / man parena). Context can bring these meanings closer, but मन पर्छ is not a universal substitute for “want to now”.
+### 4. Decline an invitation
 
-### 4. Negating desire
+**म जान चाहन्नँ।** (I don’t want to go.)
+**मलाई जान मन छैन।** (I don’t feel like going.)
+**मलाई जान मन लाग्दैन।** (I don’t feel inclined to go.)
 
-Compare **म जान चाहन्नँ** (I do not want to go) with **मलाई जान मन लाग्दैन** (I do not feel like going).
- One negates चाहनु, the other लाग्नु.
- Preserve each construction's experiencer/subject marking when forming the negative.
+Match the negative to the pattern you started with. Respectful **उहाँहरू नेपाल जान चाहनुहुन्न।** means “They don’t want to go to Nepal.” For a general dislike, use **मन पर्दैन**.
+
+**Check** Complete “We’d like to read” — ___ पढ्न मन छ।
+**Answer** **हामीलाई**. The wish is expressed with मन छ, so the people who feel it take लाई.
+
+Practice focus: With मन छ choose the person who feels the wish. Use मलाई, हामीलाई, तपाईंलाई or उहाँलाई.
 
 ### A moment in Nepal｜Momo: the filling and sauce make a difference
 
@@ -2128,21 +2174,8 @@ A steamer opens and small pleated dumplings emerge through the steam. **Momo are
 
 Fillings, sauces and heat levels give each plate its character. A small question about what is inside, or how spicy the sauce is, can help you find a favourite. Waiting for that warm plate is part of the experience too.
 
-Practice focus: For a wish, use the experiencer + लाई, a verb in -न, and मन छ. मन छ stays the same when the person changes.
 
-
-### Four ways to talk about going
-
-**मलाई जान मन छ** expresses your wish. Compare it with what you can or must do.
-
-| Form and reading | Meaning and use |
-| --- | --- |
-| म जान सक्छु।<br>ma jāna sakchu | I can go: ability or practical possibility. |
-| जानु पर्छ।<br>jānu parcha | Going is necessary. Keep the dictionary form जानु before पर्छ. |
-| जान मिल्छ?<br>jāna milcha? | May I go? Permission or whether it is acceptable. |
-| मलाई जान मन छ।<br>malāī jāna man cha | I want to go: desire. |
-
-### A reference table for comparing personal forms
+### Who wants to go to Nepal?
 
 | Person | Form and reading | Meaning |
 | --- | --- | --- |
@@ -2153,12 +2186,10 @@ Practice focus: For a wish, use the experiencer + लाई, a verb in -न, and
 | he/she | उहाँ नेपाल जान चाहनुहुन्छ।<br>uhā̃ nepāl jāna cāhanuhuncha | She wants to go to Nepal. |
 | they | उहाँहरू नेपाल जान चाहनुहुन्न।<br>uhā̃harū nepāl jāna cāhanuhunna | They do not want to go to Nepal. |
 
-Distinguish मन पर्छ (like; find pleasing) from मन **छ** and मन लाग्छ (feel like doing).
-
 ## Theme 23｜Adjective agreement & position
 
-**Pattern and choice**
-Compare **सानो घर** (a small house), **सानी केटी** (a little girl) and **साना घरहरू** (small houses). Notice the three endings of “small”, **o, ī, ā**.
+**Describe a person or thing**
+English “small” stays the same in “a small bag” and “small bags”. Some Nepali adjectives change their endings.
 
 ### ① Start with one example
 
@@ -2170,24 +2201,14 @@ This is a good book.
 
 ### ② Nepali grammar rules
 
-### 1. Identify with हो; describe a quality with छ
+### 1. Name the thing or describe it
 
-**Adjective + noun + a हो form** identifies what something is.
-**यो राम्रो किताब हो।**
-yo rāmro kitāb ho.
-This is a good book.
+**यो राम्रो किताब हो।** (This is a good book.) राम्रो comes before किताब, as “good” comes before “book”.
+**यो किताब राम्रो छ।** (This book is good.) The description comes after the noun and before छ.
 
-**Noun + adjective + a छ form** describes its quality or state.
-**यो किताब राम्रो छ।**
-yo kitāb rāmro cha.
-This book is good.
+### 2. Listen for o, ī and ā
 
-The adjective राम्रो (good) is the same. Its role **before the noun किताब or as the final description** determines the choice of हो/छ.
-
-### 2. The ending pattern: o → ī / ā
-
-An **inflecting adjective such as राम्रो, ending in -ो (o)**, changes its ending to agree with the person or thing described.
-**-ी (ī) is feminine; -ा (ā) is the basic plural pattern.** Replace the final vowel sign rather than adding another word.
+Say **सानो झोला** (a small bag), **सानी केटी** (a little girl) and **साना झोलाहरू** (small bags). With adjectives like सानो and राम्रो, compare the basic ending **-ो** (o), feminine **-ी** (ī) and plural **-ा** (ā).
 
 | Form and reading | Meaning and use |
 | --- | --- |
@@ -2195,42 +2216,37 @@ An **inflecting adjective such as राम्रो, ending in -ो (o)**, chan
 | राम्री छोरी<br>rāmrī chorī | Feminine singular: a good daughter. राम्री ends in ी = ī. |
 | राम्रा किताबहरू<br>rāmrā kitābharū | Plural things: good books. राम्रा ends in ा = ā. |
 
-**सानो → सानी → साना** (sāno → sānī → sānā, small) follows the same pattern.
-Feminine agreement can also occur with a female plural, as in **राम्री केटीहरू** (rāmrī keṭīharū, pretty girls). Do not treat ā as an exceptionless plural ending.
-A noun ending alone does not identify gender: छोरा means son although it ends in आ.
+For a group of girls you may hear **राम्री केटीहरू** with the feminine ending. Use the three examples above as a starting point.
 
-### 3. Invariable adjectives
+### 3. Recognize adjectives that stay the same
 
-**सुन्दर, सफा, व्यस्त** do not follow the राम्रो alternation.
- Compare **सुन्दर घर** (a beautiful house) / **सुन्दर फूल** (a beautiful flower).
- Invariance of the adjective does not remove verb agreement: **म व्यस्त छु** (I am busy) / **हामी व्यस्त छौं** (we are busy).
+Keep **सुन्दर** in **सुन्दर घर** (a beautiful house) and **सुन्दर फूल** (a beautiful flower). **सफा** (clean) and **व्यस्त** (busy) also stay the same. In **हामी व्यस्त छौं।**, the verb shows the change to “we”.
 
-### 4. Related agreeing forms
+### 4. Look at what comes after “my”
 
-Compare **मेरो छोरा** (my son) / **मेरी छोरी** (my daughter) / **मेरा साथीहरू** (my friends), **कस्तो/कस्ती/कस्ता**, and **जस्तो/जस्ती/जस्ता**.
- Possession, interrogation and similarity also show agreement. मेरी is not selected because the possessor is female.
+**मेरो छोरा** (my son), **मेरी छोरी** (my daughter), **मेरा साथीहरू** (my friends). The speaker is the same. The next noun guides the choice of मेरो, मेरी or मेरा.
 
-### 5. An ā form does not always mean several people
+You’ll see the same pattern in **कस्तो, कस्ती, कस्ता** (what kind of) and **जस्तो, जस्ती, जस्ता** (like).
 
-**-ा (ā) can also occur in honorific agreement or an oblique form before a postposition.** Use the noun, numbers and context to determine how many people are meant.
+### 5. Can ā refer to just one person?
+
+Yes. You can hear ā for a respected person or before a noun carrying a marker such as ले. In the table, **एक जना** and **एउटा** both tell you there’s just one person.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| एक जना राम्रा शिक्षक<br>ek janā rāmrā śikṣak | One good teacher. एक जना means one person; the ā form is honorific here. |
-| एउटा सानो केटा → एउटा साना केटाले<br>euṭā sāno keṭā → euṭā sānā keṭāle | One small boy → that boy as a ले-marked agent. The ā form can occur while the referent remains singular. |
+| एक जना राम्रा शिक्षक<br>ek janā rāmrā śikṣak | One good teacher. एक जना signals one person. राम्रा shows respect here. |
+| एउटा सानो केटा → एउटा साना केटाले<br>euṭā sāno keṭā → euṭā sānā keṭāle | One little boy → the same boy doing something. Notice साना when केटा takes ले. |
 
-Learn the basic pattern first. Use this note to avoid automatically interpreting every ā form as plural.
+**Check** Which form of “small” fits यी ___ झोलाहरू (these small bags)?
+**Answer** **साना**. Both यी and हरू point to several bags.
 
-Practice focus: in these questions use basic सानो, feminine singular सानी and साना for plural things. Look at the noun being described.
-यी and -हरू mark plural; these questions pair them with साना and मेरा.
-केटी (girl) takes सानी. The core rules also explain feminine plurals and respectful forms.
+Practice focus: Look ahead to the noun. Compare सानो झोला, सानी केटी and साना झोलाहरू. यी points to more than one bag.
 
 
 ## Theme 24｜Adverbs & exclamations
 
-**Pattern and choice**
-Manner before the action
-**बिस्तारै बोल्नुहोस्** (please speak slowly) / **राम्ररी पढ्नुहोस्** (please read/study carefully)
+**Describe how often or how fast**
+Place the extra detail next to the action or word it changes.
 
 ### ① Start with one example
 
@@ -2242,29 +2258,27 @@ I walk slowly.
 
 ### ② Nepali grammar rules
 
-### 1. Manner before the action
+### 1. Say how someone moves
 
-**बिस्तारै बोल्नुहोस्** (please speak slowly) / **राम्ररी पढ्नुहोस्** (please read/study carefully) modify the action.
- Compare adjective **राम्रो** in राम्रो किताब (a good book) with adverb **राम्ररी** in राम्ररी पढ्नु (to read/study properly).
+English often puts “slowly” last. In **म बिस्तारै हिँड्छु।** (I walk slowly.), put **बिस्तारै** before हिँड्छु. Swap in **छिटो** for “quickly”. The adverb stays the same when the person changes.
 
-### 2. धेरै versus धेरै पटक (many times)
+### 2. A lot or many times?
 
-**धेरै पानी** (a lot of water) gives a large amount of water; **धेरै पढ्छु** (I read a lot) much reading; **धेरै पटक पढ्छु** (I read many times) many repetitions.
- The modified expression and presence of पटक distinguish amount from frequency.
+**धेरै पढ्छु।** (I study a lot.) says how much you study. **धेरै पटक पढ्छु।** (I read it many times.) counts repetitions. पटक means “time” in the sense of an occasion.
 
-### 3. अलि versus थोरै
+### 3. Make a small adjustment
 
-**अलि बिस्तारै** (a little more slowly) means a little more slowly; **थोरै पानी** (a little water) a small amount of water.
- Their uses overlap, but अलि is also common in softened requests such as **अलि हेर्नुहोस्** (please have a look).
+**अलि बिस्तारै बोल्नुस् न।** (Could you speak a little more slowly?) Use अलि to soften a request or adjust the degree.
 
-### 4. Frequency expressions
+For a small quantity, try **थोरै पानी** (a little water). English uses “a little” in both situations.
 
-**प्रायः** means usually, **सधैं** always, **कहिलेकाहीँ** sometimes.
- Compare **कहिलेकाहीँ जान्छु** (I sometimes go) with negative **कहिल्यै जाँदिनँ** (I never go). कहिल्यै receives its never reading in combination with negation.
+### 4. How often or once more?
 
-### 5. Scope of पनि and मात्र
+Use **सधैं** for “always”, **प्रायः** for “usually”, **कहिलेकाहीँ** for “sometimes” and **कहिल्यै … गर्दिनँ** for “I never do it”. **फेरि** means “again”, as in **फेरि पढ्नुहोस्।** (Please read it again.)
 
-पनि adds something; मात्र limits it. Put each immediately after the person or thing it applies to.
+### 5. Where do “also” and “only” belong?
+
+Imagine a friend is drinking tea. To say “Me too”, put **पनि** after म. If you already drink coffee and want to add tea, put पनि after चिया. **मात्र** limits the choice to the word before it.
 
 | Example | Meaning |
 | --- | --- |
@@ -2272,14 +2286,19 @@ I walk slowly.
 | म चिया **पनि** पिउँछु। | I drink tea as well as other things. |
 | म चिया **मात्र** पिउँछु। | I drink only tea. |
 
-### 6. कति can ask or exclaim
+### 6. Ask a question or express surprise
 
-**कति + adjective** can ask about degree or exclaim “how …!”. Context, intonation and punctuation distinguish them.
+English “How big …?” needs an answer, while “How lovely!” expresses a reaction. Both can start with **कति** in Nepali. Listen to the tone and look at the punctuation.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | कति राम्रो!<br>kati rāmro! | How lovely! No numerical answer is requested. |
 | यो कति ठूलो छ?<br>yo kati ṭhūlo cha? | How big is this? Asking about size. |
+
+**Check** You missed a word. Which asks someone to read it again — फेरि or बिस्तारै?
+**Answer** **फेरि** means “again”. बिस्तारै asks for a slower pace.
+
+Practice focus: Choose how or how often. बिस्तारै means slowly, छिटो means quickly and फेरि means again.
 
 ### Heard in conversation｜अलि as a softener
 
@@ -2292,16 +2311,19 @@ ali bistārai bolnus na.
 
 Could you speak a little more slowly, please?
 
-Practice focus: Adverbs describe manner or repetition: बिस्तारै slowly, छिटो quickly, फेरि again. They do not agree with the subject.
 
+### Change the way you ask someone to read
 
-कति can be used for an exclamation as well as a question.
+| Nepali | Meaning |
+| --- | --- |
+| बिस्तारै पढ्नुहोस्। | Please read slowly. |
+| छिटो पढ्नुहोस्। | Please read quickly. |
+| फेरि पढ्नुहोस्। | Please read it again. |
 
 ## Theme 25｜Comparison & superlative
 
-**Pattern and choice**
-भन्दा follows the standard
-**यो घर त्यो घरभन्दा ठूलो छ** (this house is bigger than that house)
+**Compare two things**
+Decide whether one is bigger, both are equally big or one is the biggest of all.
 
 ### ① Start with one example
 
@@ -2313,9 +2335,9 @@ This house is bigger than that house.
 
 ### ② Nepali grammar rules
 
-### 1. भन्दा follows the standard
+### 1. Build “bigger than” in Nepali order
 
-Attach भन्दा to the thing you compare against, then name the quality you're comparing.
+English adds “-er” to “big” and puts “than” before the second object. Nepali puts **भन्दा** after the object you’re comparing with. Keep **ठूलो** (big) unchanged.
 
 | Example | Meaning |
 | --- | --- |
@@ -2323,30 +2345,33 @@ Attach भन्दा to the thing you compare against, then name the quality y
 | चिया कफी**भन्दा** सस्तो छ। | Tea is cheaper than coffee. |
 | आज हिजो**भन्दा** चिसो छ। | It's colder today than yesterday. |
 
-### 2. अझ versus धेरै
+### 2. A stronger comparison or just emphasis?
 
-**अझ राम्रो** (better; still better) means better/still better; **धेरै राम्रो** (very good) very good. **धेरै ठूलो** (very big) alone need not compare two items explicitly; use a standard such as **Bभन्दा** when required.
+**अझ राम्रो** means “even better”. **धेरै राम्रो** means “very good”. When you see भन्दा, look back to find the other thing being compared.
 
-### 3. Superlative and comparison set
+### 3. Pick the biggest in a group
 
-**सबैभन्दा ठूलो** (the biggest) is biggest; **यीमध्ये** selects the set among these.
- In **यीमध्ये यो सबैभन्दा ठूलो छ** (this is the biggest of these), मध्ये establishes the group and सबैभन्दा the superlative.
+**यीमध्ये यो सबैभन्दा ठूलो छ।** (Of these, this one is the biggest.) **यीमध्ये** sets the group. **सबैभन्दा** compares one with all the others. The adjective still looks like “big”.
 
-### 4. जस्तो versus जस्तै
+### 4. Say that two things are alike
 
-**तपाईंजस्तो साथी** (a friend like you) is a friend like you. जस्तो also has **जस्ती/जस्ता** forms. **तपाईं जस्तै** (just like you) expresses similarity such as just like you.
- Compare complete noun/adverbial constructions, not isolated translations.
+**तपाईंजस्तो साथी** means “a friend like you”. जस्तो can change to जस्ती or जस्ता with the next noun. For a close resemblance, try **मेरो झोलाजस्तै** (just like my bag).
 
-### 5. जत्तिकै and जति: equality and amount
+### 5. Say “as big as”
 
-**Comparison standard + जत्तिकै + adjective** expresses “as … as”. **भन्दा** introduces a difference; **जत्तिकै** highlights equal degree.
+Two bags can be the same size even if they look different. In the first row **जत्तिकै** matches the size. In the second, **भन्दा** marks a difference.
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | यो झोला त्यो झोलाजत्तिकै ठूलो छ।<br>yo jholā tyo jholājattikai ṭhūlo cha | This bag is as big as that bag. |
 | यो झोला त्यो झोलाभन्दा ठूलो छ।<br>yo jholā tyo jholābhandā ṭhūlo cha | This bag is bigger than that bag. |
 
-**जति** concerns amount/degree, and **बराबर** (barābar) means equal. Theme 29 covers the paired **जति…त्यति** construction.
+When pointing, shorten “as big as that one” to **त्योजत्तिकै ठूलो**. You’ll also see **बराबर** for “equal” and **जति** for an amount or degree.
+
+**Check** The two bags are the same size. Choose त्योभन्दा or त्योजत्तिकै in यो झोला ___ ठूलो छ।
+**Answer** **त्योजत्तिकै** means “as … as that one”. ठूलो stays the same.
+
+Practice focus: Use भन्दा for a difference, जत्तिकै for an equal degree and सबैभन्दा for the highest degree in a group.
 
 ### A moment in Nepal｜The market scale connects fields with the city
 
@@ -2367,12 +2392,8 @@ ali kam garidinus na.
 
 Could you reduce the price a little, please?
 
-Practice focus: Attach भन्दा to the comparison standard for “than”. The adjective itself does not need a comparative ending.
-सबैभन्दा literally compares with all: “the most”. Distinguish it from अलि (a little) and धेरै (very).
-For equal degree use जत्तिकै: त्योजत्तिकै means “as … as that”, unlike भन्दा for a difference.
 
-
-### Related forms taught in this topic
+### Comparing size and degree
 
 | Form and reading | Meaning and use | Short construction |
 | --- | --- | --- |
@@ -2382,9 +2403,8 @@ For equal degree use जत्तिकै: त्योजत्तिकै me
 
 ## Theme 26｜Conjunctions (and / so / but)
 
-**Pattern and choice**
-र versus अनि
-**चिया र पानी** (tea and water)
+**Join two ideas**
+Decide whether the second part adds information, contrasts with the first or explains it.
 
 ### ① Start with one example
 
@@ -2396,42 +2416,49 @@ I like tea and coffee.
 
 ### ② Nepali grammar rules
 
-### 1. र versus अनि
+### 1. Join a list or tell a sequence
 
-र joins items and can also join clauses. अनि makes the order of actions explicit.
+In **मलाई चिया र कफी मन पर्छ।** (I like tea and coffee.), र joins two drinks. It can also join actions. Choose **अनि** when you want the listener to hear “and then”.
 
 | Example | Meaning |
 | --- | --- |
 | यहाँ किताब **र** कापी छन्। | There is a book and a notebook here. |
 | म घर जान्छु **अनि** सुत्छु। | I go home and then go to sleep. |
 
-### 2. तर versus पनि
+To keep a story going, ask **अनि के भयो?** (And then what happened?)
 
-**सानो छ तर राम्रो छ** (it is small but good) contrasts smallness with goodness. **सानो पनि छ** (it is also small) adds smallness as another property. तर links contrast; पनि adds the preceding element.
- Their positions and roles differ.
+### 2. Signal a contrast
 
-### 3. किनभने versus -एकोले
+**पानी पर्यो तर गएँ।** (It rained, but I went.) The rain makes the decision to go a little unexpected. Put **तर** between the two facts.
 
-**म गएनँ किनभने पानी पर्यो** (I did not go because it rained) introduces the reason after the main statement. **पानी परेकोले म गएनँ** (I did not go because it rained) places a **-एकोले** reason clause first.
- Do not attach ले directly to every finite simple-past verb.
+### 3. Give a reason in either order
 
-### 4. Give a cause with a noun and का कारण
+**म गएनँ किनभने पानी पर्यो।** (I didn’t go because it rained.)
+**पानी परेकोले म गएनँ।** (Because it rained, I didn’t go.)
 
-**वर्षाका कारण बाटो बन्द छ।** means “The road is closed because of the rain.” वर्षा is the noun “rain”. Use **का कारण** after a noun to give a cause. Compare **पानी परेकोले** (“because it rained”), which gives the cause as an event.
+English can move the whole “because” clause. In the second Nepali pattern, **परेकोले** (because it rained) ends the reason and links it to the result.
 
-### 5. Concession with भए पनि (even if/although it is)
+### 4. Give a reason with “because of”
 
-**पानी परे पनि जान्छु** (I will go even if it rains) concedes even if it rains. **पानी पर्यो तर गएँ** (it rained, but I went) contrasts two reported events.
- The first uses -**ए पनि** (even if/although, part of a linking pattern); the second uses तर. **का बाबजुद** (despite) follows a noun phrase for despite.
+**वर्षाका कारण बाटो बन्द छ।** (The road is closed because of the rain.) Put the noun वर्षा (rain) before **का कारण**. Compare the full statement पानी पर्यो (it rained) in the previous examples.
 
-### 6. किनभने or त्यसैले: what comes first?
+### 5. Keep a plan even if something happens
 
-Compare **result + किनभने + reason** with **reason + त्यसैले + result**. Swapping only the connector reverses the causal relation.
+**पानी परे पनि जान्छु।** (I’ll go even if it rains.) The rain is still a possibility. **परे पनि** tells you the plan won’t change. Compare the two known facts joined by तर above.
+
+### 6. Which comes next, the cause or the result?
+
+Start with staying home and explain why with **किनभने** (because). Start with the rain and introduce the result with **त्यसैले** (so).
 
 | Form and reading | Meaning and use |
 | --- | --- |
 | म घरमै बसेँ किनभने पानी पर्यो।<br>ma gharmai basẽ kinabhane pānī paryo | I stayed home because it rained. घरमै emphasizes at home. |
 | पानी पर्यो, त्यसैले म घरमै बसेँ।<br>pānī paryo, tyasaile ma gharmai basẽ | It rained, so I stayed home. |
+
+**Check** It rained, so I stayed home. Complete पानी पर्यो, ___ म घरमै बसेँ।
+**Answer** **त्यसैले**. The rain comes first and staying home is the result.
+
+Practice focus: Use र to add, तर to contrast, किनभने before a reason and त्यसैले before a result.
 
 ### A moment in Nepal｜Beyond the peaks: what supports everyday Nepal?
 
@@ -2458,12 +2485,8 @@ ani ke bhayo?
 
 What happened then?
 
-Practice focus: तर connects a contrast (“but”), unlike additive र (“and”) or reason-giving किनभने (“because”).
-र can connect actions and clauses as “and”, as well as connecting nouns.
-Use त्यसैले for reason → result (“so”), and किनभने when a reason follows a result (“because”).
 
-
-### Related forms taught in this topic
+### Joining ideas
 
 | Form and reading | Meaning and use | Short construction |
 | --- | --- | --- |
@@ -2472,13 +2495,10 @@ Use त्यसैले for reason → result (“so”), and किनभन�
 | का कारण・को कारणले・को वजहले<br>kā kāraṇ / ko kāraṇle / ko vajahle | because of | वर्षाका कारण / varṣākā kāraṇ |
 | का बाबजुद・हुँदाहुँदै<br>kā bābajud / hũdāhũdai | despite; the latter is verbal | वर्षाका बाबजुद / varṣākā bābajud |
 
-With पनि, also check what the word too applies to.
-
 ## Theme 27｜While ~ (-दै) / after ~ (-एपछि)
 
-**Pattern and choice**
--दै versus -दा
-**खाँदै बोल्नु** (to speak while eating)
+**Put two actions in time**
+Decide whether they overlap, follow each other or happen at a particular moment.
 
 ### ① Start with one example
 
@@ -2490,28 +2510,34 @@ I study while listening to music.
 
 ### ② Nepali grammar rules
 
-### 1. -दै versus -दा
+### 1. Do two things at once
 
-Use -दै for two actions done at the same time. Use -दा or -ँदा to set the time when another event happens.
+In **म संगीत सुन्दै पढ्छु।** (I study while listening to music.), **सुन्दै** gives the background activity. The main verb **पढ्छु** comes last and tells you who is studying.
+
+Compare **-दै** (while doing) with **-दा** (when). In the second example, arriving home sets the moment when the rain started.
 
 | Example | Meaning |
 | --- | --- |
 | म गीत **गाउँदै** हिँड्छु। | I walk along singing. |
 | म घर **पुग्दा** पानी पर्न थाल्यो। | It started to rain when I got home. |
 
-### 2. After versus at the time of
+### 2. Are you still drinking the tea?
 
-**पढेपछि** means after reading; **पढेको बेला** (at the time of reading) at the time of reading. **-एपछि** establishes completed succession.
- Do not retain the first-person finite past ending as in पढेँपछि.
+**चिया पिउँदै म किताब पढ्छु।** (I read while drinking tea.)
+**चिया पिएपछि म किताब पढ्छु।** (I read after drinking tea.)
 
-### 3. -नुअघि for before
+English uses “drinking” both times. In Nepali, **पिउँदै** means the actions overlap. With **पिएपछि**, the tea comes first and the reading follows.
 
-Compare **खानुअघि** before eating with **खाएपछि** after eating: the linking forms differ, **-नु** versus **-ए**.
- Noun combinations such as **खानाअघि/खानापछि** follow a different construction.
+### 3. Before and after a meal
 
-### 4. सम्म versus भित्र versus पछि
+**खानुअघि हात धुन्छु।** (I wash my hands before eating.)
+**खाएपछि दाँत माझ्छु।** (I brush my teeth after eating.)
 
-सम्म marks the end of a continuing activity, भित्र a time limit, and पछि a later point. Notice the unit after the number.
+For “before”, keep खानु and attach **अघि**. For “after”, use खाए + **पछि**. With पढ्नु, the pair is **पढ्नुअघि** and **पढेपछि**.
+
+### 4. Until two or in two hours?
+
+English “in two hours” can describe a deadline or a wait. Look for **सम्म** (until), **भित्र** (within) or **पछि** (after). बजे marks a clock time and घण्टा measures a duration.
 
 | Example | Meaning |
 | --- | --- |
@@ -2519,15 +2545,17 @@ Compare **खानुअघि** before eating with **खाएपछि** afte
 | म दुई घण्टा**भित्र** फर्कन्छु। | I'll be back within two hours. |
 | म दुई घण्टा**पछि** फर्कन्छु। | I'll be back in two hours' time. |
 
-### 5. बित्तिकै versus पछि
+### 5. How soon after arriving?
 
-**आउनेबित्तिकै** means immediately upon arrival; **आएपछि** after arrival. बित्तिकै emphasizes immediacy.
- See topic 29 for temporal **जब…तब/जहिले**, distinct from conditional भने.
+**आएपछि** (after arriving) allows a gap. **आउनेबित्तिकै** (as soon as someone arrives) tells you the next action follows immediately.
 
-Practice focus: -एपछि means after completing an action; -दै/-तै expresses simultaneous “while”. Choose by the timing of the actions.
+**Check** You finish your tea before opening the book. Choose पिउँदै or पिएपछि.
+**Answer** **पिएपछि**. Drinking is finished when reading starts.
+
+Practice focus: If the actions overlap, use पिउँदै. If drinking finishes first, use पिएपछि.
 
 
-### Related forms taught in this topic
+### Timing two actions
 
 | Form and reading | Meaning and use | Short construction |
 | --- | --- | --- |
@@ -2538,9 +2566,8 @@ Practice focus: -एपछि means after completing an action; -दै/-तै 
 
 ## Theme 28｜In order to ~ (-नको लागि)
 
-**Pattern and choice**
-Beneficiary: को/का लागि (for; for the benefit of)
-**छोराको लागि** (for the son) / **तपाईंका लागि** (for you)
+**Explain what you went somewhere to do**
+Distinguish your destination, your purpose and the person you’re doing it for.
 
 ### ① Start with one example
 
@@ -2552,39 +2579,45 @@ I go to the library to study.
 
 ### ② Nepali grammar rules
 
-### 1. Beneficiary: को/का लागि (for; for the benefit of)
+### 1. Separate the two meanings of “to”
 
-**छोराको लागि** (for the son) / **तपाईंका लागि** (for you) mark beneficiaries.
- The connecting को/का depends on the noun/honorific construction. **लाई** marks a recipient; **का लागि** (for; for the benefit of) forms a beneficiary/purpose phrase.
+In “I go **to the library** **to study**”, the first “to” points to a place. The second introduces a goal. In **म पढ्नको लागि पुस्तकालय जान्छु।**, पुस्तकालय is the destination and पढ्नको लागि gives the purpose.
 
-### 2. Action purpose: -नको लागि (in order to do, with a preceding verb base)
+Build it in two steps. **पढ्नु → पढ्न** gives the short action form. Add **को लागि** to get **पढ्नको लागि** (in order to study).
 
-Use **पढ्नको लागि** (in order to read/study) / **काम गर्नको लागि** (in order to work).
- The purpose infinitive is **पढ्न**, not unchanged पढ्नु. **पढाइका लागि** (for study) instead begins with the noun study; these are different constructions.
+### 2. Answer “What brings you here?”
 
-### 3. Bare purpose infinitive with motion
+**म नेपाली पढ्नको लागि यहाँ आएको हुँ।** (I’ve come here to study Nepali.) **यहाँ आएको हुँ** explains why you’re here. A woman speaking about herself may use **आएकी हुँ**.
 
-**म पढ्न जान्छु** (I go to study) uses **-न + motion verb** for a purpose. को लागि (for; in order to) is not obligatory here.
- The same infinitive in **पढ्न सक्छु** (I can read) instead complements ability, not motion.
+In English you might say “to study Nepali” for a course or “to read Nepali” for a reading task. **नेपाली पढ्नको लागि** can express either purpose.
 
-### 4. लागि, निम्ति and निमित्त
+### 3. Shorten the purpose with a verb of movement
 
-**तपाईंका लागि** (for you) / **तपाईंका निम्ति** (for you) both mean for you. निमित्त also occurs in formal writing.
- Learn each complete combination including the connecting form rather than swapping isolated translated words.
+**म पढ्न जान्छु।** (I go to study.) With जानु (go) or आउनु (come), the short action form can express the purpose by itself. Keep the goal before the movement verb.
 
-### 5. Purpose versus reason
+### 4. For someone or to someone?
 
-को लागि introduces what you came to do. A form ending in ले can give the reason something happened or didn't happen.
+**छोराको लागि किताब किनेँ।** (I bought a book for my son.)
+**छोरालाई किताब दिएँ।** (I gave the book to my son.)
+
+The first tells you who benefits. The second tells you who receives the book. For “for”, you may also see **का लागि**, **निम्ति** or **निमित्त**.
+
+### 5. A goal or a cause?
+
+Both answer “Why?” A goal tells you what someone hoped to do. A cause tells you what led to the decision. Compare **को लागि** with **-एकोले**.
 
 | Example | Meaning |
 | --- | --- |
 | म नेपाली पढ्न**को लागि** आएँ। | I came to study Nepali. |
 | पानी **परेकोले** म आइनँ। | I didn't come because it rained. |
 
-Practice focus: The verb ending -नको लागि expresses purpose (“in order to”), distinct from पछि (after) and अघि (before).
+**Check** Complete “I came here to study Nepali” — म नेपाली पढ्नको ___ यहाँ आएको हुँ।
+**Answer** **लागि** completes the expression of purpose पढ्नको लागि.
+
+Practice focus: To give a purpose, complete the expression पढ्नको लागि (in order to study).
 
 
-### Related forms taught in this topic
+### Expressing purpose
 
 | Form and reading | Meaning and use | Short construction |
 | --- | --- | --- |
@@ -2594,9 +2627,8 @@ Practice focus: The verb ending -नको लागि expresses purpose (“in
 
 ## Theme 29｜Relative expressions: people, things, place and time
 
-**Pattern and choice**
--ने versus -एको noun modifiers
-**बस्ने मान्छे** (the person who lives/sits, depending on context)
+**Identify which person, thing or place you mean**
+Learn where to put the words that English introduces with “who”, “that” or “where”.
 
 ### ① Start with one example
 
@@ -2608,35 +2640,39 @@ The person who lives here is my friend.
 
 ### ② Nepali grammar rules
 
-### 1. -ने versus -एको noun modifiers
+### 1. Move the description before “person”
 
-**बस्ने मान्छे** (the person who lives/sits, depending on context) describes someone who lives; **आएको मान्छे** (the person who came) someone who came. **-ने** often marks habitual/prospective function, **-एको** completion. जाने in **जाने बस** (the bus that goes) modifies बस; it is not the future predicate जानेछ.
+English starts with “the person” and adds “who lives here”. Nepali gives you **यहाँ बस्ने** (living here) first, then **मान्छे** (person). **यहाँ बस्ने मान्छे मेरो साथी हो।** means “The person who lives here is my friend.”
 
-To identify someone by an action in progress, say **पढिरहेको मान्छे** (“the person who is reading”). Compare **मान्छे पढिरहेको छ।** (“The person is reading.”). In the noun phrase, पढिरहेको comes before मान्छे and the final छ drops out.
+Compare **मान्छे पढिरहेको छ।** (The person is reading.) with **पढिरहेको मान्छे** (the person who is reading). Move the description before the noun and leave out the final छ. **पढ्ने मान्छे** can describe someone who reads regularly.
 
-### 2. Subjects and respect inside modifiers
+### 2. Put the reader inside the description
 
-Compare **म पढ्ने किताब** (the book I read) with **मैले पढेको किताब** (the book I read, completed); a completed transitive modifier can still mark its agent.
- Respectful modifiers include **उहाँले पढ्नुभएको किताब** (the book he/she has read, respectful) and non-completed **उहाँ पढ्नुहुने किताब** (the book he/she reads, respectful).
+**म पढ्ने किताब** (the book I read regularly)
+**मैले पढेको किताब** (the book I’ve read)
 
-### 3. Choose the relative and matching forms separately
+Both end in किताब. The completed action changes म to मैले and पढ्ने to पढेको. For a respected reader, compare **उहाँ पढ्नुहुने किताब** with **उहाँले पढ्नुभएको किताब**.
 
-**जो refers to a person; जसले marks a relative agent; जसलाई marks a relative recipient/experiencer.** The same person can have different roles in the two clauses.
+### 3. Follow the same person through two clauses
+
+**जो यहाँ बस्नुहुन्छ, उहाँ मेरो साथी हुनुहुन्छ।** (The person who lives here is my friend.) Nepali points to the person twice, first with जो and then with उहाँ. English usually mentions the person only once.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| जसले यो लेख्नुभयो, उहाँ मेरो साथी हुनुहुन्छ।<br>jasle yo lekhnubhayo, uhā̃ mero sāthī hunuhuncha | The person who wrote this is my friend. जसले marks the writer in the first clause; उहाँ is the identifying subject in the second. |
+| जसले यो लेख्नुभयो, उहाँ मेरो साथी हुनुहुन्छ।<br>jasle yo lekhnubhayo, uhā̃ mero sāthī hunuhuncha | The person who wrote this is my friend. जसले points to the writer. उहाँ refers back to that person. |
 | जसलाई पानी चाहिन्छ, उहाँलाई दिनुहोस्।<br>jaslāī pānī cāhincha, uhā̃lāī dinuhos | Give it to the person who needs water. The first clause has an experiencer, the second a recipient: both use लाई. |
 
-### 4. जुन and जे with their correlates
+Choose the form for each job separately. **जसले मेहनत गर्नुहुन्छ, उहाँले सिक्नुहुन्छ।** (Whoever works hard learns.) In **जसको किताब हो, उहाँलाई दिनुहोस्।** (Give it to the person whose book it is.), जसको marks the owner and उहाँलाई marks the recipient.
 
-**जुन किताब** (the book which…, a relative expression)**…त्यो** selects a particular book; **जे…त्यही** links whatever content/thing is intended.
- In **जुन किताबमा** (in the book which…, a relative expression)…, the noun carries मा.
- Basic personal **जो** is not a universal substitute for every thing.
+### 4. Which book or whatever you like?
 
-### 5. Place, direction and time correlatives
+**जुन किताब तपाईं पढ्नुहुन्छ, त्यो राम्रो छ।** (The book you read is good.) जुन introduces a particular noun. **जुन झोलामा किताब छ, त्यो मेरो हो।** means “The bag with the book in it is mine.”
 
-The first clause introduces a place, direction, or time; the second picks it up. जहिले also works for recurring occasions.
+**जे मन पर्छ, त्यही खानुहोस्।** (Eat whatever you like.) जे works on its own. For a free choice with a noun, try **जुनसुकै किताब लिनुहोस्।** (Take any book.)
+
+### 5. Link a place, direction or time
+
+**जहाँ** points to a place, **जता** to a direction and **जब** to a time. Read across each sentence to find the matching word in the second part.
 
 | Example | Meaning |
 | --- | --- |
@@ -2644,57 +2680,75 @@ The first clause introduces a place, direction, or time; the second picks it up.
 | **जता** उहाँ जानुहुन्छ, म पनि **त्यतै** जान्छु। | I go in the same direction as them. |
 | **जब** पानी पर्छ, **तब** बाटो हिलो हुन्छ। | When it rains, the road gets muddy. |
 
-### 6. Manner, degree and -सुकै
+**जहाँबाट आउनुभयो, त्यहाँबाट फेरि आउनुहोस्।** (Come back by the same route.)
+**म जहिले आउँछु, उहाँ यहाँ हुनुहुन्छ।** (Whenever I come, they’re here.)
+**जहिलेसुकै आउनुहोस्।** (Come any time.)
 
-**जसरी…त्यसरी** links manner, **जति…त्यति** degree, **जस्तो…त्यस्तो** quality, **जत्रो…त्यत्रो** size. **-सुकै**, as in **जुनसुकै/जहिलेसुकै**, opens the choice to any/whenever.
- See topic 23 for agreeing forms.
+### 6. Match the way, amount, kind or size
 
-Practice focus: Relative जो refers to a person and pairs here with उसले. Distinguish place कहाँ/जहाँ and time कहिले/जब.
-जब … तब … pairs “when … then …”. It refers to time, not a person or place.
-जहाँ … त्यहीँ … refers to a place and points back to it. Distinguish interrogative कहाँ from relative जहाँ.
+**जसरी म गर्छु, त्यसरी गर्नुहोस्।** (Do it the way I do.)
+**जसो भन्नुहुन्छ, त्यसो गर्छु।** (I’ll do as you say.)
+
+**जति चाहिन्छ, त्यति लिनुहोस्।** (Take as much as you need.)
+**जस्तो चाहिन्छ, त्यस्तो छान्नुहोस्।** (Choose the kind you need.)
+**जत्रो चाहिन्छ, त्यत्रो लिनुहोस्।** (Take the size you need.)
+
+**Check** Choose जो, जहाँ or जब to introduce the time in “When it rains, the road gets muddy”.
+**Answer** **जब** introduces the time. Look for तब in the second part. जो points to a person and जहाँ to a place.
+
+Practice focus: Choose जो for a person, जहाँ for a place and जब for a time. Look for the matching word in the second part.
 
 
-### Noun-modifying clauses and relative–correlative clauses
+To ask a question, look for को, कहाँ or कहिले. To connect two parts of a sentence, look for जो, जहाँ or जब.
 
-Place a modifier before its noun: नेपाल जाने मान्छे (the person who goes to Nepal), a person who goes to Nepal; हिजो आएको मान्छे (the person who came yesterday), a person who came yesterday.
+### People and things
 
-In जो यहाँ बस्नुहुन्छ (the person who lives here, a relative clause), उहाँ मेरो साथी हुनुहुन्छ (he/she is my friend, respectful), जो introduces a person and उहाँ resumes that person.
-
-| Relative form and reading | Function | Short example |
+| Pattern | English cue | Example |
 | --- | --- | --- |
-| जो…उहाँ<br>jo…uhā̃ | the person who…that person | जो यहाँ बस्नुहुन्छ, उहाँ मेरो साथी हुनुहुन्छ।<br>jo yahā̃ basnuhuncha, uhā̃ mero sāthī hunuhuncha<br>The person who lives here is my friend. |
-| जुन…त्यो<br>jun…tyo | the entity which…that one | जुन किताब तपाईं पढ्नुहुन्छ, त्यो राम्रो छ।<br>jun kitāb tapāĩ paḍhnuhuncha, tyo rāmro cha<br>The book you are reading is good. |
-| जे…त्यो／त्यही<br>je…tyo / tyahī | what…that, the very thing | जे मन पर्छ, त्यही खानुहोस्।<br>je man parcha, tyahī khānuhos<br>Eat what you like. |
-| जसले…उहाँले<br>jasle…uhā̃le | the agent who…that agent | जसले मेहनत गर्नुहुन्छ, उहाँले सिक्नुहुन्छ।<br>jasle mehanat garnuhuncha, uhā̃le siknuhuncha<br>The person who makes an effort learns. |
-| जसलाई…उहाँलाई<br>jaslāī…uhā̃lāī | the person whom/to whom…that person | जसलाई पानी चाहिन्छ, उहाँलाई दिनुहोस्।<br>jaslāī pānī cāhincha, uhā̃lāī dinuhos<br>Give water to the person who needs it. |
-| जसको・जसकी・जसका<br>jasko / jaskī / jaskā | whose; agreement follows the possessed noun | जसको किताब हो, उहाँलाई दिनुहोस्।<br>jasko kitāb ho, uhā̃lāī dinuhos<br>Give it to the person whose book it is. |
-| जसमा・जुन…मा<br>jasmā / jun…mā | in which; choose according to the referent | जुन झोलामा किताब **छ**, त्यो मेरो हो।<br>jun jholāmā kitāb cha, tyo mero ho<br>The bag that has a book in it is mine. |
-| जहाँ…त्यहाँ<br>jahā̃…tyahā̃ | where…there | जहाँ पानी **छ**, त्यहाँ जीवन छ।<br>jahā̃ pānī cha, tyahā̃ jīvan cha<br>Where there is water, there is life. |
-| जहाँबाट…त्यहाँबाट<br>jahā̃bāṭa…tyahā̃bāṭa | from where…from there | जहाँबाट आउनुभयो, त्यहाँबाट फेरि आउनुहोस्।<br>jahā̃bāṭa āunubhayo, tyahā̃bāṭa pheri āunuhos<br>Come again from the place you came from. |
-| जता…त्यता／त्यतै<br>jatā…tyatā / tyatai | in whichever direction…that way | जता उहाँ जानुहुन्छ, म पनि त्यतै जान्छु।<br>jatā uhā̃ jānuhuncha, ma pani tyatai jānchu<br>I go in the same direction as she does. |
-| जब…तब<br>jab…tab | when…then | जब पानी पर्छ, तब बाटो हिलो हुन्छ।<br>jab pānī parcha, tab bāṭo hilo huncha<br>When it rains, the road gets muddy. |
-| जहिले<br>jahile | when, whenever, according to context | म जहिले आउँछु, उहाँ यहाँ हुनुहुन्छ।<br>ma jahile āũchu, uhā̃ yahā̃ hunuhuncha<br>Whenever I come, she is here. |
-| जसरी…त्यसरी<br>jasarī…tyasarī | in the way…in that way | जसरी म गर्छु, त्यसरी गर्नुहोस्।<br>jasarī ma garchu, tyasarī garnuhos<br>Do it the way I do. |
-| जसो…त्यसो<br>jaso…tyaso | as things are…accordingly | जसो भन्नुहुन्छ, त्यसो गर्छु।<br>jaso bhannuhuncha, tyaso garchu<br>I will do as you say. |
-| जति…त्यति<br>jati…tyati | as much/many…that much/many | जति चाहिन्छ, त्यति लिनुहोस्।<br>jati cāhincha, tyati linuhos<br>Take as much as you need. |
-| जस्तो…त्यस्तो<br>jasto…tyasto | of whatever kind…of that kind | जस्तो चाहिन्छ, त्यस्तो छान्नुहोस्।<br>jasto cāhincha, tyasto chānnuhos<br>Choose the kind that you need. |
-| जत्रो…त्यत्रो<br>jatro…tyatro | of whatever size…of that size | जत्रो चाहिन्छ, त्यत्रो लिनुहोस्।<br>jatro cāhincha, tyatro linuhos<br>Take the size that you need. |
-| जोसुकै・जुनसुकै・जेसुकै<br>josukai / junsukai / jesukai | whoever, whichever, whatever; extension | जुनसुकै किताब लिनुहोस्।<br>junsukai kitāb linuhos<br>Take any book. |
-| जहाँसुकै・जहिलेसुकै・जतिसुकै<br>jahā̃sukai / jahilesukai / jatisukai | wherever, whenever, however much; extension | जहिलेसुकै आउनुहोस्।<br>jahilesukai āunuhos<br>Come whenever you like. |
+| जो…उहाँ<br>jo…uhā̃ | the person who | जो यहाँ बस्नुहुन्छ, उहाँ मेरो साथी हुनुहुन्छ।<br>jo yahā̃ basnuhuncha, uhā̃ mero sāthī hunuhuncha<br>The person who lives here is my friend. |
+| जुन…त्यो<br>jun…tyo | the particular thing that | जुन किताब तपाईं पढ्नुहुन्छ, त्यो राम्रो छ।<br>jun kitāb tapāĩ paḍhnuhuncha, tyo rāmro cha<br>The book you are reading is good. |
+| जे…त्यो／त्यही<br>je…tyo / tyahī | whatever someone chooses | जे मन पर्छ, त्यही खानुहोस्।<br>je man parcha, tyahī khānuhos<br>Eat what you like. |
+| जसले…उहाँले<br>jasle…uhā̃le | who did it | जसले मेहनत गर्नुहुन्छ, उहाँले सिक्नुहुन्छ।<br>jasle mehanat garnuhuncha, uhā̃le siknuhuncha<br>The person who makes an effort learns. |
+| जसलाई…उहाँलाई<br>jaslāī…uhā̃lāī | who receives it | जसलाई पानी चाहिन्छ, उहाँलाई दिनुहोस्।<br>jaslāī pānī cāhincha, uhā̃lāī dinuhos<br>Give water to the person who needs it. |
+| जसको・जसकी・जसका<br>jasko / jaskī / jaskā | whose (match the next noun) | जसको किताब हो, उहाँलाई दिनुहोस्।<br>jasko kitāb ho, uhā̃lāī dinuhos<br>Give it to the person whose book it is. |
+| जसमा・जुन…मा<br>jasmā / jun…mā | in which | जुन झोलामा किताब **छ**, त्यो मेरो हो।<br>jun jholāmā kitāb cha, tyo mero ho<br>The bag that has a book in it is mine. |
 
-को/कहाँ/कहिले ask questions; जो/जहाँ/जब link information.
+### Place and direction
 
-Temporal जब…तब is not always interchangeable with conditional यदि…भने. जहिले can introduce recurring times and its use depends on context.
+| Pattern | English cue | Example |
+| --- | --- | --- |
+| जहाँ…त्यहाँ<br>jahā̃…tyahā̃ | where | जहाँ पानी **छ**, त्यहाँ जीवन छ।<br>jahā̃ pānī cha, tyahā̃ jīvan cha<br>Where there is water, there is life. |
+| जहाँबाट…त्यहाँबाट<br>jahā̃bāṭa…tyahā̃bāṭa | from where | जहाँबाट आउनुभयो, त्यहाँबाट फेरि आउनुहोस्।<br>jahā̃bāṭa āunubhayo, tyahā̃bāṭa pheri āunuhos<br>Come again from the place you came from. |
+| जता…त्यता／त्यतै<br>jatā…tyatā / tyatai | whichever way | जता उहाँ जानुहुन्छ, म पनि त्यतै जान्छु।<br>jatā uhā̃ jānuhuncha, ma pani tyatai jānchu<br>I go in the same direction as she does. |
 
-See topic 23 for agreement of जस्तो/जत्रो.
+### Time
 
-Adding बित्तिकै can express as soon as.
+| Pattern | English cue | Example |
+| --- | --- | --- |
+| जब…तब<br>jab…tab | when | जब पानी पर्छ, तब बाटो हिलो हुन्छ।<br>jab pānī parcha, tab bāṭo hilo huncha<br>When it rains, the road gets muddy. |
+| जहिले<br>jahile | whenever | म जहिले आउँछु, उहाँ यहाँ हुनुहुन्छ।<br>ma jahile āũchu, uhā̃ yahā̃ hunuhuncha<br>Whenever I come, she is here. |
+
+### Manner, amount, kind and size
+
+| Pattern | English cue | Example |
+| --- | --- | --- |
+| जसरी…त्यसरी<br>jasarī…tyasarī | in the same way | जसरी म गर्छु, त्यसरी गर्नुहोस्।<br>jasarī ma garchu, tyasarī garnuhos<br>Do it the way I do. |
+| जसो…त्यसो<br>jaso…tyaso | as someone says | जसो भन्नुहुन्छ, त्यसो गर्छु।<br>jaso bhannuhuncha, tyaso garchu<br>I will do as you say. |
+| जति…त्यति<br>jati…tyati | as much or as many as | जति चाहिन्छ, त्यति लिनुहोस्।<br>jati cāhincha, tyati linuhos<br>Take as much as you need. |
+| जस्तो…त्यस्तो<br>jasto…tyasto | the kind that | जस्तो चाहिन्छ, त्यस्तो छान्नुहोस्।<br>jasto cāhincha, tyasto chānnuhos<br>Choose the kind that you need. |
+| जत्रो…त्यत्रो<br>jatro…tyatro | the size that | जत्रो चाहिन्छ, त्यत्रो लिनुहोस्।<br>jatro cāhincha, tyatro linuhos<br>Take the size that you need. |
+
+### Free choice with सुकै
+
+| Pattern | English cue | Example |
+| --- | --- | --- |
+| जोसुकै・जुनसुकै・जेसुकै<br>josukai / junsukai / jesukai | anyone, any one, anything | जुनसुकै किताब लिनुहोस्।<br>junsukai kitāb linuhos<br>Take any book. |
+| जहाँसुकै・जहिलेसुकै・जतिसुकै<br>jahā̃sukai / jahilesukai / jatisukai | anywhere, any time, however much | जहिलेसुकै आउनुहोस्।<br>jahilesukai āunuhos<br>Come whenever you like. |
 
 ## Theme 30｜Conditionals (if ~)
 
-**Pattern and choice**
-Condition + भने
-**पानी पर्यो भने म जाँदिनँ** (if it rains, I will not go)
+**Say what you’ll do if something happens**
+Listen for the end of the condition before deciding whether something has actually happened.
 
 ### ① Start with one example
 
@@ -2706,41 +2760,54 @@ If it rains, I will stay home.
 
 ### ② Nepali grammar rules
 
-### 1. Condition + भने
+### 1. Find the end of “if it rains”
 
-**पानी पर्यो भने म जाँदिनँ** (if it rains, I will not go) gives an if-condition. **यदि** can make if explicit but is optional.
- Place भने after the condition in **यदि…भने…**.
+English starts the condition with “if”. In **पानी पर्यो भने, म घरमा बस्छु।** (If it rains, I’ll stay home.), **भने** comes after the condition. You may hear **यदि** at the beginning too.
 
-### 2. Past-looking form in a future condition
+Keep the condition and change the plan. **पानी पर्यो भने म जाँदिनँ।** (If it rains, I won’t go.)
 
-**भोलि पानी पर्यो भने** (if it rains tomorrow) can refer to rain tomorrow.
- The form पर्यो does not force a report that rain has already occurred; the conditional supposes the occurrence as completed.
+### 2. A past form with a future meaning
 
-### 3. छ भने (if there is; if someone is) versus भयो भने (if it happens/comes about)
+**पानी पर्यो।** means “It rained.” Add **भने** and **भोलि** to get **भोलि पानी पर्यो भने** (if it rains tomorrow). Wait for भने before translating पर्यो as a past event.
 
-**समय छ भने** (if there is time) conditions on having time; **समय भयो भने** (if time becomes available/when the time comes) can condition on time becoming available/the time arriving.
- The state/occurrence contrast survives inside a conditional.
+### 3. Shorten “if I have time”
 
-### 4. नभए versus भए पनि (even if/although it is)
+**समय छ भने** asks whether time is available. **समय भयो भने** can suggest finding time as things unfold. A short way to say “if there’s time” is **समय भए**.
 
-**समय नभए** (if there is no time) means if there is no time; **समय भए पनि** (even if there is time) even if there is time.
- Prefix न negates the condition; -**ए पनि** (even if/although, part of a linking pattern) makes it concessive.
+**आज समय भए म नेपाली पढ्नेछु।** (If I have time today, I’ll study Nepali.) English supplies “I have”. The Nepali condition simply says “if there’s time”.
 
-### 5. Conditional versus temporal link
+### 4. If not, even if or after?
 
-**जब आउनुहुन्छ** (when you/he/she comes, respectful)**, तब…** links the time of arrival; **आउनुभयो भने** (if you/he/she comes, respectful)… conditions on an arrival.
- The speech verb भन्नु in **भन्नुभयो** has a separate role from conditional भने.
+**समय नभए** means “if there’s no time”. **समय भए पनि** means “even if there’s time”. The extra पनि tells you that having time won’t change the outcome.
 
-Practice focus: भए introduces a condition (“if there is”). भएपछि means after that happens; भएर links a cause/circumstance.
+Check what follows भए. **काम भएपछि** means “after the work is done”. **बिरामी भएर** can give a reason, “because someone is ill”.
+
+### 5. Are you saying “when” or “if”?
+
+**जब उहाँ आउनुहुन्छ, तब हामी सुरु गर्छौं।** (When they arrive, we’ll start.)
+**उहाँ आउनुभयो भने हामी सुरु गर्छौं।** (If they arrive, we’ll start.)
+
+The first treats their arrival as the time to start. The second makes starting depend on whether they arrive.
+
+**Check** Which completes “If I have time today” — आज समय भए or आज समय भएपछि?
+**Answer** **आज समय भए** gives the condition. भएपछि puts events in sequence.
+
+Practice focus: For “if there’s time”, use समय भए. Compare भएपछि (after) and भएर (because of, in a reason).
 
 
-भने can mark the condition even without यदि.
+### Plans that depend on time
+
+| Nepali | Meaning |
+| --- | --- |
+| समय भए | if there’s time |
+| समय नभए | if there’s no time |
+| समय भए पनि | even if there’s time |
+| समय भएपछि | once there’s time |
 
 ## Theme 31｜Inference / opinion / possibility (I think / probably / might / must be)
 
-**Pattern and choice**
-Opinions with मलाई लाग्छ (I think/it seems to me that…)
-**मलाई लाग्छ** (I think/it seems to me that…)…
+**Say how sure you are**
+Report your impression, suggest a possibility or draw a conclusion from clues.
 
 ### ① Start with one example
 
@@ -2752,21 +2819,20 @@ I think it will rain tomorrow.
 
 ### ② Nepali grammar rules
 
-### 1. लाग्छ and लाग्यो with a complete thought
+### 1. Put “I think” after the idea
 
-**Experiencer + [content] + जस्तो लाग्छ** means “it seems to that person that …”.
-The verb is the same लाग्नु as in **जाडो लाग्छ**, but here it takes the content of a thought.
+Start with **भोलि पानी पर्छ** (it will rain tomorrow). Add **जस्तो लाग्छ** to get **भोलि पानी पर्छ जस्तो लाग्छ।** (I think it’ll rain tomorrow.) You can name the person with the impression by starting with मलाई.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्छ।<br>malāī uhā̃ gharmā hunuhuncha jasto lāgcha | I think that person is at home. हुनुहुन्छ agrees with that person; लाग्छ belongs to the “seems to me” construction. |
+| मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्छ।<br>malāī uhā̃ gharmā hunuhuncha jasto lāgcha | I think they’re at home. हुनुहुन्छ refers to the other person. लाग्छ expresses my impression. |
 | मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्यो।<br>malāī uhā̃ gharmā hunuhuncha jasto lāgyo | I thought that person was at home. लाग्यो puts the impression in the past. |
 
-The order **मलाई लाग्छ, …** (malāī lāgcha, I think …) also occurs. **लाग्दैन** (lāgdaina) negates the impression.
+The change from लाग्छ to **लाग्यो** tells you when you had the impression. The words describing the situation stay the same.
 
-### 2. हो, होला and हुन सक्छ (may be; can be)
+### 2. State a fact, make a guess or leave room for doubt
 
-For the same claim you can state it, make a guess, or leave it open as a possibility. These endings don't express fixed percentages.
+Imagine checking an answer. Use **हो** to confirm it, **होला** for a guess and **हुन सक्छ** to say it’s possible.
 
 | Example | Meaning |
 | --- | --- |
@@ -2774,39 +2840,51 @@ For the same claim you can state it, make a guess, or leave it open as a possibi
 | यो ठीक **होला**। | This is probably correct. |
 | यो ठीक **हुन सक्छ**। | This may be correct. |
 
-### 3. Supposition about completion
+For a current state, compare **यो चिया तातो छ।** (This tea is hot.) with **यो चिया तातो होला।** (It’s probably hot.) For a respected person, try **उहाँ आज खुसी हुनुहोला।** (They’re probably happy today.)
 
-**उहाँ जानुभएको होला** (he/she has probably gone) supposes that the person has gone.
- It combines respectful perfect **-नुभएको** with होला.
- Removing the modal and saying **जानुभयो** instead reports the event.
+### 3. Guess what has already happened
 
-### 4. पर्छ: obligation versus inference
+**उहाँ जानुभयो।** (They left.)
+**उहाँ जानुभएको होला।** (They’ve probably left.)
 
-**Action in -नु + पर्छ expresses necessity. A perfect participle + हुनु पर्छ expresses an inference** about what must have happened. Read the preceding form.
+Start with the completed form **जानुभएको** and use होला in place of छ. English “probably” appears much earlier in the sentence.
+
+### 4. Two meanings of “must”
+
+“They must go” gives an obligation. “They must have gone” is a conclusion, perhaps because their coat is missing. Check what comes before पर्छ.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| उहाँलाई जानु पर्छ।<br>uhā̃lāī jānu parcha | That person needs to go: a required action. |
-| उहाँ जानुभएको हुनु पर्छ।<br>uhā̃ jānubhaeko hunu parcha | That person must have gone: an inference from evidence. |
+| उहाँलाई जानु पर्छ।<br>uhā̃lāī jānu parcha | They must go. It’s their obligation. |
+| उहाँ जानुभएको हुनु पर्छ।<br>uhā̃ jānubhaeko hunu parcha | They must have gone. I’m drawing a conclusion from the evidence. |
 
-**हुन सक्छ** (huna sakcha, may be) leaves a possibility open. Inferential **हुनु पर्छ** is also different from reporting a verified fact.
+An action in **-नु** gives the obligation. A completed form followed by **हुनु पर्छ** gives the inference here.
 
-### 5. Scope of negation
+### 5. Where does the negative belong?
 
-**नआएको होला** (probably has not come) supposes non-arrival; **आउन सक्नुहुन्न** (cannot come, respectful) expresses inability to come; **आउनुभएको छैन** (has not come, respectful) states non-arrival.
- Preserve both the scope of negation and the presence/absence of supposition.
+**उहाँ आउनुभएको छैन।** (They haven’t arrived.) reports a fact.
+**उहाँ आउन सक्नुहुन्न।** (They can’t come.) describes inability.
 
-Practice focus: Respectful conjecture uses हुनुहोला, unlike a statement of fact with हुनुहुन्छ or a negative statement with हुनुहुन्न.
-होला signals a conjecture (“probably”), unlike छ for stating a current condition as fact.
+To make non-arrival a guess, keep होला and put the negative in the earlier part, as in **नआएको होला** (probably hasn’t come).
+
+**Check** You think a respected visitor is probably happy. Complete उहाँ आज खुसी ___.
+**Answer** **हुनुहोला** expresses a respectful guess. हुनुहुन्छ would state it as a fact.
+
+Practice focus: For a guess, use होला about a thing or हुनुहोला about someone you refer to respectfully in these sentences.
 
 
-पर्छ has different roles in obligation and deduction.
+### How sure are you about the tea?
+
+| Nepali | Meaning |
+| --- | --- |
+| यो चिया तातो छ। | This tea is hot. |
+| यो चिया तातो होला। | This tea is probably hot. |
+| यो चिया तातो हुन सक्छ। | This tea might be hot. |
 
 ## Theme 32｜Passive (be ~ed)
 
-**Pattern and choice**
-Passive खोलियो versus intransitive खुल्यो
-**ढोका खोलियो** (the door was opened)
+**Describe what happened without naming the doer**
+Compare “The door was opened” with “The door opened”.
 
 ### ① Start with one example
 
@@ -2818,40 +2896,54 @@ The door was opened.
 
 ### ② Nepali grammar rules
 
-### 1. Passive खोलियो versus intransitive खुल्यो
+### 1. Did someone open the door?
 
-खोल्नु means to open something; खुल्नु means to open by itself or come open. The same door can be described in terms of someone's action or the change in its state.
+In English, “open” can describe what a person does or what a door does. Nepali distinguishes **खोल्नु** (open something) from **खुल्नु** (open by itself or come open).
 
 | Example | Meaning |
 | --- | --- |
 | ढोका **खोलियो**। | The door was opened. |
 | ढोका **खुल्यो**। | The door opened. |
 
-### 2. Present, past and negative passive
+The passive **खोलियो** leaves the person unnamed. **खुल्यो** just reports that the door opened, without saying what caused it.
 
-Compare **लेखिन्छ/लेखियो/लेखिएन** for present, past and negative past passive.
- Active **लेख्छ** is not passive merely because its ending contains छ.
+### 2. Recognize a passive ending
 
-### 3. Agents with द्वारा
+English uses a form of “be” plus a word like “written”. In Nepali, start with **लेख्नु** (write). The stem लेख् takes **इन्छ** to form **लेखिन्छ**.
 
-**शिक्षकद्वारा लेखिएको** (written by the teacher) names an agent in a formal passive modifier. **शिक्षकले लेख्नुभयो** (the teacher wrote it, respectful) is an active respectful clause.
- Changing perspective affects both participant marking and verb form.
+**यहाँ पत्र लेखिन्छ।** (Letters are written here.)
+**पत्र लेखियो।** (A letter was written.)
+**पत्र लेखिएन।** (A letter wasn’t written.)
 
-### 4. Who did it, or through whom?
+Compare **पढिन्छ** (is read), **बोलिन्छ** (is spoken) and **खेलिन्छ** (is played). Learn the vowel changes in **खाइन्छ** (is eaten), **पिइन्छ** (is drunk) and **पकाइन्छ** (is cooked).
+
+### 3. Include the writer when it matters
+
+**शिक्षकद्वारा** means “by the teacher”. You’ll see द्वारा in formal writing. In conversation you can often start with the person instead, as in **शिक्षकले पत्र लेख्नुभयो।** (The teacher wrote the letter.)
+
+### 4. Who did it and who passed it on?
+
+English “by” can hide different roles. In the letter example the teacher is the writer. In the message example the friend is the person the news passes through. Look for **द्वारा** and **मार्फत**.
 
 | Example | Who did what? |
 | --- | --- |
 | यो पत्र शिक्षकद्वारा लेखिएको हो।<br>This letter was written by the teacher. | The teacher wrote it. द्वारा introduces the writer in a passive sentence. |
 | मैले साथीमार्फत खबर पठाएँ।<br>I sent the news through a friend. | I sent it. The friend was the intermediary. See theme 5 for मार्फत as a route or channel. |
 
-### 5. Impersonal -इयो
+### 5. Describe a shared experience
 
-**आज धेरै हिँडियो** (there was a lot of walking today) is an impersonal account of much walking, not a passive of a walked object. **म धेरै हिँडेँ** (I walked a lot) instead has an explicit first-person active subject.
+**म धेरै हिँडेँ।** (I walked a lot.)
+**आज धेरै हिँडियो।** (We did a lot of walking today.)
 
-Practice focus: The -इन्छ form expresses what is done, without foregrounding an agent. Distinguish it from first-person and respectful active forms.
+After a walk with friends, the second sentence sums up the day without naming the walkers. This is called an impersonal use. English often supplies a subject such as “we”.
+
+**Check** A sign says “Nepali is spoken here”. Complete यहाँ नेपाली ___.
+**Answer** **बोलिन्छ**. The sign tells you which language is spoken. It doesn’t identify a particular speaker.
+
+Practice focus: Focus on what is done. Compare बोलिन्छ (is spoken) with बोल्छु (I speak) and बोल्नुहुन्छ (you speak, respectfully).
 
 
-### Related forms taught in this topic
+### The writer and the messenger
 
 | Form and reading | Meaning and use | Short construction |
 | --- | --- | --- |
@@ -2860,8 +2952,8 @@ Practice focus: The -इन्छ form expresses what is done, without foregroun
 
 ## Theme 33｜Causative (make someone ~)
 
-**Pattern and choice**
-**सिक्नु** means “to learn” and **सिकाउनु** means “to teach”. Compare who does the action in **खानु** (to eat) and **खुवाउनु** (to feed someone).
+**Say who helped or caused something to happen**
+English sometimes uses a new verb, as in “eat” and “feed”, and sometimes adds “make”, as in “make someone laugh”.
 
 ### ① Start with one example
 
@@ -2873,49 +2965,55 @@ Mother feeds the child.
 
 ### ② Nepali grammar rules
 
-### 1. Learn causative pairs
+### 1. Learn the verbs in pairs
 
-Learn **खानु→खुवाउनु / सिक्नु→सिकाउनु / पढ्नु→पढाउनु**.
- These pairs include eat/feed and learn/teach.
- Causatives involve stem-specific changes, not one universally attachable ending.
+Compare **खानु → खुवाउनु** (eat → feed), **सिक्नु → सिकाउनु** (learn → teach) and **पढ्नु → पढाउनु** (study → teach). The second verb in each pair is called a causative.
 
-### 2. Causer and person acting
+The English translation depends on the situation. **सुताउनु** means “put someone to bed” and **हँसाउनु** means “make someone laugh”.
 
-In **आमाले बच्चालाई खाना खुवाउनुभयो** (the mother fed the child), आमाले is the causer, बच्चालाई the eater and खाना the food.
- Participant roles determine the marker selection.
+### 2. Who eats and who feeds?
 
-### 3. लगाउनु and लाग्नु are different verbs
+**आमाले बच्चालाई खाना खुवाउनुहुन्छ।** (The mother feeds the child.) The mother arranges the action, the child eats and खाना is the food.
 
-**Action in -न + लगाउनु (lagāunu) means to make/have someone do something**. It is a different verb from **लाग्नु (lāgnu), feel/take/seem**.
+Keep the roles in place for the past. **आमाले बच्चालाई खाना खुवाउनुभयो।** (The mother fed the child.) Notice बच्चालाई, with **लाई** marking the child.
+
+### 3. Ask or get someone to do something
+
+In **लेख्न लगाउनु** (get someone to write), the first verb names the action and लगाउनु says someone arranged it. Look for मलाई in both examples.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| उहाँले मलाई लेख्न लगाउनुभयो।<br>uhā̃le malāī lekhna lagāunubhayo | That person had me write. उहाँले is the causer; मलाई is the writer; लेख्न is the action. |
+| उहाँले मलाई लेख्न लगाउनुभयो।<br>uhā̃le malāī lekhna lagāunubhayo | They got me to write. उहाँले tells you who arranged it. मलाई tells you who wrote. |
 | मलाई जाडो लाग्यो।<br>malāī jāḍo lāgyo | I felt/got cold. This लाग्यो is not causative. |
 
-The final **लगाउनुभयो** carries past tense and respect; the preceding लेख्न does not become लेख्नुभयो.
+In the first, I did the writing. In the second, I felt cold. **लाग्नु** in a feeling expression is a different verb from **लगाउनु**.
 
-### 4. खुवाउनु versus खान दिनु (to let someone eat)
+### 4. Feed someone or let them eat?
 
-खुवाउनु means to feed someone. खान दिनु means to let them eat.
+Use **खुवाउनु** when someone feeds the child. Use **खान दिनु** when someone gives the child permission or an opportunity to eat.
 
 | Example | Meaning |
 | --- | --- |
 | आमाले बच्चालाई भात **खुवाउनुभयो**। | The mother fed rice to the child. |
 | आमाले बच्चालाई भात **खान दिनुभयो**। | The mother let the child eat the rice. |
 
-### 5. Causative polarity and time
+### 5. Choose “learn” or “teach” before adding the ending
 
-Conjugate the causative itself: **सिकाउनुहुन्छ→सिकाउनुभयो→सिकाउनुभएन**.
- Compare ability **सिक्न सक्नुहुन्छ** (can learn, respectful) learn with **सिकाउन सक्नुहुन्छ** (can teach, respectful) teach; the causative stem remains essential.
+**म नेपाली सिक्छु।** (I learn Nepali.)
+**म बच्चालाई नेपाली सिकाउँछु।** (I teach the child Nepali.) For “we teach”, use **सिकाउँछौं**.
 
-Practice focus: Distinguish doing from causing: हाँस्नु → हँसाउनु, सुत्नु → सुताउनु, सिक्नु → सिकाउनु. Mark the affected person with लाई.
+For a respected teacher, compare **सिकाउनुहुन्छ** (teaches), **सिकाउनुभयो** (taught) and **सिकाउनुभएन** (didn’t teach). Even with “can”, keep the distinction between **सिक्न सक्नुहुन्छ** (can learn) and **सिकाउन सक्नुहुन्छ** (can teach).
+
+**Check** To say “I make the child laugh”, complete म बच्चालाई ___.
+**Answer** **हँसाउँछु**. The child laughs and you cause the laughter.
+
+Practice focus: Look at what happens to the child. सिकाउँछु means I teach, सुताउँछु means I put someone to bed and हँसाउँछु means I make someone laugh.
 
 
 ## Theme 34｜Reported speech (said that ~)
 
-**Pattern and choice**
-In this example **आफू** refers back to the person who spoke. Look for it when reporting what someone said about themselves.
+**Report what someone said**
+Decide whose words you’re using, who “I” refers to and which part of the message is negative.
 
 ### ① Start with one example
 
@@ -2927,40 +3025,50 @@ She said that she was ill.
 
 ### ② Nepali grammar rules
 
-### 1. Content + भन्नु
+### 1. Find the original speaker
 
-In **उहाँले «म आउँछु» भन्नुभयो** (he/she said, “I will come”), quoted content precedes the reporting verb. **भन्नुभयो** is respectful past, **भन्नुहुन्छ** respectful present, agreeing with outer agent उहाँले.
+English “She said that she was ill” has two instances of “she”. In **उहाँले आफू बिरामी भएको बताउनुभयो।**, उहाँले names the speaker and **आफू** points back to that same person.
 
-### 2. From direct words to reported content
+Read the middle as one unit. **आफू बिरामी भएको** gives the reported state and **बताउनुभयो** tells us that she reported it.
 
-**म inside a quotation refers to the original speaker**. Compare preserving those words with reporting the content as “that they themselves …”.
+### 2. Quote the words or give the message
+
+Inside a direct quotation, **म** means the person who originally spoke. Compare how **म बिरामी छु** changes when the speaker’s words are reported.
 
 | Form and reading | Meaning and use |
 | --- | --- |
-| उहाँले “म बिरामी छु” भन्नुभयो।<br>uhā̃le “ma birāmī chu” bhannubhayo | That person said, “I am ill.” The original छु stays inside the quotation. |
-| उहाँले आफू बिरामी भएको बताउनुभयो।<br>uhā̃le āphū birāmī bhaeko batāunubhayo | That person reported being ill. आफू refers to that person; भएको connects the reported state. |
+| उहाँले “म बिरामी छु” भन्नुभयो।<br>uhā̃le “ma birāmī chu” bhannubhayo | She said, “I’m ill.” Keep छु inside her exact words. |
+| उहाँले आफू बिरामी भएको बताउनुभयो।<br>uhā̃le āphū birāmī bhaeko batāunubhayo | She said she was ill. आफू points back to the speaker and भएको reports her condition. |
 
-**भएको is not a universal marker for every quotation.** An action can instead take a form such as **आफू आउने** (āphū āune, that they will come), according to the reported content.
+English often shifts “am” to “was” after “said”. Here भएको presents the state in the report. It doesn’t say whether she has recovered. For a future action you might see **आफू आउने** (that she would come).
 
-### 3. भनेर, भन्ने and भने
+### 3. Recognize three similar forms
 
-**भनेर** links quoted content in **«आउँछु» भनेर भन्नुभयो** (said, “I will come”); **भन्ने** frames content in **आउने भन्ने कुरा** (the matter/content of coming). **भने** in **आउनुभयो भने** (if you/he/she comes, respectful) is conditional.
- Their shared shape does not give them one identical function.
+**“आउँछु” भनेर भन्नुभयो।** (She said, “I’ll come.”) **भनेर** links the words to the reporting verb. You can also quote directly without it.
 
-### 4. Negation inside or outside the quote
+**आउने भन्ने कुरा** means “the news that someone is coming”. Before treating every similar form as a report, check for a condition such as **आउनुभयो भने** (if they come).
 
-A negative inside the quote changes what was said. Negating भन्नु outside the quote changes whether it was said at all.
+### 4. What did the speaker deny?
+
+In “She said she wouldn’t come”, the negative is part of her message. In “She didn’t say she would come”, the negative belongs to “say”. Find the negative in each row.
 
 | Example | Meaning |
 | --- | --- |
 | उहाँले «**आउँदिनँ**» भन्नुभयो। | They said, “I won't come.” |
 | उहाँले «आउँछु» **भन्नुभएन**। | They didn't say, “I'll come.” |
 
-### 5. Whose “tomorrow” are you reporting?
+To report a negative state, use **नभएको**. **उहाँले आफू खुसी नभएको बताउनुभयो।** means “She said she wasn’t happy.”
 
-**शिक्षकले «भोलि परीक्षा छ» भन्नुभयो।** means “The teacher said, ‘There is an exam tomorrow.’” भोलि is the day after the teacher spoke. If that was Monday, the exam is Tuesday. When retelling it later, **मङ्गलबार** (“Tuesday”) makes the day clear.
+### 5. Whose “tomorrow” is it?
 
-**भन्नुभयो** reports one occasion (“said”). **भन्ने गर्नुहुन्थ्यो** (“used to say”) marks repeated advice in the reporting verb. Theme 14 explains past habits.
+**शिक्षकले «भोलि परीक्षा छ» भन्नुभयो।** (The teacher said, “The exam is tomorrow.”) If the teacher spoke on Monday, the exam is on Tuesday. When you pass on the news on Tuesday, say **आज** (today) or **मङ्गलबार** (Tuesday).
+
+For one occasion use **भन्नुभयो** (said). For something the teacher often said, use **भन्ने गर्नुहुन्थ्यो** (used to say).
+
+**Check** She said she was happy. Complete उहाँले आफू खुसी ___ बताउनुभयो।
+**Answer** **भएको** reports the positive state. नभएको would mean she said she wasn’t happy.
+
+Practice focus: आफू refers to the speaker. Use भएको to report a positive state and नभएको to report a negative one.
 
 ### Heard in conversation｜रे as a hearsay signal
 
@@ -2974,24 +3082,21 @@ bholi chuṭṭī cha re.
 
 I hear tomorrow is a day off.
 
-Practice focus: these questions report a state with भएको, or a negative state with नभएको. आफू refers to the original speaker. Actions can take other forms; भएको is not a universal indirect-speech marker.
 
+### Reporting what she said
 
-### Direct quotation and indirect reporting
+| Her exact words | Reported meaning |
+| --- | --- |
+| म तयार छु।<br>ma tayār chu<br>I’m ready. | आफू तयार भएको<br>āphū tayār bhaeko<br>that she was ready |
+| म तयार छैनँ।<br>ma tayār chainã<br>I’m not ready. | आफू तयार नभएको<br>āphū tayār nabhaeko<br>that she wasn’t ready |
+| म आउँछु।<br>ma āũchu<br>I’ll come. | आफू आउने<br>āphū āune<br>that she would come |
 
-| Method | Example and reading | Meaning |
-| --- | --- | --- |
-| Direct quotation | उहाँले “म बिरामी छु” भन्नुभयो।<br>uhā̃le “ma birāmī chu” bhannubhayo | She said, “I am ill.” |
-| Indirect reporting | उहाँले आफू बिरामी भएको बताउनुभयो।<br>uhā̃le āphū birāmī bhaeko batāunubhayo | She said that she was ill. |
-
-In direct speech, म refers to the original speaker.
-
-Indirect reporting uses आफू, self, to refer back to the subject and बिरामी, ill, + भएको to package the reported state. बताउनुभयो is the respectful past of बताउनु, tell/report.
+Use भन्नुभयो for “said” and बताउनुभयो for “told” or “reported”. The words above give the part that comes before the reporting verb.
 
 ## Theme 35 (Appendix A)｜Choose a verb and compare its forms
 
-**Pattern and choice**
-In Forms & words, choose one verb. For example, **जान्छु** means “I go” and **गएँ** means “I went”. Compare what changes across five verbs.
+**Find the verb form you need**
+Start with the meaning you want, then check the person and time. Use लेख्नु (write) as your model for reading the tables.
 
 ### ① Start with one example
 
@@ -3003,37 +3108,43 @@ I write letters.
 
 ### ② Nepali grammar rules
 
-### 1. लेख्नु present and negative
+### 1. Start with “I” or “we”
 
-Compare **लेख्नु→लेख्छु/लेख्दिनँ**, we **लेख्छौं/लेख्दैनौं**, and respectful **लेख्नुहुन्छ/लेख्नुहुन्न**.
- The common stem participates in distinct ordinary/respectful present and negative patterns.
+**म चिठी लेख्छु।** (I write letters.) → **हामी चिठी लेख्छौं।** (We write letters.) English “write” stays the same. Listen for **छु** or **छौं** at the end of the Nepali verb.
 
-### 2. Past: include मैले
+For “don’t write”, compare **लेख्दिनँ** (I) and **लेख्दैनौं** (we). For respectful “you”, compare **लेख्नुहुन्छ** (write) and **लेख्नुहुन्न** (don’t write).
 
-Compare **म चिठी लेख्छु** (I write a letter)→**मैले चिठी लेखेँ** (I wrote a letter).
- Transitive completion changes the subject marking too.
- Respectful past is **उहाँले चिठी लेख्नुभयो** (he/she wrote a letter, respectful); negative variants **लेखिनँ/लेखेनँ** differ from present लेख्दिनँ.
+### 2. For a completed letter, check both ends
 
-### 3. Progressive and perfect compounds
+**मैले चिठी लेखेँ।** (I wrote a letter.)
+**उहाँले चिठी लेख्नुभयो।** (They wrote a letter, respectfully.)
 
-**लेख्दै छु** (I am writing) / **लेखेको छु** (I have written it) / **लेखेको थिएँ** (I had written it) express ongoing writing, present-relevant completion and prior completion at a past point.
- The auxiliary छु/थिएँ changes the reference time even with shared लेखेको.
+Look for ले on the writer. Keep **मैले** for “I didn’t write” and choose **लेखिनँ** or **लेखेनँ**. Compare **म … लेख्दिनँ** (I don’t write).
 
-### 4. Habitual past and future
+### 3. Was the letter finished?
 
-**लेख्थें** is former habitual writing; **लेख्नेछु** future; **भोलि लेख्छु** (I will write tomorrow) a present-form plan.
- In **लेख्ने चिठी** (the letter to be written/that someone writes), लेख्ने modifies a noun rather than acting as a complete future predicate.
+**म लेख्दै थिएँ।** (I was writing.)
+**मैले लेखेको थिएँ।** (I had written it.)
 
-### 5. लेख्न versus लेख्नु
+Both end in थिएँ. Read the word before it. **लेख्दै** puts you in the middle of writing and **लेखेको** looks back at the result. For a connection to now, compare **लेख्दै छु** (I’m writing) and **लेखेको छु** (I’ve written it).
 
-Compare **लेख्न सक्छु** (I can write) / **लेख्न चाहन्छु** (I want to write) / **लेख्नु पर्छ** (need to write) / **लेख्नको लागि** (in order to write).
- Ability/desire use लेख्न, basic necessity लेख्नु, and purpose लेख्नको लागि (in order to write).
- The complement construction determines the preceding form.
+### 4. A former habit or a future plan?
 
-Practice focus: Present, I: लेख्नु → लेख्छु.
-Negative present, we: लेख्नु → लेख्दैनौं.
-Future, we: लेख्नु → लेख्नेछौं.
-Past, respectful: लेख्नु → लेख्नुभयो. Mark the agent with ले.
+**म पहिले चिठी लेख्थें।** (I used to write letters.)
+**म भोलि चिठी लेख्नेछु।** (I’ll write a letter tomorrow.)
+
+For “we will write”, choose **लेख्नेछौं**. In conversation you may hear **भोलि लेख्छु।** (I’ll write tomorrow.) The time word makes the plan clear.
+
+### 5. Look at the word after “write”
+
+English uses “write” in “can write”, “want to write” and “have to write”. Nepali uses **लेख्न सक्छु** (I can write), **लेख्न चाहन्छु** (I want to write) and **लेख्नु पर्छ** (have to write).
+
+To give your purpose, use **लेख्नको लागि** (in order to write). In the tables, follow the same meaning across गर्नु, खानु, आउनु and जानु to see which forms change.
+
+**Check** Which completes “We’ll write a poem tomorrow” — हामी भोलि कविता ___?
+**Answer** **लेख्नेछौं**. The future gives ने and the subject “we” gives छौं.
+
+Practice focus: Check the writer and the time. Compare लेख्छु (I write), लेख्दैनौं (we don’t write), लेख्नुभयो (wrote, respectfully) and लेख्नेछौं (we’ll write).
 
 
 ### लेख्नु · lekhnu · write
@@ -3213,12 +3324,10 @@ Compare **खान्छु** (I eat) and **खाँदिनँ** (I don’t 
 | हामी भोलि चिठी लेख्छौं। | hāmī bholi ciṭhī lekhchaũ | We will write a letter tomorrow. |
 | उहाँहरू भोलि चिठी लेख्नुहुन्छ। | uhā̃harū bholi ciṭhī lekhnuhuncha | They will write a letter tomorrow. |
 
-Check the agent marker ले with completed transitive actions.
-
 ## Theme 36 (Appendix B)｜Identity, location and actions in progress (हुनु)
 
-**Pattern and choice**
-In Forms & words, look up **हो, छ, हुन्छ** by subject. Open a verb to compare “am doing” with “was doing”.
+**Choose the right form of “be”**
+Before translating “am”, “is” or “are”, ask what the sentence tells you.
 
 ### ① Start with one example
 
@@ -3230,99 +3339,67 @@ I am an author.
 
 ### ② Nepali grammar rules
 
-### 1. Three sets with one subject
+### 1. One English “am”, three Nepali endings
 
-Compare **म लेखक हुँ** (I am an author) / **म घरमा छु** (I am at home) / **म बिहान घरमा हुन्छु** (I am usually at home in the morning): identity, current location and habitual setting.
- All belong to हुनु, but the construction and intended perspective select the set.
+**म लेखक हुँ।** (I’m an author.) identifies me.
+**म घरमा छु।** (I’m at home.) locates me now.
+**म बिहान घरमा हुन्छु।** (I’m usually at home in the morning.) describes my routine.
 
-### 2. Three negative sets
+For “we”, the same three choices are **हौं**, **छौं** and **हुन्छौं**. In the tables, find the meaning first, then the person.
 
-Compare **हुँ→होइनँ / छु→छैनँ / हुन्छु→हुँदिनँ**, and ordinary **होइन/छैन/हुँदैन**.
- Respectful **हुनुहुन्न** can serve multiple functions; interpret the surrounding identity/location/habitual construction.
+### 2. Make each meaning negative
 
-### 3. Past state versus occurrence
+**म लेखक होइनँ।** (I’m not an author.)
+**म घरमा छैनँ।** (I’m not at home.)
+**म बिहान घरमा हुँदिनँ।** (I’m usually not home in the morning.)
 
-**म घरमा थिएँ** (I was at home) describes a past location; **काम भयो** (the work was done/accomplished) accomplishment/occurrence.
- Distinguish **थियो** from **भयो**.
- Respectful past states use **हुनुहुन्थ्यो**; respectful occurrences include **हुनुभयो**.
+English adds “not” in all three. With one thing, look for **होइन** to deny identity, **छैन** for absence and **हुँदैन** for what doesn’t usually happen.
 
-### 4. Shared honorific forms, distinct functions
+### 3. Was cold or got cold?
 
-**उहाँ लेखक हुनुहुन्छ** (he/she is an author, respectful) / **उहाँ घरमा हुनुहुन्छ** (he/she is at home, respectful) share an honorific verb, but differ in identity noun versus मा-marked location. **उहाँलाई जाडो लाग्छ** (he/she feels cold, respectful) is a dative-experiencer construction with लाग्नु, not an interchangeable हुनु clause.
+**पानी चिसो थियो।** (The water was cold.)
+**पानी चिसो भयो।** (The water got cold.)
 
-### 5. छ and थियो as auxiliaries
+**थियो** describes a state and **भयो** can show a change or event. Compare **म घरमा थिएँ।** (I was at home.) with **काम भयो।** (The work got done.)
 
-In **पढ्दै छु** (I am reading) / **पढेको छु** (I have read it) / **पढेको थिएँ** (I had read it), छु/थिएँ act as auxiliaries for progression/completion.
- Their preceding verb forms distinguish these from location **घरमा छु** (I am at home).
- See topics 10, 15 and 16.
+### 4. One respectful form, two meanings
 
-After the action, change **छु** to **थिएँ** to move from “I am doing” to “I was doing”.
+**उहाँ लेखक हुनुहुन्छ।** (They’re an author.)
+**उहाँ घरमा हुनुहुन्छ।** (They’re at home.)
 
-### Find हो, छ and हुन्छ by subject
+Both sentences describe one person respectfully. The noun लेखक and the location घरमा tell you which meaning to choose. In **उहाँलाई जाडो लाग्छ।** (They feel cold.), English can say “They’re cold”, but Nepali uses a feeling expression with लाई.
 
-The respectful form **हुनुहुन्छ** appears in all three patterns. Use the preceding words and the situation to work out its meaning.
+### 5. When “be” helps another verb
 
-| Subject | Identity · हो | Present state or location · छ | Habit or change · हुन्छ |
-| --- | --- | --- | --- |
-| I<br>म / ma | हुँ / hũ | छु / chu | हुन्छु / hunchu |
-| we<br>हामी / hāmī | हौं / haũ | छौं / chaũ | हुन्छौं / hunchaũ |
-| You / you all / that person / those people<br>तपाईं · तपाईंहरू<br>उहाँ · उहाँहरू | हुनुहुन्छ / hunuhuncha | हुनुहुन्छ / hunuhuncha | हुनुहुन्छ / hunuhuncha |
+**म पढ्दै छु।** (I’m reading.) Here छु helps form an action in progress. **मैले पढेको छु।** means “I’ve read it.” English now uses “have”, yet the last word in Nepali is still छु.
 
-### हुनु: three sets and matching forms
+To move the reference point back, use **मैले पढेको थिएँ।** (I had read it.) Read the two parts together before choosing an English translation.
 
-| Form and reading | Information supplied | Corresponding lesson |
+**Check** Which endings fit “We are friends”, “I’m happy now” and “I’m usually at home in the morning”?
+**Answer** **हौं** for our identity, **छु** for my current state and **हुन्छु** for my routine.
+
+Practice focus: Use हौं for who we are, छु for how I feel now and हुन्छु for where I usually am.
+
+
+### Look up “be” by person
+
+Read down for the meaning you need. Read across to switch between positive and negative.
+
+| I · म / ma | Positive | Negative |
 | --- | --- | --- |
-| हो / ho | Identity/classification: name, occupation, category | Topic 1 |
-| छ / cha | Existence/location or a quality/condition | Topic 2: existence/location; topic 3: qualities/conditions |
-| हुन्छ / huncha | Regular/conditional states, occurrences and outcomes | Topic 4; also permission in 21 and prohibition in 19 |
+| Identity · हो | हुँ / hũ | होइनँ / hoinã |
+| State or location · छ | छु / chu | छैनँ / chainã |
+| Routine · हुन्छ | हुन्छु / hunchu | हुँदिनँ / hũdinã |
 
-| Compare with the same subject | Meaning | Why this set? |
+| We · हामी / hāmī | Positive | Negative |
 | --- | --- | --- |
-| म विद्यार्थी हुँ।<br>ma vidyārthī hũ | I am a student. | Identity, so the हो set: topic 1 |
-| म घरमा छु।<br>ma gharmā chu | I am at home. | Location, so the छ set: topic 2 |
-| म बिहान घरमा हुन्छु।<br>ma bihān gharmā hunchu | I am usually at home in the morning. | A regular time setting, so the हुन्छ set: topic 4 |
+| Identity · हो | हौं / haũ | होइनौं / hoinaũ |
+| State or location · छ | छौं / chaũ | छैनौं / chainaũ |
+| Routine · हुन्छ | हुन्छौं / hunchaũ | हुँदैनौं / hũdainaũ |
 
-### हो set: six basic person groups, positive and negative
-
-| Person and reading | Positive and reading | Negative and reading |
+| Respectful forms | Positive | Negative |
 | --- | --- | --- |
-| I<br>म / ma | हुँ / hũ | होइनँ / hoinã |
-| we<br>हामी / hāmī | हौं / haũ | होइनौं / hoinaũ |
-| you<br>तपाईं / tapāĩ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| you plural<br>तपाईंहरू / tapāĩharū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| he/she<br>उहाँ / uhā̃ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| they<br>उहाँहरू / uhā̃harū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-
-### छ set: six basic person groups, positive and negative
-
-| Person and reading | Positive and reading | Negative and reading |
-| --- | --- | --- |
-| I<br>म / ma | छु / chu | छैनँ / chainã |
-| we<br>हामी / hāmī | छौं / chaũ | छैनौं / chainaũ |
-| you<br>तपाईं / tapāĩ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| you plural<br>तपाईंहरू / tapāĩharū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| he/she<br>उहाँ / uhā̃ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| they<br>उहाँहरू / uhā̃harū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-
-### हुन्छ set: six basic person groups, positive and negative
-
-| Person and reading | Positive and reading | Negative and reading |
-| --- | --- | --- |
-| I<br>म / ma | हुन्छु / hunchu | हुँदिनँ / hũdinã |
-| we<br>हामी / hāmī | हुन्छौं / hunchaũ | हुँदैनौं / hũdainaũ |
-| you<br>तपाईं / tapāĩ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| you plural<br>तपाईंहरू / tapāĩharū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| he/she<br>उहाँ / uhā̃ | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-| they<br>उहाँहरू / uhā̃harū | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
-
-Practice focus: Identity uses the हो family: हामी takes हौं. Distinguish location छौं and habitual/change हुन्छौं.
-A current state uses the छ family: म takes छु, unlike identity हुँ or habitual/change हुन्छु.
-A regular location can use the हुन्छ family: म takes हुन्छु. Contrast this habitual context with छु for a location right now.
-
-
-See topic 7 for respect/familiarity and topics 1–2 for **हो**/छ.
-
-Choose a form of हुनु according to what you mean.
+| You (one or more)<br>तपाईं · तपाईंहरू<br>Someone you respect<br>उहाँ · उहाँहरू | हुनुहुन्छ / hunuhuncha | हुनुहुन्न / hunuhunna |
 
 ### लेख्नु · lekhnu · write
 
@@ -3431,7 +3508,3 @@ Choose a form of हुनु according to what you mean.
 | यो पहिले पुस्तकालय थियो। | yo pahile pustakālaya thiyo | This used to be a library. |
 | मेरो कापी अस्ति यहाँ थिएन। | mero kāpī asti yahā̃ thiena | My notebook was not here the day before yesterday. |
 | उहाँ बाहिर हुनुहुन्छ। | uhā̃ bāhira hunuhuncha | That person is outside. |
-
-Use the **हो** family for present identity and the छ family for present existence.
-
-Past statements use the थियो family while retaining person, number and respect distinctions.

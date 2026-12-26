@@ -144,21 +144,6 @@
     "sha256": "a3d2465a8ce2444579663789c09683f3979660c6475c617e72f6954821624944",
     "bytes": 13392
   },
-  "मलाई जाडो लाग्छ।": {
-    "url": "https://content.safa-lang.com/nepali/learning/30f41958185d81a4216a80bbb4b0029215226c389b5af11a2990c3f5d28e9ded.mp3",
-    "sha256": "30f41958185d81a4216a80bbb4b0029215226c389b5af11a2990c3f5d28e9ded",
-    "bytes": 12384
-  },
-  "मलाई भोक लाग्यो।": {
-    "url": "https://content.safa-lang.com/nepali/learning/08ac195ce2042ea3d7c2c9322b9253c9e10071564000a4e94bcfb06bd796c435.mp3",
-    "sha256": "08ac195ce2042ea3d7c2c9322b9253c9e10071564000a4e94bcfb06bd796c435",
-    "bytes": 12096
-  },
-  "मलाई निद्रा लागेको छ।": {
-    "url": "https://content.safa-lang.com/nepali/learning/7b81e25df271a7adf6ecb948b3734f61850c6cd5ac9b3160450065d5549e723b.mp3",
-    "sha256": "7b81e25df271a7adf6ecb948b3734f61850c6cd5ac9b3160450065d5549e723b",
-    "bytes": 14112
-  },
   "सन्चै छु।": {
     "url": "https://content.safa-lang.com/nepali/learning/1e85af075d130a06ce6e364bf98cd0fd0365b2c4a87b4ef4cca0ebdc063c38d3.mp3",
     "sha256": "1e85af075d130a06ce6e364bf98cd0fd0365b2c4a87b4ef4cca0ebdc063c38d3",
@@ -168,6 +153,21 @@
     "url": "https://content.safa-lang.com/nepali/learning/fbcc38fa04e35006537c963d372e5e67e8af0110e8efae278853bcbc53f107d3.mp3",
     "sha256": "fbcc38fa04e35006537c963d372e5e67e8af0110e8efae278853bcbc53f107d3",
     "bytes": 11808
+  },
+  "म अहिले खुसी छु।": {
+    "url": "https://content.safa-lang.com/nepali/learning/f162d0d28c18ca9182f2b54b1710ac02778e6ca6bb49100f126aa46314458b33.mp3",
+    "sha256": "f162d0d28c18ca9182f2b54b1710ac02778e6ca6bb49100f126aa46314458b33",
+    "bytes": 13392
+  },
+  "उहाँ तयार हुनुहुन्छ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/900c8a7e7a152fd8feb7ae4baa1b70d9d7c30f360fba2064ff447bf2551935ed.mp3",
+    "sha256": "900c8a7e7a152fd8feb7ae4baa1b70d9d7c30f360fba2064ff447bf2551935ed",
+    "bytes": 13536
+  },
+  "यो खाना पिरो छैन।": {
+    "url": "https://content.safa-lang.com/nepali/learning/8b5d13e9efaa11623e4aa645bd0663303eca53ecca7b67538b2f85bd111bc42f.mp3",
+    "sha256": "8b5d13e9efaa11623e4aa645bd0663303eca53ecca7b67538b2f85bd111bc42f",
+    "bytes": 13536
   },
   "म व्यस्त छु।": {
     "url": "https://content.safa-lang.com/nepali/learning/a8d45bc743928f0279405c6690d33a51dd6756e9b9c8e99bd1992cef0184cfb6.mp3",
@@ -253,6 +253,11 @@
     "url": "https://content.safa-lang.com/nepali/learning/8feb2aac697e937f1948ade675def1ca1e94b7e913ef93a4031d487ffc16485c.mp3",
     "sha256": "8feb2aac697e937f1948ade675def1ca1e94b7e913ef93a4031d487ffc16485c",
     "bytes": 11232
+  },
+  "मलाई जाडो लाग्छ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/30f41958185d81a4216a80bbb4b0029215226c389b5af11a2990c3f5d28e9ded.mp3",
+    "sha256": "30f41958185d81a4216a80bbb4b0029215226c389b5af11a2990c3f5d28e9ded",
+    "bytes": 12384
   },
   "मसँग किताब छ।": {
     "url": "https://content.safa-lang.com/nepali/learning/598e10117b77123cf5cf0f89cfc8c509dd82f718c85c8273a901081d8b36c66c.mp3",
@@ -719,25 +724,15 @@
     "sha256": "f0dcbc3f70ccf001861b50acb064daee0781f80ad8c6438371c3146d8dc6964b",
     "bytes": 13824
   },
-  "म काम गर्दिनँ।": {
-    "url": "https://content.safa-lang.com/nepali/learning/32933a1f46574242b4de638ae2752ef136d6bc27ab6e027773a86f2764bf1501.mp3",
-    "sha256": "32933a1f46574242b4de638ae2752ef136d6bc27ab6e027773a86f2764bf1501",
-    "bytes": 12528
-  },
-  "मैले काम गरिनँ।": {
-    "url": "https://content.safa-lang.com/nepali/learning/ed04c2b6d370a0b80fa4a8a7a25580314da08d966e7e87a39e3e1516a5b52983.mp3",
-    "sha256": "ed04c2b6d370a0b80fa4a8a7a25580314da08d966e7e87a39e3e1516a5b52983",
-    "bytes": 12672
-  },
-  "मैले काम गरेनँ।": {
-    "url": "https://content.safa-lang.com/nepali/learning/f308feb192bdc8e1685cd8ad665edba85c3909db7e1f8ee881e082edc15f9218.mp3",
-    "sha256": "f308feb192bdc8e1685cd8ad665edba85c3909db7e1f8ee881e082edc15f9218",
-    "bytes": 12672
-  },
   "म कहिल्यै चुरोट खाँदिनँ।": {
     "url": "https://content.safa-lang.com/nepali/learning/a40cebc84e713dd3c82b14b1b7e6130156046059da9f25cb3033d03b9c3a2eee.mp3",
     "sha256": "a40cebc84e713dd3c82b14b1b7e6130156046059da9f25cb3033d03b9c3a2eee",
     "bytes": 15120
+  },
+  "हामी आइतबार स्कूल जाँदैनौं।": {
+    "url": "https://content.safa-lang.com/nepali/learning/b779b14f8028f47c371a5486956153c210eb49520a96b920f94d82442281a759.mp3",
+    "sha256": "b779b14f8028f47c371a5486956153c210eb49520a96b920f94d82442281a759",
+    "bytes": 16992
   },
   "म अहिले काम गर्दैछु।": {
     "url": "https://content.safa-lang.com/nepali/learning/5ebe78bcb71de16f18613ad26e75cbbc0bda078007683c9de8f1a48f1f43913d.mp3",
@@ -794,6 +789,11 @@
     "sha256": "faa2b4f1c3e37277a5ee2e44b791e7b7b5d59247b5b59555db88a9dd205db2a5",
     "bytes": 11952
   },
+  "मलाई भोक लाग्यो।": {
+    "url": "https://content.safa-lang.com/nepali/learning/08ac195ce2042ea3d7c2c9322b9253c9e10071564000a4e94bcfb06bd796c435.mp3",
+    "sha256": "08ac195ce2042ea3d7c2c9322b9253c9e10071564000a4e94bcfb06bd796c435",
+    "bytes": 12096
+  },
   "म घर गएँ।": {
     "url": "https://content.safa-lang.com/nepali/learning/f47c94442e997f63e2b4ea92712d96398d8db7b5e25ce12ede7343e340ede4ed.mp3",
     "sha256": "f47c94442e997f63e2b4ea92712d96398d8db7b5e25ce12ede7343e340ede4ed",
@@ -818,6 +818,21 @@
     "url": "https://content.safa-lang.com/nepali/learning/1aded358196428b2c52f8283ca3beef5f71d71dbee1495fd4025839fb09f338f.mp3",
     "sha256": "1aded358196428b2c52f8283ca3beef5f71d71dbee1495fd4025839fb09f338f",
     "bytes": 11232
+  },
+  "म काम गर्दिनँ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/32933a1f46574242b4de638ae2752ef136d6bc27ab6e027773a86f2764bf1501.mp3",
+    "sha256": "32933a1f46574242b4de638ae2752ef136d6bc27ab6e027773a86f2764bf1501",
+    "bytes": 12528
+  },
+  "मैले काम गरिनँ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/ed04c2b6d370a0b80fa4a8a7a25580314da08d966e7e87a39e3e1516a5b52983.mp3",
+    "sha256": "ed04c2b6d370a0b80fa4a8a7a25580314da08d966e7e87a39e3e1516a5b52983",
+    "bytes": 12672
+  },
+  "मैले काम गरेनँ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/f308feb192bdc8e1685cd8ad665edba85c3909db7e1f8ee881e082edc15f9218.mp3",
+    "sha256": "f308feb192bdc8e1685cd8ad665edba85c3909db7e1f8ee881e082edc15f9218",
+    "bytes": 12672
   },
   "म भोलि किताब पढ्नेछु।": {
     "url": "https://content.safa-lang.com/nepali/learning/a510f4da939f7456d37d6f35aefdbb6348f023d75b7f8e7fae2887523d1c5522.mp3",
@@ -878,6 +893,11 @@
     "url": "https://content.safa-lang.com/nepali/learning/83df82507c325f3187829b05c99c5d2aa5739f0a9efbf0e7ef0e038fcfcdee4a.mp3",
     "sha256": "83df82507c325f3187829b05c99c5d2aa5739f0a9efbf0e7ef0e038fcfcdee4a",
     "bytes": 13536
+  },
+  "मलाई निद्रा लागेको छ।": {
+    "url": "https://content.safa-lang.com/nepali/learning/7b81e25df271a7adf6ecb948b3734f61850c6cd5ac9b3160450065d5549e723b.mp3",
+    "sha256": "7b81e25df271a7adf6ecb948b3734f61850c6cd5ac9b3160450065d5549e723b",
+    "bytes": 14112
   },
   "मैले यो फिल्म अझै हेरेको छैनँ।": {
     "url": "https://content.safa-lang.com/nepali/learning/f68d48e7c28d867a5d81d814a11bf39da41a77aa1ffea2c4165b985dc6964720.mp3",

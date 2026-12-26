@@ -8,7 +8,7 @@ Introduction to the Nepali Language, BCcampus chapters 8, 9 and 15.
 """
 from copy import deepcopy
 import re
-from nepali_lesson_placement import place_sections, place_spoken_card
+from nepali_lesson_placement import align_practice, place_sections, place_spoken_card
 
 # (theme, numbered rule): bilingual heading, explanation, and compact comparison.
 # Rows contain a written form/reading followed by Japanese and English meanings.
@@ -23,16 +23,7 @@ add(2, 1, '何があるかで、छ・छन्を選ぶ', 'Choose छ or छन
     '**場所＋मा**の後ろに、そこにある物・いる人と動詞を置けます。場所を先に置くと「そこに何があるか」、物を先に置くと「その物はどこか」を伝えやすくなります。\n**छ＝一つの物など、छन्＝複数の物など**。人なら私のछु、私たちのछौं、敬意のहुनुहुन्छにします。',
     'A location takes **मा**. Put the location first to introduce what is there, or the thing first to say where it is.\nUse **छ for a singular thing**, **छन् for plural things**. For people, use छु with म, छौं with हामी, and हुनुहुन्छ for respectful subjects.',
     [('टेबलमा किताब छ।\nṭebalmā kitāb cha', '机の上に本があります。', 'There is a book on the table.'),
-     ('टेबलमा दुई किताब छन्।\nṭebalmā duī kitāb chan', '机の上に本が2冊あります。数があるので、हरूがなくても複数。', 'There are two books on the table. The number already marks plurality; हरू is not required here.')])
-
-add(3, 3, 'मलाई＋感覚＋लाग्नु：誰がどう感じる？', 'मलाई + sensation + लाग्नु: who feels it?',
-    '**मलाई（malāī）＝私には**。感覚を経験する人にलाईを付けます。\n**मलाई／हामीलाई／तपाईंलाई／उहाँलाई＋感覚＋लाग्छ**。感じる人を替えても、この型のलाग्छをलाग्छुやलाग्नुहुन्छにはしません。\n**म खुसी छु**（ma khusī chu／私はうれしいです）は主語मを使う別の型です。',
-    '**मलाई (malāī) means “to me”**: लाई marks the person experiencing the sensation.\nUse **मलाई/हामीलाई/तपाईंलाई/उहाँलाई + sensation + लाग्छ**. Changing that person does not change लाग्छ to लाग्छु or लाग्नुहुन्छ in this construction.\n**म खुसी छु** (ma khusī chu, I am happy) is a different construction with म as the subject.',
-    [('मलाई जाडो लाग्छ।\nmalāī jāḍo lāgcha', '私は寒く感じます。जाडो＝寒さ。', 'I feel cold. जाडो = cold.'),
-     ('मलाई भोक लाग्यो।\nmalāī bhok lāgyo', 'おなかがすきました。भोक＝空腹。今、空腹になったと伝える時にも使います。', 'I am hungry / I got hungry. भोक = hunger. This can announce hunger felt now.'),
-     ('मलाई निद्रा लागेको छ।\nmalāī nidrā lāgeko cha', '私は眠くなっています。निद्रा＝眠気・睡眠。', 'I am feeling sleepy. निद्रा = sleep/sleepiness.')],
-    '**लाग्छ → लाग्यो → लागेको छ**は、普段の感じ方・その感覚が生じたこと・今続く感覚を比べる基本形です。लाग्योは過去形でも「今おなかがすいた」のように現在の感覚を伝えられます。\n否定は**लाग्दैन（lāgdaina）／लागेन（lāgena）／लागेको छैन（lāgeko chaina）**。',
-    '**लाग्छ → लाग्यो → लागेको छ** help distinguish a general feeling, a feeling that arose, and a resulting feeling now. Although लाग्यो is past in form, it can announce a present sensation such as becoming hungry.\nNegatives: **लाग्दैन (lāgdaina), लागेन (lāgena), लागेको छैन (lāgeko chaina)**.')
+     ('टेबलमा दुई किताब छन्।\nṭebalmā duī kitāb chan', '机の上に本が2冊あります。दुई（2）で複数だと分かるので、ここでは हरू を省けます。', 'There are two books on the table. The number already marks plurality; हरू is not required here.')])
 
 add(8, 1, '辞書形から、私の現在形を作る', 'Build the present form from the dictionary form',
     '**語幹＝語尾を付け替える土台**です。まず辞書形の最後のनुを外して、下の完成形と比べます。\n子音で終わる語幹は、文字では्を含む形になります。母音や鼻音の変化もあるため、全てを同じ綴りにしません。',
@@ -41,12 +32,6 @@ add(8, 1, '辞書形から、私の現在形を作る', 'Build the present form 
      ('पढ्नु → पढ् → पढ्छु\npaḍhnu → paḍh → paḍhchu', '読む・勉強する → 語幹 → 私は読みます。', 'read/study → stem → I read.'),
      ('खानु → खान्छु／जानु → जान्छु\nkhānu → khānchu / jānu → jānchu', '私は食べます／行きます。母音で終わる語幹の形も、完成形で覚えます。', 'I eat / I go. Learn these vowel-stem forms as complete patterns.'),
      ('आउनु → आउँछु\nāunu → āũchu', '私は来ます。ँは鼻音の目印です。', 'I come. ँ marks nasalization.')])
-
-add(9, 4, 'गर्दिनँとगरिनँ：似た否定を聞き分ける', 'गर्दिनँ versus गरिनँ: two different negatives',
-    '**現在の否定にはदがある**形を比べましょう。過去の私の否定には-इनँ系と-एनँ系の形があり、この教材の例題にはगरिनँも出ます。',
-    'Compare the **द in the present negative** with the past forms. First-person past negatives include -इनँ and -एनँ variants; the examples in this course also use गरिनँ.',
-    [('म काम गर्दिनँ।\nma kām gardinã', '私は仕事をしません。現在・習慣・意志の否定。', 'I do not / will not work: present, habitual or intended non-action.'),
-     ('मैले काम गरिनँ।／मैले काम गरेनँ।\nmaile kām garinã / maile kām garenã', '私は仕事をしませんでした。過去の否定の二つの形。', 'I did not work: two first-person past negative forms.')])
 
 add(10, 3, '-रहेकोの前と後ろを分ける', 'Separate the parts of -रहेको',
     '**गरि＋रहेको＋छु → गरिरहेको छु**（gari + raheko + chu → gariraheko chu／私はしている途中です）。\n「動作＋続いている形＋人称の形」と分けます。**-दै＋छ系**と同じく進行を表せます。',
@@ -69,16 +54,16 @@ add(13, 1, '-नेछの未来形を組み立てる', 'Build the future form in
     '**गर्नु → गर् + ने + छु → गर्नेछु** (garnu → gar + ne + chu → garnechu) gives “I will do”.\nPlain forms combine -ने with a personal ending. Respectful forms use the different sequence **-नुहुनेछ**.',
     [('म गर्नेछु।\nma garnechu', '私はするでしょう・します。', 'I will do it.'),
      ('हामी गर्नेछौं।\nhāmī garnechaũ', '私たちはするでしょう・します。', 'We will do it.'),
-     ('उहाँ गर्नुहुनेछ।\nuhā̃ garnuhunecha', 'その方はするでしょう・します。敬意の形。', 'That person will do it: respectful.')],
+     ('उहाँ गर्नुहुनेछ।\nuhā̃ garnuhunecha', 'その方はするでしょう・します。敬意の形。', 'They’ll do it. This is the respectful form for one person.')],
     '下の「活用・語彙」では、**भोलि＋現在形**で日常の予定を伝える形も比べられます。未来を話す時に、常に-नेछが必要なわけではありません。',
     'The Forms & words tab also compares everyday plans expressed with **भोलि + the present form**. Future time does not always require -नेछ.')
 
 add(15, 6, '-एको・-एकी・-एका：何に合わせる？', '-एको, -एकी, -एका: what do they agree with?',
     'まず**行く・来るなど、自動詞の人を説明する形**で比べます。最後のछु・छौंだけでなく、その前の分詞にも性・数が表れることがあります。',
     'Start with **intransitive actions such as going and coming**. Gender and number can appear on the participle as well as on the final छु/छौं auxiliary.',
-    [('म गएको छु।／म गएकी छु।\nma gaeko chu / ma gaekī chu', '私は行ったことがあります。基本形／女性形の例。', 'I have been/gone: basic and feminine forms.'),
-     ('हामी गएका छौं।\nhāmī gaekā chaũ', '私たちは行ったことがあります。複数の例。', 'We have been/gone: a plural example.'),
-     ('उहाँ जानुभएको छ।\nuhā̃ jānubhaeko cha', 'その方は行ったことがあります・行っています。敬意はनुभएकोに表します。', 'That person has been/gone. Respect is expressed in नुभएको.')],
+    [('म गएको छु।／म गएकी छु।\nma gaeko chu / ma gaekī chu', '私は行ったことがあります。基本形／女性形の例。', 'I’ve been there. The second example uses the feminine form.'),
+     ('हामी गएका छौं।\nhāmī gaekā chaũ', '私たちは行ったことがあります。複数の例。', 'We’ve been there. Look for गएका before छौं.'),
+     ('उहाँ जानुभएको छ।\nuhā̃ jānubhaeko cha', 'その方は行ったことがあります・行っています。敬意はनुभएकोに表します。', 'They’ve gone. नुभएको shows respect for the person.')],
     '**ले付きの他動詞では、分詞を人数だけで機械的に変えません。** 対象や構文にも一致が関係し、**हामीले काम गरेको छौं**（hāmīle kām gareko chaũ／私たちは仕事を済ませています）のような組もあります。',
     '**With a ले-marked transitive agent, do not change the participle solely by counting people.** Agreement also involves the object/construction: compare **हामीले काम गरेको छौं** (hāmīle kām gareko chaũ, we have done the work).')
 
@@ -133,7 +118,7 @@ add(21, 1, 'पर्छ＝必要：前は辞書形の-नु', 'पर्छ fo
     '**पर्नु（parnu）→ पर्छ（parcha）**。動詞の辞書形と組むと「〜する必要がある」です。\n**必要な人＋लाई／ले＋動作の-नु形＋पर्छ**。この教材ではमलाईの型を先に学びます。मलाई・हामीलाई・उहाँलाईに替えても、この必要のपर्छは変えません。',
     '**पर्नु (parnu) → पर्छ (parcha)**. With a dictionary-form verb it expresses necessity.\nUse **the responsible person + लाई/ले + an action in -नु + पर्छ**. Start with the मलाई pattern used here. Changing मलाई to हामीलाई or उहाँलाई does not change पर्छ in this necessity construction.',
     [('मलाई पढ्नु पर्छ।\nmalāī paḍhnu parcha', '私は勉強する必要があります。पढ्नुは辞書形のまま。', 'I need to study. पढ्नु keeps its dictionary form.'),
-     ('उहाँलाई पढ्नु पर्छ।\nuhā̃lāī paḍhnu parcha', 'その方は勉強する必要があります。敬意の相手でも、このपर्छは共通。', 'That person needs to study. पर्छ stays the same despite the respectful experiencer.')],
+     ('उहाँलाई पढ्नु पर्छ।\nuhā̃lāī paḍhnu parcha', 'その方は勉強する必要があります。敬意の相手でも、このपर्छは共通。', 'They need to study. उहाँलाई shows respect and पर्छ stays the same.')],
     '**पढ्न सक्छु**（読める）のपढ्नと比べ、**पढ्नु पर्छ**（読む必要がある）には最後のुがあることを確認します。पढ्नुपर्छと続けて書くこともあります。',
     'Compare **पढ्न सक्छु** (can read) with **पढ्नु पर्छ** (need to read): necessity keeps final ु. The joined spelling पढ्नुपर्छ is also used.')
 
@@ -207,8 +192,8 @@ add(23, 2, '語尾の基本：オ → イ／ア', 'The ending pattern: o → ī 
 add(23, 5, 'आ形でも、人数が複数とは限らない', 'An ā form does not always mean several people',
     '**-ा（ā）は複数以外にも、敬意や後置詞につながる形で現れます。** 人数は名詞・数詞・文脈と一緒に判断します。',
     '**-ा (ā) can also occur in honorific agreement or an oblique form before a postposition.** Use the noun, numbers and context to determine how many people are meant.',
-    [('एक जना राम्रा शिक्षक\nek janā rāmrā śikṣak', '良い先生が1人。एक जना＝1人なので、敬意に関わるआ形と分かる。', 'One good teacher. एक जना means one person; the ā form is honorific here.'),
-     ('एउटा सानो केटा → एउटा साना केटाले\neuṭā sāno keṭā → euṭā sānā keṭāle', '1人の小さい男の子 → その男の子が〈लेを伴う形〉。1人のままでもआ形が出る。', 'One small boy → that boy as a ले-marked agent. The ā form can occur while the referent remains singular.')],
+    [('एक जना राम्रा शिक्षक\nek janā rāmrā śikṣak', '良い先生が1人。एक जना＝1人なので、敬意に関わるआ形と分かる。', 'One good teacher. एक जना signals one person. राम्रा shows respect here.'),
+     ('एउटा सानो केटा → एउटा साना केटाले\neuṭā sāno keṭā → euṭā sānā keṭāle', '1人の小さい男の子 → その男の子が〈लेを伴う形〉。1人のままでもआ形が出る。', 'One little boy → the same boy doing something. Notice साना when केटा takes ले.')],
     'まず前の表で基本の形を覚え、この項目は「アを見ても即座に複数と決めない」ための補足として使ってください。',
     'Learn the basic pattern first. Use this note to avoid automatically interpreting every ā form as plural.')
 
@@ -235,13 +220,13 @@ add(26, 6, 'किनभनेとत्यसैले：理由を先に言う�
 add(29, 3, 'जोの形は、前後の文で別々に選ぶ', 'Choose the relative and matching forms separately',
     '**जो＝〜する人、जसले＝〜した人が、जसलाई＝〜する相手に**。前後の節で同じ人を指していても、役割は同じとは限りません。',
     '**जो refers to a person; जसले marks a relative agent; जसलाई marks a relative recipient/experiencer.** The same person can have different roles in the two clauses.',
-    [('जसले यो लेख्नुभयो, उहाँ मेरो साथी हुनुहुन्छ।\njasle yo lekhnubhayo, uhā̃ mero sāthī hunuhuncha', 'これを書いた方は、私の友達です。前半は書いた動作主なのでजसले。後半は人物紹介なのでउहाँ。', 'The person who wrote this is my friend. जसले marks the writer in the first clause; उहाँ is the identifying subject in the second.'),
+    [('जसले यो लेख्नुभयो, उहाँ मेरो साथी हुनुहुन्छ।\njasle yo lekhnubhayo, uhā̃ mero sāthī hunuhuncha', 'これを書いた方は、私の友達です。前半は書いた動作主なのでजसले。後半は人物紹介なのでउहाँ。', 'The person who wrote this is my friend. जसले points to the writer. उहाँ refers back to that person.'),
      ('जसलाई पानी चाहिन्छ, उहाँलाई दिनुहोस्।\njaslāī pānī cāhincha, uhā̃lāī dinuhos', '水が必要な方にあげてください。前半は必要な人、後半は渡す相手なので、両方लाई。', 'Give it to the person who needs water. The first clause has an experiencer, the second a recipient: both use लाई.')])
 
 add(31, 1, 'लाग्छ・लाग्यो：考えた内容を一文で続ける', 'लाग्छ and लाग्यो with a complete thought',
     '**考える人＋लाई＋［内容］＋जस्तो लाग्छ**は「その人には〜のように思える」。\n身体の感覚の**जाडो लाग्छ**と同じलाग्नुでも、ここでは考えの内容を受けます。',
     '**Experiencer + [content] + जस्तो लाग्छ** means “it seems to that person that …”.\nThe verb is the same लाग्नु as in **जाडो लाग्छ**, but here it takes the content of a thought.',
-    [('मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्छ।\nmalāī uhā̃ gharmā hunuhuncha jasto lāgcha', '私は、その方は家にいると思います。हुनुहुन्छはその方に対応し、लाग्छは「思える」の型。', 'I think that person is at home. हुनुहुन्छ agrees with that person; लाग्छ belongs to the “seems to me” construction.'),
+    [('मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्छ।\nmalāī uhā̃ gharmā hunuhuncha jasto lāgcha', '私は、その方は家にいると思います。हुनुहुन्छはその方に対応し、लाग्छは「思える」の型。', 'I think they’re at home. हुनुहुन्छ refers to the other person. लाग्छ expresses my impression.'),
      ('मलाई उहाँ घरमा हुनुहुन्छ जस्तो लाग्यो।\nmalāī uhā̃ gharmā hunuhuncha jasto lāgyo', '私は、その方は家にいると思いました。思った時点を過去にする。', 'I thought that person was at home. लाग्यो puts the impression in the past.')],
     '**मलाई लाग्छ, …**（malāī lāgcha／私は思いますが、…）の語順もあります。**लाग्दैन**（lāgdaina）は「そうは思えない」です。',
     'The order **मलाई लाग्छ, …** (malāī lāgcha, I think …) also occurs. **लाग्दैन** (lāgdaina) negates the impression.')
@@ -249,15 +234,15 @@ add(31, 1, 'लाग्छ・लाग्यो：考えた内容を一文で�
 add(31, 4, 'पर्छ：義務と「〜に違いない」を区別', 'पर्छ: obligation versus inference',
     '**動作の-नु＋पर्छ＝する必要**。**完了の形＋हुनु पर्छ＝そうなったはずだという推論**。前にある形が意味を変えます。',
     '**Action in -नु + पर्छ expresses necessity. A perfect participle + हुनु पर्छ expresses an inference** about what must have happened. Read the preceding form.',
-    [('उहाँलाई जानु पर्छ।\nuhā̃lāī jānu parcha', 'その方は行く必要があります。これからの行為への必要。', 'That person needs to go: a required action.'),
-     ('उहाँ जानुभएको हुनु पर्छ।\nuhā̃ jānubhaeko hunu parcha', 'その方はもう行かれたに違いありません。根拠からの推測。', 'That person must have gone: an inference from evidence.')],
+    [('उहाँलाई जानु पर्छ।\nuhā̃lāī jānu parcha', 'その方は行く必要があります。これからの行為への必要。', 'They must go. It’s their obligation.'),
+     ('उहाँ जानुभएको हुनु पर्छ।\nuhā̃ jānubhaeko hunu parcha', 'その方はもう行かれたに違いありません。根拠からの推測。', 'They must have gone. I’m drawing a conclusion from the evidence.')],
     '**हुन सक्छ**（huna sakcha／そうである可能性がある）は可能性を残す言い方です。**हुनु पर्छ**の推論も、確認済みの事実を報告する形とは区別します。',
     '**हुन सक्छ** (huna sakcha, may be) leaves a possibility open. Inferential **हुनु पर्छ** is also different from reporting a verified fact.')
 
 add(33, 3, 'लगाउनुとलाग्नु：似ている別の動詞', 'लगाउनु and लाग्नु are different verbs',
     '**動作の-न形＋लगाउनु（lagāunu）＝人に〜させる**。**लाग्नु（lāgnu）＝感じる・かかる**などとは別の動詞です。',
     '**Action in -न + लगाउनु (lagāunu) means to make/have someone do something**. It is a different verb from **लाग्नु (lāgnu), feel/take/seem**.',
-    [('उहाँले मलाई लेख्न लगाउनुभयो।\nuhā̃le malāī lekhna lagāunubhayo', 'その方は私に書かせました。उहाँले＝させた人、मलाई＝書く人、लेख्न＝書く動作。', 'That person had me write. उहाँले is the causer; मलाई is the writer; लेख्न is the action.'),
+    [('उहाँले मलाई लेख्न लगाउनुभयो।\nuhā̃le malāī lekhna lagāunubhayo', 'その方は私に書かせました。उहाँले＝させた人、मलाई＝書く人、लेख्न＝書く動作。', 'They got me to write. उहाँले tells you who arranged it. मलाई tells you who wrote.'),
      ('मलाई जाडो लाग्यो।\nmalāī jāḍo lāgyo', '私は寒くなりました。このलाग्योは使役ではありません。', 'I felt/got cold. This लाग्यो is not causative.')],
     '過去・敬意は後ろの**लगाउनुभयो**が担い、前のलेख्नをलेख्नुभयोにしません。',
     'The final **लगाउनुभयो** carries past tense and respect; the preceding लेख्न does not become लेख्नुभयो.')
@@ -265,8 +250,8 @@ add(33, 3, 'लगाउनुとलाग्नु：似ている別の動詞',
 add(34, 2, '直接引用から、内容を伝える形へ', 'From direct words to reported content',
     '**引用内のम＝元の発言者**です。その言葉をそのまま残す直接引用と、「自分が〜であること」と内容にまとめる形を比べます。',
     '**म inside a quotation refers to the original speaker**. Compare preserving those words with reporting the content as “that they themselves …”.',
-    [('उहाँले “म बिरामी छु” भन्नुभयो।\nuhā̃le “ma birāmī chu” bhannubhayo', 'その方は「私は病気です」と言いました。元のछुを保つ。', 'That person said, “I am ill.” The original छु stays inside the quotation.'),
-     ('उहाँले आफू बिरामी भएको बताउनुभयो।\nuhā̃le āphū birāmī bhaeko batāunubhayo', 'その方は自分が病気だと伝えました。आफू＝本人、भएको＝そうであるという内容を結ぶ形。', 'That person reported being ill. आफू refers to that person; भएको connects the reported state.')],
+    [('उहाँले “म बिरामी छु” भन्नुभयो।\nuhā̃le “ma birāmī chu” bhannubhayo', 'その方は「私は病気です」と言いました。元のछुを保つ。', 'She said, “I’m ill.” Keep छु inside her exact words.'),
+     ('उहाँले आफू बिरामी भएको बताउनुभयो।\nuhā̃le āphū birāmī bhaeko batāunubhayo', 'その方は自分が病気だと伝えました。आफू＝本人、भएको＝そうであるという内容を結ぶ形。', 'She said she was ill. आफू points back to the speaker and भएको reports her condition.')],
     '**भएकोを入れれば全ての引用が作れるわけではありません。** 行動なら**आफू आउने**（āphū āune／自分が来る）など、伝える内容に合う形を選びます。',
     '**भएको is not a universal marker for every quotation.** An action can instead take a form such as **आफू आउने** (āphū āune, that they will come), according to the reported content.')
 
@@ -348,7 +333,9 @@ def identity_tables(blocks, lang):
     }
     for number, (headers, rows) in tables.items():
         start = next(i for i, b in enumerate(blocks) if b['type'] == 'h' and b['text'].startswith(f'{number}. '))
-        end = next(i for i in range(start + 1, len(blocks)) if blocks[i]['type'] == 'h')
+        end = next(i for i in range(start + 1, len(blocks)) if blocks[i]['type'] == 'h'
+                   or blocks[i].get('practiceRuleV3') or blocks[i].get('lessonSupplement')
+                   or blocks[i].get('beginnerIntroEnd'))
         tone = 'rose' if number == 5 else 'violet'
         blocks[start + 1:end] = [
             {'type': 'p', 'text': leads[number], 'presentation': {'tone': tone, 'role': 'body'}, 'l1ExampleSupport': 1},
@@ -378,10 +365,10 @@ def location_tables(blocks, lang):
     here = tr('ここ', 'Here', '여기', 'هنا')
     there = tr('そこ', 'There', '거기', 'هناك')
     far = tr('あそこ', 'Over there', '저기', 'هناك بعيدًا')
-    identity = tr('断定・同定', 'Identity', '정체', 'التعريف')
-    existence = tr('存在', 'Existence', '존재', 'الوجود')
-    possession = tr('所持', 'Possession', '소지', 'الحيازة')
-    location = tr('所在', 'Location', '위치', 'المكان')
+    identity = tr('何かを言う', 'Identity', '정체', 'التعريف')
+    existence = tr('何があるか', 'Existence', '존재', 'الوجود')
+    possession = tr('持っている物', 'Possession', '소지', 'الحيازة')
+    location = tr('ある場所', 'Location', '위치', 'المكان')
     pen_here = example('यहाँ कलम छ।', 'ここにペンがあります。', 'There is a pen here.', '여기에 펜이 있어요.', 'يوجد قلم هنا.')
     pen_held = example('मसँग कलम छ।', '私はペンを持っています。', 'I have a pen.', '저는 펜을 가지고 있어요.', 'معي قلم.')
     pen_on_table = example('टेबलमा कलम छ।', '机の上にペンがあります。', 'There is a pen on the table.', '책상 위에 펜이 있어요.', 'على الطاولة قلم.')
@@ -391,7 +378,7 @@ def location_tables(blocks, lang):
                  ['뜻', '네팔어', '쓰는 상황'], ['المعنى', 'بالنيبالية', 'متى تُستخدم']), [
             [here, 'यहाँ', tr('自分のいる場所や、すぐ近くを指す。', 'Point to where you are or somewhere nearby.', '내가 있는 곳이나 바로 가까운 곳을 가리켜요.', 'تشير إلى مكانك أو إلى مكان قريب منك.')],
             [there, 'त्यहाँ', tr('相手の近くや、すでに話に出た場所を指す。遠くにも使える。', 'Refer to a place near the listener or one already mentioned. It can also be far away.', '상대방 곁이나 이미 이야기한 곳을 가리켜요. 먼 곳에도 쓸 수 있어요.', 'تشير إلى مكان قرب مخاطبك أو سبق ذكره، وقد يكون بعيدًا.')],
-            [far, 'उहाँ', tr('離れた場所を指す。指さして「あそこ」と伝えるなら उ त्यहाँ とも言う。', 'Point to a distant place. You can also say उ त्यहाँ while pointing.', '멀리 있는 곳을 가리켜요. 손으로 가리키며 उ त्यहाँ라고도 해요.', 'تشير إلى مكان بعيد. ويمكنك قول उ त्यहाँ وأنت تشير إليه.')],
+            [far, 'उ त्यहाँ' if lang == 'ja' else 'उहाँ', tr('遠くを指さして「あそこ」と示す。त्यहाँ だけでも通じる。', 'Point to a distant place. You can also say उ त्यहाँ while pointing.', '멀리 있는 곳을 가리켜요. 손으로 가리키며 उ त्यहाँ라고도 해요.', 'تشير إلى مكان بعيد. ويمكنك قول उ त्यहाँ وأنت تشير إليه.')],
         ]),
         note(tr('「どこ？」は **कहाँ**。これらの場所の語はそのまま使います。家や机のような名詞には **मा** を付けます（घरमा＝家に、टेबलमा＝机の上に）。人を指す **उहाँ** は「あの方」です（テーマ7）。',
                 'Ask “where?” with **कहाँ**. Use these place words on their own. Add **मा** to a place noun: घरमा means “at home”; टेबलमा means “on the table”. When **उहाँ** refers to a person, it means respectful “he” or “she” (theme 7).',
@@ -419,8 +406,10 @@ def location_tables(blocks, lang):
     ]
     first = next(i for i, b in enumerate(blocks) if b['type'] == 'h' and b['text'].startswith('2. '))
     old_reference = tr('ここ・そこ・あそこを比べよう', 'Compare here, there and over there', '여기·거기·저기 비교하기', 'قارن بين هنا وهناك وهنالك')
-    end = next(i for i in range(first + 1, len(blocks)) if blocks[i]['type'] == 'h' and
-               not re.match(r'^\d+\. ', blocks[i]['text']) and blocks[i]['text'] != old_reference)
+    end = next(i for i in range(first + 1, len(blocks)) if blocks[i].get('practiceRuleV3')
+               or blocks[i].get('lessonSupplement') or blocks[i].get('beginnerIntroEnd')
+               or (blocks[i]['type'] == 'h' and not re.match(r'^\d+\. ', blocks[i]['text'])
+                   and blocks[i]['text'] != old_reference))
     blocks[first:end] = sections
     return blocks
 
@@ -510,24 +499,28 @@ def main():
         newline = '\r\n' if b'\r\n' in old else '\n'
         path.write_bytes(text.replace('\r\n', '\n').replace('\n', newline).encode('utf-8'))
 
-    for lang in ('ja', 'en'):
+    for lang in ('ja', 'en', 'ko', 'ar'):
         path = app / f'expo-app/data/overlays/{lang}.json'
         overlay = json.loads(path.read_text(encoding='utf-8-sig'))
         old = deepcopy(overlay)
         place_spoken_card(overlay['grammarGuide'])
         changed = []
+        revise = clarify if lang in ('ja', 'en') else place_sections
         for key, blocks in overlay['grammarGuide'].items():
-            revised = clarify(blocks, int(key), lang)
-            assert revised == clarify(revised, int(key), lang), (lang, key, 'not idempotent')
+            revised = revise(deepcopy(blocks), int(key), lang)
+            assert revised == revise(deepcopy(revised), int(key), lang), (lang, key, 'not idempotent')
             if revised != old['grammarGuide'][key]:
                 changed.append(int(key))
             overlay['grammarGuide'][key] = revised
-        assert {k: v for k, v in old.items() if k != 'grammarGuide'} == {k: v for k, v in overlay.items() if k != 'grammarGuide'}
+        align_practice(overlay, lang)
+        assert {k: v for k, v in old.items() if k not in ('grammarGuide', 'learningPathV3')} == {
+            k: v for k, v in overlay.items() if k not in ('grammarGuide', 'learningPathV3')}
         write(path, json.dumps(overlay, ensure_ascii=False, indent=2) + '\n')
-        write(app / f'expo-app/src/grammarGuide.{lang}.json', json.dumps(overlay['grammarGuide'], ensure_ascii=False, indent=2) + '\n')
-        master = '文法教材_v2_ja_ドラフト.md' if lang == 'ja' else 'grammar_guide_v2_en.md'
-        write(app / '文法教材' / master, markdown(overlay['grammarGuide'], overlay['grammarThemeNames'], lang))
-        print(f'{lang}: reviewed 36 themes; changed {len(changed)}: {changed}; examples, practice, vocabulary and audio unchanged')
+        if lang in ('ja', 'en'):
+            write(app / f'expo-app/src/grammarGuide.{lang}.json', json.dumps(overlay['grammarGuide'], ensure_ascii=False, indent=2) + '\n')
+            master = '文法教材_v2_ja_ドラフト.md' if lang == 'ja' else 'grammar_guide_v2_en.md'
+            write(app / '文法教材' / master, markdown(overlay['grammarGuide'], overlay['grammarThemeNames'], lang))
+        print(f'{lang}: 36 themes; guides changed: {changed}; practice checked')
 
 
 if __name__ == '__main__':

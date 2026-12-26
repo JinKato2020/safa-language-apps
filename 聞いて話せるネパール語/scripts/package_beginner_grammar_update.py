@@ -24,7 +24,9 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def markdown(guides, titles, lang):
-    lines=['# '+('ネパール語文法教材：基礎から分かる解説' if lang=='ja' else 'Nepali grammar: explanations from the basics'),'']
+    title = {'ja': 'ネパール語文法教材：基礎から分かる解説', 'ko': '처음 배우는 네팔어 문법',
+             'ar': 'قواعد اللغة النيبالية للمبتدئين'}
+    lines = ['# ' + title.get(lang, 'Nepali grammar: explanations from the basics'), '']
     for key,blocks in guides.items():
         lines.extend(['## '+titles[key],''])
         for block in blocks:
